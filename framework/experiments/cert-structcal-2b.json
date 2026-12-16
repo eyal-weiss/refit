@@ -1,0 +1,6559 @@
+{
+ "name": "cert-structcal-2b",
+ "code_hash": "dc0c464518",
+ "kind": "certification",
+ "source": "structcal-2",
+ "sets": {
+  "cal-S3-target-swap-blocks-swap-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 65257,
+   "tag": "cal-S3-target-swap-blocks-swap-1",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks",
+   "map_seed": 1,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "0125c9a6a8460a7a",
+    "d46e33f4898bd3c8"
+   ]
+  },
+  "cal-S3-target-swap-empty-swap-1": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 59243,
+   "tag": "cal-S3-target-swap-empty-swap-1",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "empty",
+   "map_seed": 1,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "3441e8e6df7c95ce",
+    "3db426b5c0fe86dd"
+   ]
+  },
+  "cal-S3-target-swap-maze-swap-1": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 67593,
+   "tag": "cal-S3-target-swap-maze-swap-1",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze",
+   "map_seed": 1,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "6493ff8e7b0720d4",
+    "8b35b79fc1a5f4c6"
+   ]
+  },
+  "cal-S3-target-swap-warehouse-swap-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 53312,
+   "tag": "cal-S3-target-swap-warehouse-swap-1",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse",
+   "map_seed": 1,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "51a73528be5f1811",
+    "1af14ad724a077e2"
+   ]
+  },
+  "cal-S3-target-swap-warehouse-deep-swap-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 51534,
+   "tag": "cal-S3-target-swap-warehouse-deep-swap-1",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-deep",
+   "map_seed": 1,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "eebc27256f52d8f4",
+    "548784209eb87ce0"
+   ]
+  },
+  "cal-S3-target-swap-warehouse-tight-swap-1": {
+   "layout": "data/layouts/suite/warehouse-tight_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 65739,
+   "tag": "cal-S3-target-swap-warehouse-tight-swap-1",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-tight",
+   "map_seed": 1,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "fc71020228b848c6",
+    "4baed1c594c9cd62"
+   ]
+  },
+  "cal-S3-target-swap-warehouse-wide-swap-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 56982,
+   "tag": "cal-S3-target-swap-warehouse-wide-swap-1",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide",
+   "map_seed": 1,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "410a24f236403c93"
+   ]
+  },
+  "cal-S3-target-swap-blocks-swap-2": {
+   "layout": "data/layouts/suite/blocks_2.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 59555,
+   "tag": "cal-S3-target-swap-blocks-swap-2",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks",
+   "map_seed": 2,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "9c327a29e5691b02",
+    "4d9281b68581d390"
+   ]
+  },
+  "cal-S3-target-swap-empty-swap-2": {
+   "layout": "data/layouts/suite/empty_2.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 63489,
+   "tag": "cal-S3-target-swap-empty-swap-2",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "empty",
+   "map_seed": 2,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "da878833f066599c",
+    "ebf3611747e522e6"
+   ]
+  },
+  "cal-S3-target-swap-maze-swap-2": {
+   "layout": "data/layouts/suite/maze_2.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 54115,
+   "tag": "cal-S3-target-swap-maze-swap-2",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze",
+   "map_seed": 2,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "0d77fe0dea61e013"
+   ]
+  },
+  "cal-S3-target-swap-warehouse-swap-2": {
+   "layout": "data/layouts/suite/warehouse_2.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 59690,
+   "tag": "cal-S3-target-swap-warehouse-swap-2",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse",
+   "map_seed": 2,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "322f6b958bc8e0fd",
+    "3aaa7d684eb42c3b"
+   ]
+  },
+  "cal-S3-target-swap-warehouse-deep-swap-2": {
+   "layout": "data/layouts/suite/warehouse-deep_2.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 60356,
+   "tag": "cal-S3-target-swap-warehouse-deep-swap-2",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-deep",
+   "map_seed": 2,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "999456a7b6f2d47a"
+   ]
+  },
+  "cal-S3-target-swap-warehouse-tight-swap-2": {
+   "layout": "data/layouts/suite/warehouse-tight_2.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 54177,
+   "tag": "cal-S3-target-swap-warehouse-tight-swap-2",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-tight",
+   "map_seed": 2,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "60767c0b2918bf33"
+   ]
+  },
+  "cal-S3-target-swap-warehouse-wide-swap-2": {
+   "layout": "data/layouts/suite/warehouse-wide_2.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 66652,
+   "tag": "cal-S3-target-swap-warehouse-wide-swap-2",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide",
+   "map_seed": 2,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "7ffcc6724042c012",
+    "5725bd6606f37023"
+   ]
+  },
+  "cal-S3-target-swap-blocks-swap-3": {
+   "layout": "data/layouts/suite/blocks_3.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 60693,
+   "tag": "cal-S3-target-swap-blocks-swap-3",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks",
+   "map_seed": 3,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "5870234c48a57089"
+   ]
+  },
+  "cal-S3-target-swap-empty-swap-3": {
+   "layout": "data/layouts/suite/empty_3.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 52055,
+   "tag": "cal-S3-target-swap-empty-swap-3",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "empty",
+   "map_seed": 3,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "168fe2083374e098"
+   ]
+  },
+  "cal-S3-target-swap-maze-swap-3": {
+   "layout": "data/layouts/suite/maze_3.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 53877,
+   "tag": "cal-S3-target-swap-maze-swap-3",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze",
+   "map_seed": 3,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "3fcb392a75af5134"
+   ]
+  },
+  "cal-S3-target-swap-warehouse-swap-3": {
+   "layout": "data/layouts/suite/warehouse_3.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 53884,
+   "tag": "cal-S3-target-swap-warehouse-swap-3",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse",
+   "map_seed": 3,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "0ff50c85821a8a8f"
+   ]
+  },
+  "cal-S3-target-swap-warehouse-deep-swap-3": {
+   "layout": "data/layouts/suite/warehouse-deep_3.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 57138,
+   "tag": "cal-S3-target-swap-warehouse-deep-swap-3",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-deep",
+   "map_seed": 3,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "0e2e84b30c287017"
+   ]
+  },
+  "cal-S3-target-swap-blocks-swap-4": {
+   "layout": "data/layouts/suite/blocks_4.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 54390,
+   "tag": "cal-S3-target-swap-blocks-swap-4",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks",
+   "map_seed": 4,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "d68dda47e4faa326"
+   ]
+  },
+  "cal-S3-target-swap-empty-swap-4": {
+   "layout": "data/layouts/suite/empty_4.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 56340,
+   "tag": "cal-S3-target-swap-empty-swap-4",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "empty",
+   "map_seed": 4,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "06b0d024959b5e38"
+   ]
+  },
+  "cal-S3-target-swap-maze-swap-4": {
+   "layout": "data/layouts/suite/maze_4.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 61942,
+   "tag": "cal-S3-target-swap-maze-swap-4",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze",
+   "map_seed": 4,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "607080c9042de2e7"
+   ]
+  },
+  "cal-S3-target-swap-warehouse-swap-4": {
+   "layout": "data/layouts/suite/warehouse_4.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 60383,
+   "tag": "cal-S3-target-swap-warehouse-swap-4",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse",
+   "map_seed": 4,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "37b8b9cfa9e49e87"
+   ]
+  },
+  "cal-S3-target-swap-warehouse-tight-swap-4": {
+   "layout": "data/layouts/suite/warehouse-tight_4.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 64212,
+   "tag": "cal-S3-target-swap-warehouse-tight-swap-4",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-tight",
+   "map_seed": 4,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "908022d87c6d28b3"
+   ]
+  },
+  "cal-S3-target-swap-warehouse-wide-swap-4": {
+   "layout": "data/layouts/suite/warehouse-wide_4.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 62825,
+   "tag": "cal-S3-target-swap-warehouse-wide-swap-4",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide",
+   "map_seed": 4,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "e860c30c225de272"
+   ]
+  },
+  "cal-S3-target-swap@0.5-blocks-swap@0.5-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 60557,
+   "tag": "cal-S3-target-swap@0.5-blocks-swap@0.5-1",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks",
+   "map_seed": 1,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "b193269b42eb7856"
+   ]
+  },
+  "cal-S3-target-swap@0.5-empty-swap@0.5-1": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 58888,
+   "tag": "cal-S3-target-swap@0.5-empty-swap@0.5-1",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "empty",
+   "map_seed": 1,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "487449de7cb60de0",
+    "a8afce506451e8f7"
+   ]
+  },
+  "cal-S3-target-swap@0.5-maze-swap@0.5-1": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 66542,
+   "tag": "cal-S3-target-swap@0.5-maze-swap@0.5-1",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze",
+   "map_seed": 1,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "48be4697f32f148d",
+    "c468841431c9a26c"
+   ]
+  },
+  "cal-S3-target-swap@0.5-warehouse-tight-swap@0.5-1": {
+   "layout": "data/layouts/suite/warehouse-tight_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 64387,
+   "tag": "cal-S3-target-swap@0.5-warehouse-tight-swap@0.5-1",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-tight",
+   "map_seed": 1,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "ff7fde4457b98266"
+   ]
+  },
+  "cal-S3-target-swap@0.5-warehouse-wide-swap@0.5-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 52420,
+   "tag": "cal-S3-target-swap@0.5-warehouse-wide-swap@0.5-1",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide",
+   "map_seed": 1,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "5969605a691b0bfd"
+   ]
+  },
+  "cal-S3-target-swap@0.5-blocks-swap@0.5-2": {
+   "layout": "data/layouts/suite/blocks_2.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 60679,
+   "tag": "cal-S3-target-swap@0.5-blocks-swap@0.5-2",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks",
+   "map_seed": 2,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "9a49a4a72ce6adfc"
+   ]
+  },
+  "cal-S3-target-swap@0.5-empty-swap@0.5-2": {
+   "layout": "data/layouts/suite/empty_2.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 61634,
+   "tag": "cal-S3-target-swap@0.5-empty-swap@0.5-2",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "empty",
+   "map_seed": 2,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "88891ce908cc359e",
+    "d49df22079bb5a17"
+   ]
+  },
+  "cal-S3-target-swap@0.5-maze-swap@0.5-2": {
+   "layout": "data/layouts/suite/maze_2.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 56356,
+   "tag": "cal-S3-target-swap@0.5-maze-swap@0.5-2",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze",
+   "map_seed": 2,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "ac0a4d00c6cc278c"
+   ]
+  },
+  "cal-S3-target-swap@0.5-warehouse-swap@0.5-2": {
+   "layout": "data/layouts/suite/warehouse_2.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 66244,
+   "tag": "cal-S3-target-swap@0.5-warehouse-swap@0.5-2",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse",
+   "map_seed": 2,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "7360e3e4dc55efac"
+   ]
+  },
+  "cal-S3-target-swap@0.5-warehouse-deep-swap@0.5-2": {
+   "layout": "data/layouts/suite/warehouse-deep_2.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 68220,
+   "tag": "cal-S3-target-swap@0.5-warehouse-deep-swap@0.5-2",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-deep",
+   "map_seed": 2,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "e2a6840279b534bd",
+    "05d31d08e49d71a3"
+   ]
+  },
+  "cal-S3-target-swap@0.5-warehouse-tight-swap@0.5-2": {
+   "layout": "data/layouts/suite/warehouse-tight_2.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 54185,
+   "tag": "cal-S3-target-swap@0.5-warehouse-tight-swap@0.5-2",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-tight",
+   "map_seed": 2,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "aa172667c4cb1f64"
+   ]
+  },
+  "cal-S3-target-swap@0.5-warehouse-wide-swap@0.5-2": {
+   "layout": "data/layouts/suite/warehouse-wide_2.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 61230,
+   "tag": "cal-S3-target-swap@0.5-warehouse-wide-swap@0.5-2",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide",
+   "map_seed": 2,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "e004c3555476f0ff",
+    "b26ba6b7f2ddc941"
+   ]
+  },
+  "cal-S3-target-swap@0.5-blocks-swap@0.5-3": {
+   "layout": "data/layouts/suite/blocks_3.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 55985,
+   "tag": "cal-S3-target-swap@0.5-blocks-swap@0.5-3",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks",
+   "map_seed": 3,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "02932a72e1704886"
+   ]
+  },
+  "cal-S3-target-swap@0.5-empty-swap@0.5-3": {
+   "layout": "data/layouts/suite/empty_3.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 66548,
+   "tag": "cal-S3-target-swap@0.5-empty-swap@0.5-3",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "empty",
+   "map_seed": 3,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "56a57e4b680ed374"
+   ]
+  },
+  "cal-S3-target-swap@0.5-maze-swap@0.5-3": {
+   "layout": "data/layouts/suite/maze_3.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 65394,
+   "tag": "cal-S3-target-swap@0.5-maze-swap@0.5-3",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze",
+   "map_seed": 3,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "ca230bf5778e10d1"
+   ]
+  },
+  "cal-S3-target-swap@0.5-warehouse-tight-swap@0.5-3": {
+   "layout": "data/layouts/suite/warehouse-tight_3.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 59935,
+   "tag": "cal-S3-target-swap@0.5-warehouse-tight-swap@0.5-3",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-tight",
+   "map_seed": 3,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "973a3ca9a53e4620"
+   ]
+  },
+  "cal-S3-target-swap@0.5-warehouse-wide-swap@0.5-3": {
+   "layout": "data/layouts/suite/warehouse-wide_3.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 49176,
+   "tag": "cal-S3-target-swap@0.5-warehouse-wide-swap@0.5-3",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide",
+   "map_seed": 3,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "045c5e74982bd263"
+   ]
+  },
+  "cal-S3-target-swap@0.5-warehouse-deep-swap@0.5-4": {
+   "layout": "data/layouts/suite/warehouse-deep_4.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 68521,
+   "tag": "cal-S3-target-swap@0.5-warehouse-deep-swap@0.5-4",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-deep",
+   "map_seed": 4,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "59280fc2b4882d50"
+   ]
+  },
+  "cal-S3-target-swap@0.5-warehouse-wide-swap@0.5-4": {
+   "layout": "data/layouts/suite/warehouse-wide_4.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 61915,
+   "tag": "cal-S3-target-swap@0.5-warehouse-wide-swap@0.5-4",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide",
+   "map_seed": 4,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "c4a64a8a5bc364fa"
+   ]
+  },
+  "cal-S3-target-stations-blocks-stations-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 62829,
+   "tag": "cal-S3-target-stations-blocks-stations-1",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks",
+   "map_seed": 1,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "f1e3ac44f51934b8"
+   ]
+  },
+  "cal-S3-target-stations-maze-stations-1": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 66522,
+   "tag": "cal-S3-target-stations-maze-stations-1",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze",
+   "map_seed": 1,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "1d460a3d7d3d2bbe"
+   ]
+  },
+  "cal-S3-target-stations-warehouse-stations-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 60505,
+   "tag": "cal-S3-target-stations-warehouse-stations-1",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse",
+   "map_seed": 1,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "ee99c865004a1e23"
+   ]
+  },
+  "cal-S3-target-stations-warehouse-tight-stations-1": {
+   "layout": "data/layouts/suite/warehouse-tight_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 63821,
+   "tag": "cal-S3-target-stations-warehouse-tight-stations-1",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-tight",
+   "map_seed": 1,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "41a0ab23d26d7bb4"
+   ]
+  },
+  "cal-S3-target-stations-warehouse-wide-stations-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 58730,
+   "tag": "cal-S3-target-stations-warehouse-wide-stations-1",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide",
+   "map_seed": 1,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "dfd14eddcee12617"
+   ]
+  },
+  "cal-S3-target-stations-blocks-stations-2": {
+   "layout": "data/layouts/suite/blocks_2.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 63495,
+   "tag": "cal-S3-target-stations-blocks-stations-2",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks",
+   "map_seed": 2,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "239054dc4ba580b0",
+    "75ce6bb78ab17706"
+   ]
+  },
+  "cal-S3-target-stations-empty-stations-2": {
+   "layout": "data/layouts/suite/empty_2.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 57160,
+   "tag": "cal-S3-target-stations-empty-stations-2",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "empty",
+   "map_seed": 2,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "4b04bb721c415e80"
+   ]
+  },
+  "cal-S3-target-stations-maze-stations-2": {
+   "layout": "data/layouts/suite/maze_2.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 68304,
+   "tag": "cal-S3-target-stations-maze-stations-2",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze",
+   "map_seed": 2,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "ff53f5ee0c9842c8",
+    "53fe3d7e9013d09e"
+   ]
+  },
+  "cal-S3-target-stations-warehouse-stations-2": {
+   "layout": "data/layouts/suite/warehouse_2.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 63795,
+   "tag": "cal-S3-target-stations-warehouse-stations-2",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse",
+   "map_seed": 2,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "46c7763343cc8d9a",
+    "0713106134c14992"
+   ]
+  },
+  "cal-S3-target-stations-warehouse-deep-stations-2": {
+   "layout": "data/layouts/suite/warehouse-deep_2.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 54674,
+   "tag": "cal-S3-target-stations-warehouse-deep-stations-2",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-deep",
+   "map_seed": 2,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "20df7943a7157682"
+   ]
+  },
+  "cal-S3-target-stations-warehouse-tight-stations-2": {
+   "layout": "data/layouts/suite/warehouse-tight_2.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 60615,
+   "tag": "cal-S3-target-stations-warehouse-tight-stations-2",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-tight",
+   "map_seed": 2,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "b8cced326987acc0"
+   ]
+  },
+  "cal-S3-target-stations-warehouse-wide-stations-2": {
+   "layout": "data/layouts/suite/warehouse-wide_2.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 53120,
+   "tag": "cal-S3-target-stations-warehouse-wide-stations-2",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide",
+   "map_seed": 2,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "18856e70073bf28e",
+    "63d113243206b100"
+   ]
+  },
+  "cal-S3-target-stations-empty-stations-3": {
+   "layout": "data/layouts/suite/empty_3.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 65822,
+   "tag": "cal-S3-target-stations-empty-stations-3",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "empty",
+   "map_seed": 3,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "272921eaf479658c"
+   ]
+  },
+  "cal-S3-target-stations-maze-stations-3": {
+   "layout": "data/layouts/suite/maze_3.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 51782,
+   "tag": "cal-S3-target-stations-maze-stations-3",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze",
+   "map_seed": 3,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "f6515ce338f75f17"
+   ]
+  },
+  "cal-S3-target-stations-warehouse-stations-3": {
+   "layout": "data/layouts/suite/warehouse_3.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 58661,
+   "tag": "cal-S3-target-stations-warehouse-stations-3",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse",
+   "map_seed": 3,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "c1c18c5074233901"
+   ]
+  },
+  "cal-S3-target-stations-warehouse-wide-stations-3": {
+   "layout": "data/layouts/suite/warehouse-wide_3.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 49750,
+   "tag": "cal-S3-target-stations-warehouse-wide-stations-3",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide",
+   "map_seed": 3,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "49f04762d3bad383"
+   ]
+  },
+  "cal-S3-target-stations-blocks-stations-4": {
+   "layout": "data/layouts/suite/blocks_4.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 50386,
+   "tag": "cal-S3-target-stations-blocks-stations-4",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks",
+   "map_seed": 4,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "47f70b18580fe3de"
+   ]
+  },
+  "cal-S3-target-stations-empty-stations-4": {
+   "layout": "data/layouts/suite/empty_4.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 63133,
+   "tag": "cal-S3-target-stations-empty-stations-4",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "empty",
+   "map_seed": 4,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "ef25770ff03e6889"
+   ]
+  },
+  "cal-S3-target-stations-warehouse-deep-stations-4": {
+   "layout": "data/layouts/suite/warehouse-deep_4.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 58311,
+   "tag": "cal-S3-target-stations-warehouse-deep-stations-4",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-deep",
+   "map_seed": 4,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "7e25fcb07b982183"
+   ]
+  },
+  "cal-S3-target-stations-warehouse-tight-stations-4": {
+   "layout": "data/layouts/suite/warehouse-tight_4.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 51666,
+   "tag": "cal-S3-target-stations-warehouse-tight-stations-4",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-tight",
+   "map_seed": 4,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "15c73305fbecd754"
+   ]
+  },
+  "cal-S3-target-stations-warehouse-wide-stations-4": {
+   "layout": "data/layouts/suite/warehouse-wide_4.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 68277,
+   "tag": "cal-S3-target-stations-warehouse-wide-stations-4",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide",
+   "map_seed": 4,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "c5388d4ea42c6a88"
+   ]
+  },
+  "cal-S3-target-stations@0.4-blocks-stations@0.4-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 62855,
+   "tag": "cal-S3-target-stations@0.4-blocks-stations@0.4-1",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks",
+   "map_seed": 1,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "3d2c25b7624a31f7",
+    "2ab9b76b557261cb"
+   ]
+  },
+  "cal-S3-target-stations@0.4-empty-stations@0.4-1": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 56568,
+   "tag": "cal-S3-target-stations@0.4-empty-stations@0.4-1",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "empty",
+   "map_seed": 1,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "01416fa555a0750b",
+    "1c690143888d2b13"
+   ]
+  },
+  "cal-S3-target-stations@0.4-maze-stations@0.4-1": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 64475,
+   "tag": "cal-S3-target-stations@0.4-maze-stations@0.4-1",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze",
+   "map_seed": 1,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "5f80579d07525420"
+   ]
+  },
+  "cal-S3-target-stations@0.4-warehouse-deep-stations@0.4-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 56697,
+   "tag": "cal-S3-target-stations@0.4-warehouse-deep-stations@0.4-1",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-deep",
+   "map_seed": 1,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "af5dc52789f4285b",
+    "ef7690fce0fee4f4"
+   ]
+  },
+  "cal-S3-target-stations@0.4-warehouse-tight-stations@0.4-1": {
+   "layout": "data/layouts/suite/warehouse-tight_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 49954,
+   "tag": "cal-S3-target-stations@0.4-warehouse-tight-stations@0.4-1",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-tight",
+   "map_seed": 1,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "aa83e1b2d5604ef0"
+   ]
+  },
+  "cal-S3-target-stations@0.4-warehouse-wide-stations@0.4-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 50587,
+   "tag": "cal-S3-target-stations@0.4-warehouse-wide-stations@0.4-1",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide",
+   "map_seed": 1,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "541211ad99eac05f",
+    "2fef623209395f1e"
+   ]
+  },
+  "cal-S3-target-stations@0.4-blocks-stations@0.4-2": {
+   "layout": "data/layouts/suite/blocks_2.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 50989,
+   "tag": "cal-S3-target-stations@0.4-blocks-stations@0.4-2",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks",
+   "map_seed": 2,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "7a5b066319560c1f"
+   ]
+  },
+  "cal-S3-target-stations@0.4-maze-stations@0.4-2": {
+   "layout": "data/layouts/suite/maze_2.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 63217,
+   "tag": "cal-S3-target-stations@0.4-maze-stations@0.4-2",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze",
+   "map_seed": 2,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "288afbd6f8488bd7"
+   ]
+  },
+  "cal-S3-target-stations@0.4-warehouse-stations@0.4-2": {
+   "layout": "data/layouts/suite/warehouse_2.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 55893,
+   "tag": "cal-S3-target-stations@0.4-warehouse-stations@0.4-2",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse",
+   "map_seed": 2,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "8df68d6dda7e3bfa"
+   ]
+  },
+  "cal-S3-target-stations@0.4-warehouse-deep-stations@0.4-2": {
+   "layout": "data/layouts/suite/warehouse-deep_2.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 56915,
+   "tag": "cal-S3-target-stations@0.4-warehouse-deep-stations@0.4-2",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-deep",
+   "map_seed": 2,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "ef318a465b289faf",
+    "2c7cb0ba566baa1d"
+   ]
+  },
+  "cal-S3-target-stations@0.4-warehouse-wide-stations@0.4-2": {
+   "layout": "data/layouts/suite/warehouse-wide_2.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 54513,
+   "tag": "cal-S3-target-stations@0.4-warehouse-wide-stations@0.4-2",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide",
+   "map_seed": 2,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "e5228fe5de344ba4",
+    "099b2764f7e6f8c5"
+   ]
+  },
+  "cal-S3-target-stations@0.4-maze-stations@0.4-3": {
+   "layout": "data/layouts/suite/maze_3.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 50343,
+   "tag": "cal-S3-target-stations@0.4-maze-stations@0.4-3",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze",
+   "map_seed": 3,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "e0c1cddf5d65efc2"
+   ]
+  },
+  "cal-S3-target-stations@0.4-warehouse-wide-stations@0.4-3": {
+   "layout": "data/layouts/suite/warehouse-wide_3.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 63847,
+   "tag": "cal-S3-target-stations@0.4-warehouse-wide-stations@0.4-3",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide",
+   "map_seed": 3,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "2fbc7325edeed8a1"
+   ]
+  },
+  "cal-S3-target-stations@0.4-warehouse-stations@0.4-4": {
+   "layout": "data/layouts/suite/warehouse_4.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 62560,
+   "tag": "cal-S3-target-stations@0.4-warehouse-stations@0.4-4",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse",
+   "map_seed": 4,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "77c4065d50253d8d"
+   ]
+  },
+  "cal-S3-target-stations@0.4-warehouse-deep-stations@0.4-4": {
+   "layout": "data/layouts/suite/warehouse-deep_4.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 49030,
+   "tag": "cal-S3-target-stations@0.4-warehouse-deep-stations@0.4-4",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-deep",
+   "map_seed": 4,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "1c684bebe7013dc7"
+   ]
+  },
+  "cal-S3-target-stations@0.4-warehouse-tight-stations@0.4-4": {
+   "layout": "data/layouts/suite/warehouse-tight_4.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 51677,
+   "tag": "cal-S3-target-stations@0.4-warehouse-tight-stations@0.4-4",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-tight",
+   "map_seed": 4,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "f2eb86c902c5bb9d"
+   ]
+  },
+  "cal-S3-target-stations@0.4-warehouse-wide-stations@0.4-4": {
+   "layout": "data/layouts/suite/warehouse-wide_4.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 68516,
+   "tag": "cal-S3-target-stations@0.4-warehouse-wide-stations@0.4-4",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide",
+   "map_seed": 4,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "d3aef21877a70a09"
+   ]
+  },
+  "cal-S3-target-stations@0.6-blocks-stations@0.6-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 55648,
+   "tag": "cal-S3-target-stations@0.6-blocks-stations@0.6-1",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks",
+   "map_seed": 1,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "f97ff5db67dad194",
+    "803740a8406e07cb"
+   ]
+  },
+  "cal-S3-target-stations@0.6-maze-stations@0.6-1": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 68136,
+   "tag": "cal-S3-target-stations@0.6-maze-stations@0.6-1",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze",
+   "map_seed": 1,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "a57e5af022811202"
+   ]
+  },
+  "cal-S3-target-stations@0.6-warehouse-stations@0.6-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 62238,
+   "tag": "cal-S3-target-stations@0.6-warehouse-stations@0.6-1",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse",
+   "map_seed": 1,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "75fc2f7ef73636eb",
+    "95ff0fe947d5a27f"
+   ]
+  },
+  "cal-S3-target-stations@0.6-warehouse-deep-stations@0.6-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 51365,
+   "tag": "cal-S3-target-stations@0.6-warehouse-deep-stations@0.6-1",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-deep",
+   "map_seed": 1,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "420e10bb70e0ed73"
+   ]
+  },
+  "cal-S3-target-stations@0.6-warehouse-tight-stations@0.6-1": {
+   "layout": "data/layouts/suite/warehouse-tight_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 51785,
+   "tag": "cal-S3-target-stations@0.6-warehouse-tight-stations@0.6-1",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-tight",
+   "map_seed": 1,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "6258ca875f80a841"
+   ]
+  },
+  "cal-S3-target-stations@0.6-warehouse-wide-stations@0.6-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 54759,
+   "tag": "cal-S3-target-stations@0.6-warehouse-wide-stations@0.6-1",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide",
+   "map_seed": 1,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "c45698d97ccddc2e"
+   ]
+  },
+  "cal-S3-target-stations@0.6-blocks-stations@0.6-2": {
+   "layout": "data/layouts/suite/blocks_2.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 66282,
+   "tag": "cal-S3-target-stations@0.6-blocks-stations@0.6-2",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks",
+   "map_seed": 2,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "c445b99a35344262"
+   ]
+  },
+  "cal-S3-target-stations@0.6-empty-stations@0.6-2": {
+   "layout": "data/layouts/suite/empty_2.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 66028,
+   "tag": "cal-S3-target-stations@0.6-empty-stations@0.6-2",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "empty",
+   "map_seed": 2,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "8d9449dde1419011"
+   ]
+  },
+  "cal-S3-target-stations@0.6-maze-stations@0.6-2": {
+   "layout": "data/layouts/suite/maze_2.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 54498,
+   "tag": "cal-S3-target-stations@0.6-maze-stations@0.6-2",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze",
+   "map_seed": 2,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "b7ead820a9aa3c30",
+    "7cfba894e6d41ff4"
+   ]
+  },
+  "cal-S3-target-stations@0.6-warehouse-deep-stations@0.6-2": {
+   "layout": "data/layouts/suite/warehouse-deep_2.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 57231,
+   "tag": "cal-S3-target-stations@0.6-warehouse-deep-stations@0.6-2",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-deep",
+   "map_seed": 2,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "9b76e0bde866e53d"
+   ]
+  },
+  "cal-S3-target-stations@0.6-warehouse-tight-stations@0.6-2": {
+   "layout": "data/layouts/suite/warehouse-tight_2.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 59587,
+   "tag": "cal-S3-target-stations@0.6-warehouse-tight-stations@0.6-2",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-tight",
+   "map_seed": 2,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "9a2fbe92137dd0c9"
+   ]
+  },
+  "cal-S3-target-stations@0.6-warehouse-wide-stations@0.6-2": {
+   "layout": "data/layouts/suite/warehouse-wide_2.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 68301,
+   "tag": "cal-S3-target-stations@0.6-warehouse-wide-stations@0.6-2",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide",
+   "map_seed": 2,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "a28b3ca21080b3b1"
+   ]
+  },
+  "cal-S3-target-stations@0.6-warehouse-deep-stations@0.6-3": {
+   "layout": "data/layouts/suite/warehouse-deep_3.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 55161,
+   "tag": "cal-S3-target-stations@0.6-warehouse-deep-stations@0.6-3",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-deep",
+   "map_seed": 3,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "b967aba8bf347cd0"
+   ]
+  },
+  "cal-S3-target-stations@0.6-blocks-stations@0.6-4": {
+   "layout": "data/layouts/suite/blocks_4.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 56095,
+   "tag": "cal-S3-target-stations@0.6-blocks-stations@0.6-4",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks",
+   "map_seed": 4,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "ea96211b05558c26"
+   ]
+  },
+  "cal-S3-target-stations@0.6-maze-stations@0.6-4": {
+   "layout": "data/layouts/suite/maze_4.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 62391,
+   "tag": "cal-S3-target-stations@0.6-maze-stations@0.6-4",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze",
+   "map_seed": 4,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "fed29644d14f241d"
+   ]
+  },
+  "cal-S3-target-stations@0.6-warehouse-deep-stations@0.6-4": {
+   "layout": "data/layouts/suite/warehouse-deep_4.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 55930,
+   "tag": "cal-S3-target-stations@0.6-warehouse-deep-stations@0.6-4",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-deep",
+   "map_seed": 4,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "9064501c30ee58ad"
+   ]
+  },
+  "cal-R-target-random-blocks-random-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 64021,
+   "tag": "cal-R-target-random-blocks-random-1",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 1,
+   "structure_name": "random",
+   "only": [
+    "4f250423fe9719f8"
+   ]
+  },
+  "cal-R-target-random-maze-random-1": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "translate4",
+   "fleet": "5x2x2,2x3x3,9x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 56830,
+   "tag": "cal-R-target-random-maze-random-1",
+   "setting": "R",
+   "agents": 16,
+   "map_type": "maze",
+   "map_seed": 1,
+   "structure_name": "random",
+   "only": [
+    "5de6f24846bb4dc2"
+   ]
+  },
+  "cal-R-target-random-rooms-random-1": {
+   "layout": "data/layouts/suite/rooms_1.json",
+   "motion": "translate4",
+   "fleet": "24x2x2,12x3x3,49x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 51254,
+   "tag": "cal-R-target-random-rooms-random-1",
+   "setting": "R",
+   "agents": 85,
+   "map_type": "rooms",
+   "map_seed": 1,
+   "structure_name": "random",
+   "only": [
+    "fbdc2dde47db81dd",
+    "931a74c9e248b15e"
+   ]
+  },
+  "cal-R-target-random-warehouse-random-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 53563,
+   "tag": "cal-R-target-random-warehouse-random-1",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse",
+   "map_seed": 1,
+   "structure_name": "random",
+   "only": [
+    "40b6903159a28444",
+    "c3d421537054db45"
+   ]
+  },
+  "cal-R-target-random-warehouse-deep-random-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 49982,
+   "tag": "cal-R-target-random-warehouse-deep-random-1",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 1,
+   "structure_name": "random",
+   "only": [
+    "2ce4107b04cb42f4"
+   ]
+  },
+  "cal-R-target-random-warehouse-wide-random-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 50359,
+   "tag": "cal-R-target-random-warehouse-wide-random-1",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse-wide",
+   "map_seed": 1,
+   "structure_name": "random",
+   "only": [
+    "7d01fdf9f514415e",
+    "07b59c608652528f"
+   ]
+  },
+  "cal-R-target-random-blocks-random-2": {
+   "layout": "data/layouts/suite/blocks_2.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 56831,
+   "tag": "cal-R-target-random-blocks-random-2",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 2,
+   "structure_name": "random",
+   "only": [
+    "69311d28b52a228e"
+   ]
+  },
+  "cal-R-target-random-maze-random-2": {
+   "layout": "data/layouts/suite/maze_2.json",
+   "motion": "translate4",
+   "fleet": "5x2x2,2x3x3,9x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 53972,
+   "tag": "cal-R-target-random-maze-random-2",
+   "setting": "R",
+   "agents": 16,
+   "map_type": "maze",
+   "map_seed": 2,
+   "structure_name": "random",
+   "only": [
+    "1953abc4e14c13c2",
+    "8a963277dfefdb5f"
+   ]
+  },
+  "cal-R-target-random-warehouse-random-2": {
+   "layout": "data/layouts/suite/warehouse_2.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 64497,
+   "tag": "cal-R-target-random-warehouse-random-2",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse",
+   "map_seed": 2,
+   "structure_name": "random",
+   "only": [
+    "cbeee668c770f5d0",
+    "ec6bcf1e3ade8f10"
+   ]
+  },
+  "cal-R-target-random-warehouse-deep-random-2": {
+   "layout": "data/layouts/suite/warehouse-deep_2.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 49044,
+   "tag": "cal-R-target-random-warehouse-deep-random-2",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 2,
+   "structure_name": "random",
+   "only": [
+    "5e44092fcaf4f14a",
+    "9fecd7888e70cfb3"
+   ]
+  },
+  "cal-R-target-random-warehouse-wide-random-2": {
+   "layout": "data/layouts/suite/warehouse-wide_2.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 64829,
+   "tag": "cal-R-target-random-warehouse-wide-random-2",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse-wide",
+   "map_seed": 2,
+   "structure_name": "random",
+   "only": [
+    "b1180ee0f5d6fee2",
+    "aa95b5539f6d6a57"
+   ]
+  },
+  "cal-R-target-random-blocks-random-3": {
+   "layout": "data/layouts/suite/blocks_3.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 61129,
+   "tag": "cal-R-target-random-blocks-random-3",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 3,
+   "structure_name": "random",
+   "only": [
+    "b1f31491cbcc387f"
+   ]
+  },
+  "cal-R-target-random-maze-random-3": {
+   "layout": "data/layouts/suite/maze_3.json",
+   "motion": "translate4",
+   "fleet": "5x2x2,2x3x3,9x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 50754,
+   "tag": "cal-R-target-random-maze-random-3",
+   "setting": "R",
+   "agents": 16,
+   "map_type": "maze",
+   "map_seed": 3,
+   "structure_name": "random",
+   "only": [
+    "56ffd4335b5d2b15"
+   ]
+  },
+  "cal-R-target-random-empty-random-4": {
+   "layout": "data/layouts/suite/empty_4.json",
+   "motion": "translate4",
+   "fleet": "46x2x2,23x3x3,91x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 61460,
+   "tag": "cal-R-target-random-empty-random-4",
+   "setting": "R",
+   "agents": 160,
+   "map_type": "empty",
+   "map_seed": 4,
+   "structure_name": "random",
+   "only": [
+    "971f8e509ff44422"
+   ]
+  },
+  "cal-R-target-random-maze-random-4": {
+   "layout": "data/layouts/suite/maze_4.json",
+   "motion": "translate4",
+   "fleet": "5x2x2,2x3x3,9x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 59969,
+   "tag": "cal-R-target-random-maze-random-4",
+   "setting": "R",
+   "agents": 16,
+   "map_type": "maze",
+   "map_seed": 4,
+   "structure_name": "random",
+   "only": [
+    "d898272a0528bd51"
+   ]
+  },
+  "cal-R-target-random-warehouse-deep-random-4": {
+   "layout": "data/layouts/suite/warehouse-deep_4.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 50657,
+   "tag": "cal-R-target-random-warehouse-deep-random-4",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 4,
+   "structure_name": "random",
+   "only": [
+    "0a872b3d0aa8202c"
+   ]
+  },
+  "cal-R-target-flow-blocks-flow-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 60297,
+   "tag": "cal-R-target-flow-blocks-flow-1",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 1,
+   "structure": "flow",
+   "structure_name": "flow",
+   "only": [
+    "3f021c96f0528cda",
+    "3a5633a58e1d93a8"
+   ]
+  },
+  "cal-R-target-flow-empty-flow-1": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "translate4",
+   "fleet": "46x2x2,23x3x3,91x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 54412,
+   "tag": "cal-R-target-flow-empty-flow-1",
+   "setting": "R",
+   "agents": 160,
+   "map_type": "empty",
+   "map_seed": 1,
+   "structure": "flow",
+   "structure_name": "flow",
+   "only": [
+    "bca91b9fb28a62f3",
+    "a82c5f72978158e6"
+   ]
+  },
+  "cal-R-target-flow-maze-flow-1": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "translate4",
+   "fleet": "5x2x2,2x3x3,9x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 59810,
+   "tag": "cal-R-target-flow-maze-flow-1",
+   "setting": "R",
+   "agents": 16,
+   "map_type": "maze",
+   "map_seed": 1,
+   "structure": "flow",
+   "structure_name": "flow",
+   "only": [
+    "ff32aaa6e49b39b4",
+    "70815b3206c580ac"
+   ]
+  },
+  "cal-R-target-flow-rooms-flow-1": {
+   "layout": "data/layouts/suite/rooms_1.json",
+   "motion": "translate4",
+   "fleet": "24x2x2,12x3x3,49x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 52377,
+   "tag": "cal-R-target-flow-rooms-flow-1",
+   "setting": "R",
+   "agents": 85,
+   "map_type": "rooms",
+   "map_seed": 1,
+   "structure": "flow",
+   "structure_name": "flow",
+   "only": [
+    "3db1b3f6f0a86f84",
+    "32537dbd5ab711b1"
+   ]
+  },
+  "cal-R-target-flow-warehouse-flow-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 61880,
+   "tag": "cal-R-target-flow-warehouse-flow-1",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse",
+   "map_seed": 1,
+   "structure": "flow",
+   "structure_name": "flow",
+   "only": [
+    "dde0d163d2fb66c7",
+    "f262a17651293355"
+   ]
+  },
+  "cal-R-target-flow-warehouse-deep-flow-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 67015,
+   "tag": "cal-R-target-flow-warehouse-deep-flow-1",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 1,
+   "structure": "flow",
+   "structure_name": "flow",
+   "only": [
+    "3a1a688861041c50",
+    "d63fb82210a02dba"
+   ]
+  },
+  "cal-R-target-flow-warehouse-wide-flow-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 53471,
+   "tag": "cal-R-target-flow-warehouse-wide-flow-1",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse-wide",
+   "map_seed": 1,
+   "structure": "flow",
+   "structure_name": "flow",
+   "only": [
+    "9e29ae1e3b45ad27",
+    "0413da906ca8b6a7"
+   ]
+  },
+  "cal-R-target-flow-blocks-flow-2": {
+   "layout": "data/layouts/suite/blocks_2.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 52387,
+   "tag": "cal-R-target-flow-blocks-flow-2",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 2,
+   "structure": "flow",
+   "structure_name": "flow",
+   "only": [
+    "b6a10210aa006a9f",
+    "fd5d5a01692dad2b"
+   ]
+  },
+  "cal-R-target-flow-empty-flow-2": {
+   "layout": "data/layouts/suite/empty_2.json",
+   "motion": "translate4",
+   "fleet": "46x2x2,23x3x3,91x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 62182,
+   "tag": "cal-R-target-flow-empty-flow-2",
+   "setting": "R",
+   "agents": 160,
+   "map_type": "empty",
+   "map_seed": 2,
+   "structure": "flow",
+   "structure_name": "flow",
+   "only": [
+    "2d1ea02f8a0eeec8",
+    "3267168666071b6d"
+   ]
+  },
+  "cal-R-target-flow-rooms-flow-2": {
+   "layout": "data/layouts/suite/rooms_2.json",
+   "motion": "translate4",
+   "fleet": "24x2x2,12x3x3,49x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 66547,
+   "tag": "cal-R-target-flow-rooms-flow-2",
+   "setting": "R",
+   "agents": 85,
+   "map_type": "rooms",
+   "map_seed": 2,
+   "structure": "flow",
+   "structure_name": "flow",
+   "only": [
+    "cc6f3c8f5deb56f5",
+    "03bc0e14a22c7955"
+   ]
+  },
+  "cal-R-target-flow-warehouse-flow-2": {
+   "layout": "data/layouts/suite/warehouse_2.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 65810,
+   "tag": "cal-R-target-flow-warehouse-flow-2",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse",
+   "map_seed": 2,
+   "structure": "flow",
+   "structure_name": "flow",
+   "only": [
+    "b56bb008c2b78e22",
+    "adcd2cb381c5e3d2"
+   ]
+  },
+  "cal-R-target-flow-warehouse-deep-flow-2": {
+   "layout": "data/layouts/suite/warehouse-deep_2.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 67341,
+   "tag": "cal-R-target-flow-warehouse-deep-flow-2",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 2,
+   "structure": "flow",
+   "structure_name": "flow",
+   "only": [
+    "e1cb1b818baf2bf9",
+    "20a7d538d796c622"
+   ]
+  },
+  "cal-R-target-flow-warehouse-wide-flow-2": {
+   "layout": "data/layouts/suite/warehouse-wide_2.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 50101,
+   "tag": "cal-R-target-flow-warehouse-wide-flow-2",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse-wide",
+   "map_seed": 2,
+   "structure": "flow",
+   "structure_name": "flow",
+   "only": [
+    "fb5e86f24c43fe56",
+    "f31318773833a7b4"
+   ]
+  },
+  "cal-R-target-flow-blocks-flow-3": {
+   "layout": "data/layouts/suite/blocks_3.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 50549,
+   "tag": "cal-R-target-flow-blocks-flow-3",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 3,
+   "structure": "flow",
+   "structure_name": "flow",
+   "only": [
+    "122bc6e2242a1b9e"
+   ]
+  },
+  "cal-R-target-flow-empty-flow-3": {
+   "layout": "data/layouts/suite/empty_3.json",
+   "motion": "translate4",
+   "fleet": "46x2x2,23x3x3,91x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 54064,
+   "tag": "cal-R-target-flow-empty-flow-3",
+   "setting": "R",
+   "agents": 160,
+   "map_type": "empty",
+   "map_seed": 3,
+   "structure": "flow",
+   "structure_name": "flow",
+   "only": [
+    "b7dfc341e6d4c6bd"
+   ]
+  },
+  "cal-R-target-flow-rooms-flow-3": {
+   "layout": "data/layouts/suite/rooms_3.json",
+   "motion": "translate4",
+   "fleet": "24x2x2,12x3x3,49x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 54853,
+   "tag": "cal-R-target-flow-rooms-flow-3",
+   "setting": "R",
+   "agents": 85,
+   "map_type": "rooms",
+   "map_seed": 3,
+   "structure": "flow",
+   "structure_name": "flow",
+   "only": [
+    "75e67d09755a486f"
+   ]
+  },
+  "cal-R-target-flow-warehouse-deep-flow-3": {
+   "layout": "data/layouts/suite/warehouse-deep_3.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 61851,
+   "tag": "cal-R-target-flow-warehouse-deep-flow-3",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 3,
+   "structure": "flow",
+   "structure_name": "flow",
+   "only": [
+    "e90e3904bc31e127"
+   ]
+  },
+  "cal-R-target-flow-warehouse-wide-flow-3": {
+   "layout": "data/layouts/suite/warehouse-wide_3.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 59363,
+   "tag": "cal-R-target-flow-warehouse-wide-flow-3",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse-wide",
+   "map_seed": 3,
+   "structure": "flow",
+   "structure_name": "flow",
+   "only": [
+    "63818d7bbfb2059c"
+   ]
+  },
+  "cal-R-target-flow-blocks-flow-4": {
+   "layout": "data/layouts/suite/blocks_4.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 54326,
+   "tag": "cal-R-target-flow-blocks-flow-4",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 4,
+   "structure": "flow",
+   "structure_name": "flow",
+   "only": [
+    "7b8e8bc689fb279b"
+   ]
+  },
+  "cal-R-target-flow-empty-flow-4": {
+   "layout": "data/layouts/suite/empty_4.json",
+   "motion": "translate4",
+   "fleet": "46x2x2,23x3x3,91x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 60339,
+   "tag": "cal-R-target-flow-empty-flow-4",
+   "setting": "R",
+   "agents": 160,
+   "map_type": "empty",
+   "map_seed": 4,
+   "structure": "flow",
+   "structure_name": "flow",
+   "only": [
+    "09e896512ab98998"
+   ]
+  },
+  "cal-R-target-flow-rooms-flow-4": {
+   "layout": "data/layouts/suite/rooms_4.json",
+   "motion": "translate4",
+   "fleet": "24x2x2,12x3x3,49x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 58598,
+   "tag": "cal-R-target-flow-rooms-flow-4",
+   "setting": "R",
+   "agents": 85,
+   "map_type": "rooms",
+   "map_seed": 4,
+   "structure": "flow",
+   "structure_name": "flow",
+   "only": [
+    "cdb13c579e4e58e4"
+   ]
+  },
+  "cal-R-target-flow-warehouse-deep-flow-4": {
+   "layout": "data/layouts/suite/warehouse-deep_4.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 64728,
+   "tag": "cal-R-target-flow-warehouse-deep-flow-4",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 4,
+   "structure": "flow",
+   "structure_name": "flow",
+   "only": [
+    "24fb3ce09e77d857"
+   ]
+  },
+  "cal-R-target-flow-warehouse-wide-flow-4": {
+   "layout": "data/layouts/suite/warehouse-wide_4.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 56160,
+   "tag": "cal-R-target-flow-warehouse-wide-flow-4",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse-wide",
+   "map_seed": 4,
+   "structure": "flow",
+   "structure_name": "flow",
+   "only": [
+    "017fa125b21985a6"
+   ]
+  },
+  "cal-R-target-flow@0.5-blocks-flow@0.5-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 54101,
+   "tag": "cal-R-target-flow@0.5-blocks-flow@0.5-1",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 1,
+   "structure": "flow@0.5",
+   "structure_name": "flow@0.5",
+   "only": [
+    "d0a64f8ce9b4dc7b",
+    "5e4750e3b7b8d1ab"
+   ]
+  },
+  "cal-R-target-flow@0.5-empty-flow@0.5-1": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "translate4",
+   "fleet": "46x2x2,23x3x3,91x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 68690,
+   "tag": "cal-R-target-flow@0.5-empty-flow@0.5-1",
+   "setting": "R",
+   "agents": 160,
+   "map_type": "empty",
+   "map_seed": 1,
+   "structure": "flow@0.5",
+   "structure_name": "flow@0.5",
+   "only": [
+    "da8204546bc4099f",
+    "627246e217c805b3"
+   ]
+  },
+  "cal-R-target-flow@0.5-maze-flow@0.5-1": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "translate4",
+   "fleet": "5x2x2,2x3x3,9x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 61330,
+   "tag": "cal-R-target-flow@0.5-maze-flow@0.5-1",
+   "setting": "R",
+   "agents": 16,
+   "map_type": "maze",
+   "map_seed": 1,
+   "structure": "flow@0.5",
+   "structure_name": "flow@0.5",
+   "only": [
+    "28ad74dc49052a59",
+    "6d11efd27684a7cd"
+   ]
+  },
+  "cal-R-target-flow@0.5-rooms-flow@0.5-1": {
+   "layout": "data/layouts/suite/rooms_1.json",
+   "motion": "translate4",
+   "fleet": "24x2x2,12x3x3,49x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 67905,
+   "tag": "cal-R-target-flow@0.5-rooms-flow@0.5-1",
+   "setting": "R",
+   "agents": 85,
+   "map_type": "rooms",
+   "map_seed": 1,
+   "structure": "flow@0.5",
+   "structure_name": "flow@0.5",
+   "only": [
+    "e20caf0788a4f347",
+    "fc30e152ce9ac527"
+   ]
+  },
+  "cal-R-target-flow@0.5-warehouse-flow@0.5-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 64988,
+   "tag": "cal-R-target-flow@0.5-warehouse-flow@0.5-1",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse",
+   "map_seed": 1,
+   "structure": "flow@0.5",
+   "structure_name": "flow@0.5",
+   "only": [
+    "aa74606ebac8ad0a",
+    "b97f8e79b3f0c7c2"
+   ]
+  },
+  "cal-R-target-flow@0.5-warehouse-deep-flow@0.5-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 63900,
+   "tag": "cal-R-target-flow@0.5-warehouse-deep-flow@0.5-1",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 1,
+   "structure": "flow@0.5",
+   "structure_name": "flow@0.5",
+   "only": [
+    "d3dc3d1f2f415a77",
+    "10fe7fb115b0dbcf"
+   ]
+  },
+  "cal-R-target-flow@0.5-warehouse-wide-flow@0.5-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 54702,
+   "tag": "cal-R-target-flow@0.5-warehouse-wide-flow@0.5-1",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse-wide",
+   "map_seed": 1,
+   "structure": "flow@0.5",
+   "structure_name": "flow@0.5",
+   "only": [
+    "e94677f2321b6ca9",
+    "f2fa06e3756eee02"
+   ]
+  },
+  "cal-R-target-flow@0.5-blocks-flow@0.5-2": {
+   "layout": "data/layouts/suite/blocks_2.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 56383,
+   "tag": "cal-R-target-flow@0.5-blocks-flow@0.5-2",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 2,
+   "structure": "flow@0.5",
+   "structure_name": "flow@0.5",
+   "only": [
+    "12c0524bc2bdb5f6",
+    "7925802b99445c31"
+   ]
+  },
+  "cal-R-target-flow@0.5-empty-flow@0.5-2": {
+   "layout": "data/layouts/suite/empty_2.json",
+   "motion": "translate4",
+   "fleet": "46x2x2,23x3x3,91x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 65912,
+   "tag": "cal-R-target-flow@0.5-empty-flow@0.5-2",
+   "setting": "R",
+   "agents": 160,
+   "map_type": "empty",
+   "map_seed": 2,
+   "structure": "flow@0.5",
+   "structure_name": "flow@0.5",
+   "only": [
+    "023df6352844214f",
+    "b2e2a8edf7d46e48"
+   ]
+  },
+  "cal-R-target-flow@0.5-maze-flow@0.5-2": {
+   "layout": "data/layouts/suite/maze_2.json",
+   "motion": "translate4",
+   "fleet": "5x2x2,2x3x3,9x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 65560,
+   "tag": "cal-R-target-flow@0.5-maze-flow@0.5-2",
+   "setting": "R",
+   "agents": 16,
+   "map_type": "maze",
+   "map_seed": 2,
+   "structure": "flow@0.5",
+   "structure_name": "flow@0.5",
+   "only": [
+    "107ab9d5ad3d1d16"
+   ]
+  },
+  "cal-R-target-flow@0.5-rooms-flow@0.5-2": {
+   "layout": "data/layouts/suite/rooms_2.json",
+   "motion": "translate4",
+   "fleet": "24x2x2,12x3x3,49x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 56171,
+   "tag": "cal-R-target-flow@0.5-rooms-flow@0.5-2",
+   "setting": "R",
+   "agents": 85,
+   "map_type": "rooms",
+   "map_seed": 2,
+   "structure": "flow@0.5",
+   "structure_name": "flow@0.5",
+   "only": [
+    "94de35047737e0df",
+    "6314522b7350dbb3"
+   ]
+  },
+  "cal-R-target-flow@0.5-warehouse-flow@0.5-2": {
+   "layout": "data/layouts/suite/warehouse_2.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 54230,
+   "tag": "cal-R-target-flow@0.5-warehouse-flow@0.5-2",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse",
+   "map_seed": 2,
+   "structure": "flow@0.5",
+   "structure_name": "flow@0.5",
+   "only": [
+    "9850dd8433b9256a",
+    "6b7c0eb1b3bc78e4"
+   ]
+  },
+  "cal-R-target-flow@0.5-warehouse-deep-flow@0.5-2": {
+   "layout": "data/layouts/suite/warehouse-deep_2.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 51670,
+   "tag": "cal-R-target-flow@0.5-warehouse-deep-flow@0.5-2",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 2,
+   "structure": "flow@0.5",
+   "structure_name": "flow@0.5",
+   "only": [
+    "55298283fb88bada",
+    "cf1623953f7b0b2b"
+   ]
+  },
+  "cal-R-target-flow@0.5-warehouse-wide-flow@0.5-2": {
+   "layout": "data/layouts/suite/warehouse-wide_2.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 65060,
+   "tag": "cal-R-target-flow@0.5-warehouse-wide-flow@0.5-2",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse-wide",
+   "map_seed": 2,
+   "structure": "flow@0.5",
+   "structure_name": "flow@0.5",
+   "only": [
+    "7d831d1f451dd8b8",
+    "b2acbc9fe4df2259"
+   ]
+  },
+  "cal-R-target-flow@0.5-blocks-flow@0.5-3": {
+   "layout": "data/layouts/suite/blocks_3.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 57769,
+   "tag": "cal-R-target-flow@0.5-blocks-flow@0.5-3",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 3,
+   "structure": "flow@0.5",
+   "structure_name": "flow@0.5",
+   "only": [
+    "d868068c1edbd99e"
+   ]
+  },
+  "cal-R-target-flow@0.5-empty-flow@0.5-3": {
+   "layout": "data/layouts/suite/empty_3.json",
+   "motion": "translate4",
+   "fleet": "46x2x2,23x3x3,91x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 55022,
+   "tag": "cal-R-target-flow@0.5-empty-flow@0.5-3",
+   "setting": "R",
+   "agents": 160,
+   "map_type": "empty",
+   "map_seed": 3,
+   "structure": "flow@0.5",
+   "structure_name": "flow@0.5",
+   "only": [
+    "e415bed39918dc1e"
+   ]
+  },
+  "cal-R-target-flow@0.5-rooms-flow@0.5-3": {
+   "layout": "data/layouts/suite/rooms_3.json",
+   "motion": "translate4",
+   "fleet": "24x2x2,12x3x3,49x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 49885,
+   "tag": "cal-R-target-flow@0.5-rooms-flow@0.5-3",
+   "setting": "R",
+   "agents": 85,
+   "map_type": "rooms",
+   "map_seed": 3,
+   "structure": "flow@0.5",
+   "structure_name": "flow@0.5",
+   "only": [
+    "6a68fdafcc282ff3"
+   ]
+  },
+  "cal-R-target-flow@0.5-warehouse-flow@0.5-3": {
+   "layout": "data/layouts/suite/warehouse_3.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 50944,
+   "tag": "cal-R-target-flow@0.5-warehouse-flow@0.5-3",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse",
+   "map_seed": 3,
+   "structure": "flow@0.5",
+   "structure_name": "flow@0.5",
+   "only": [
+    "9bc5fb2845f8de81"
+   ]
+  },
+  "cal-R-target-flow@0.5-warehouse-deep-flow@0.5-3": {
+   "layout": "data/layouts/suite/warehouse-deep_3.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 53472,
+   "tag": "cal-R-target-flow@0.5-warehouse-deep-flow@0.5-3",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 3,
+   "structure": "flow@0.5",
+   "structure_name": "flow@0.5",
+   "only": [
+    "330a8f57e8ee7253"
+   ]
+  },
+  "cal-R-target-flow@0.5-warehouse-wide-flow@0.5-3": {
+   "layout": "data/layouts/suite/warehouse-wide_3.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 65586,
+   "tag": "cal-R-target-flow@0.5-warehouse-wide-flow@0.5-3",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse-wide",
+   "map_seed": 3,
+   "structure": "flow@0.5",
+   "structure_name": "flow@0.5",
+   "only": [
+    "3bfa6ae1b2dc7b9d"
+   ]
+  },
+  "cal-R-target-flow@0.5-blocks-flow@0.5-4": {
+   "layout": "data/layouts/suite/blocks_4.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 53290,
+   "tag": "cal-R-target-flow@0.5-blocks-flow@0.5-4",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 4,
+   "structure": "flow@0.5",
+   "structure_name": "flow@0.5",
+   "only": [
+    "b2d9c1020a69d7ee"
+   ]
+  },
+  "cal-R-target-flow@0.5-empty-flow@0.5-4": {
+   "layout": "data/layouts/suite/empty_4.json",
+   "motion": "translate4",
+   "fleet": "46x2x2,23x3x3,91x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 52429,
+   "tag": "cal-R-target-flow@0.5-empty-flow@0.5-4",
+   "setting": "R",
+   "agents": 160,
+   "map_type": "empty",
+   "map_seed": 4,
+   "structure": "flow@0.5",
+   "structure_name": "flow@0.5",
+   "only": [
+    "ff86f8ff564af5a7"
+   ]
+  },
+  "cal-R-target-flow@0.5-rooms-flow@0.5-4": {
+   "layout": "data/layouts/suite/rooms_4.json",
+   "motion": "translate4",
+   "fleet": "24x2x2,12x3x3,49x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 56862,
+   "tag": "cal-R-target-flow@0.5-rooms-flow@0.5-4",
+   "setting": "R",
+   "agents": 85,
+   "map_type": "rooms",
+   "map_seed": 4,
+   "structure": "flow@0.5",
+   "structure_name": "flow@0.5",
+   "only": [
+    "c114c789a6195331"
+   ]
+  },
+  "cal-R-target-flow@0.5-warehouse-flow@0.5-4": {
+   "layout": "data/layouts/suite/warehouse_4.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 61379,
+   "tag": "cal-R-target-flow@0.5-warehouse-flow@0.5-4",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse",
+   "map_seed": 4,
+   "structure": "flow@0.5",
+   "structure_name": "flow@0.5",
+   "only": [
+    "95945446f1920682"
+   ]
+  },
+  "cal-R-target-flow@0.5-warehouse-deep-flow@0.5-4": {
+   "layout": "data/layouts/suite/warehouse-deep_4.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 61091,
+   "tag": "cal-R-target-flow@0.5-warehouse-deep-flow@0.5-4",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 4,
+   "structure": "flow@0.5",
+   "structure_name": "flow@0.5",
+   "only": [
+    "4866f835004dec8e"
+   ]
+  },
+  "cal-R-target-flow@0.5-warehouse-wide-flow@0.5-4": {
+   "layout": "data/layouts/suite/warehouse-wide_4.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 63825,
+   "tag": "cal-R-target-flow@0.5-warehouse-wide-flow@0.5-4",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse-wide",
+   "map_seed": 4,
+   "structure": "flow@0.5",
+   "structure_name": "flow@0.5",
+   "only": [
+    "09ab5422358528f5"
+   ]
+  },
+  "cal-R-target-swap-blocks-swap-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 49741,
+   "tag": "cal-R-target-swap-blocks-swap-1",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 1,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "bee54b8617b4412d",
+    "9f9a9cc7b1640b97"
+   ]
+  },
+  "cal-R-target-swap-maze-swap-1": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "translate4",
+   "fleet": "5x2x2,2x3x3,9x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 62270,
+   "tag": "cal-R-target-swap-maze-swap-1",
+   "setting": "R",
+   "agents": 16,
+   "map_type": "maze",
+   "map_seed": 1,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "981c3028d618e01f"
+   ]
+  },
+  "cal-R-target-swap-rooms-swap-1": {
+   "layout": "data/layouts/suite/rooms_1.json",
+   "motion": "translate4",
+   "fleet": "24x2x2,12x3x3,49x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 62435,
+   "tag": "cal-R-target-swap-rooms-swap-1",
+   "setting": "R",
+   "agents": 85,
+   "map_type": "rooms",
+   "map_seed": 1,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "53d00ea2e1a993bd"
+   ]
+  },
+  "cal-R-target-swap-warehouse-swap-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 58787,
+   "tag": "cal-R-target-swap-warehouse-swap-1",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse",
+   "map_seed": 1,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "b02354b9bef1a4d5",
+    "e9209f33f50a247a"
+   ]
+  },
+  "cal-R-target-swap-warehouse-deep-swap-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 64849,
+   "tag": "cal-R-target-swap-warehouse-deep-swap-1",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 1,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "a37a04f308b04f19",
+    "2097cc0d57312c78"
+   ]
+  },
+  "cal-R-target-swap-warehouse-wide-swap-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 57033,
+   "tag": "cal-R-target-swap-warehouse-wide-swap-1",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse-wide",
+   "map_seed": 1,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "e84ec945d6dc2267",
+    "5b9b3d6c3e8dea53"
+   ]
+  },
+  "cal-R-target-swap-blocks-swap-2": {
+   "layout": "data/layouts/suite/blocks_2.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 55527,
+   "tag": "cal-R-target-swap-blocks-swap-2",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 2,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "1896cbcd77b187cf",
+    "6cdcdf1c717898fb"
+   ]
+  },
+  "cal-R-target-swap-maze-swap-2": {
+   "layout": "data/layouts/suite/maze_2.json",
+   "motion": "translate4",
+   "fleet": "5x2x2,2x3x3,9x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 61204,
+   "tag": "cal-R-target-swap-maze-swap-2",
+   "setting": "R",
+   "agents": 16,
+   "map_type": "maze",
+   "map_seed": 2,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "64cf114804f7e462"
+   ]
+  },
+  "cal-R-target-swap-warehouse-swap-2": {
+   "layout": "data/layouts/suite/warehouse_2.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 63561,
+   "tag": "cal-R-target-swap-warehouse-swap-2",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse",
+   "map_seed": 2,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "138bfee891aeb1c0",
+    "221d008bb4be4c58"
+   ]
+  },
+  "cal-R-target-swap-warehouse-deep-swap-2": {
+   "layout": "data/layouts/suite/warehouse-deep_2.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 68315,
+   "tag": "cal-R-target-swap-warehouse-deep-swap-2",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 2,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "0e73b90a64af8490",
+    "f0a3322005222e7b"
+   ]
+  },
+  "cal-R-target-swap-warehouse-wide-swap-2": {
+   "layout": "data/layouts/suite/warehouse-wide_2.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 55139,
+   "tag": "cal-R-target-swap-warehouse-wide-swap-2",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse-wide",
+   "map_seed": 2,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "63fde29e4537094e",
+    "baa424512003b387"
+   ]
+  },
+  "cal-R-target-swap-blocks-swap-3": {
+   "layout": "data/layouts/suite/blocks_3.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 66065,
+   "tag": "cal-R-target-swap-blocks-swap-3",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 3,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "3df689cc78de12a1"
+   ]
+  },
+  "cal-R-target-swap-maze-swap-3": {
+   "layout": "data/layouts/suite/maze_3.json",
+   "motion": "translate4",
+   "fleet": "5x2x2,2x3x3,9x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 49122,
+   "tag": "cal-R-target-swap-maze-swap-3",
+   "setting": "R",
+   "agents": 16,
+   "map_type": "maze",
+   "map_seed": 3,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "d32ee87045749a5f"
+   ]
+  },
+  "cal-R-target-swap-rooms-swap-3": {
+   "layout": "data/layouts/suite/rooms_3.json",
+   "motion": "translate4",
+   "fleet": "24x2x2,12x3x3,49x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 58303,
+   "tag": "cal-R-target-swap-rooms-swap-3",
+   "setting": "R",
+   "agents": 85,
+   "map_type": "rooms",
+   "map_seed": 3,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "0121d95db4fefa2b"
+   ]
+  },
+  "cal-R-target-swap-warehouse-swap-3": {
+   "layout": "data/layouts/suite/warehouse_3.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 59327,
+   "tag": "cal-R-target-swap-warehouse-swap-3",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse",
+   "map_seed": 3,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "93cc464a24c103cf"
+   ]
+  },
+  "cal-R-target-swap-empty-swap-4": {
+   "layout": "data/layouts/suite/empty_4.json",
+   "motion": "translate4",
+   "fleet": "46x2x2,23x3x3,91x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 49289,
+   "tag": "cal-R-target-swap-empty-swap-4",
+   "setting": "R",
+   "agents": 160,
+   "map_type": "empty",
+   "map_seed": 4,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "8e3d29526b09c656"
+   ]
+  },
+  "cal-R-target-swap-maze-swap-4": {
+   "layout": "data/layouts/suite/maze_4.json",
+   "motion": "translate4",
+   "fleet": "5x2x2,2x3x3,9x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 64961,
+   "tag": "cal-R-target-swap-maze-swap-4",
+   "setting": "R",
+   "agents": 16,
+   "map_type": "maze",
+   "map_seed": 4,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "7cfebbce3e1fd94f"
+   ]
+  },
+  "cal-R-target-swap-rooms-swap-4": {
+   "layout": "data/layouts/suite/rooms_4.json",
+   "motion": "translate4",
+   "fleet": "24x2x2,12x3x3,49x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 54556,
+   "tag": "cal-R-target-swap-rooms-swap-4",
+   "setting": "R",
+   "agents": 85,
+   "map_type": "rooms",
+   "map_seed": 4,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "9417c4ff56cb765b"
+   ]
+  },
+  "cal-R-target-swap-warehouse-swap-4": {
+   "layout": "data/layouts/suite/warehouse_4.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 52892,
+   "tag": "cal-R-target-swap-warehouse-swap-4",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse",
+   "map_seed": 4,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "1d1d84f62c232570"
+   ]
+  },
+  "cal-R-target-swap-warehouse-deep-swap-4": {
+   "layout": "data/layouts/suite/warehouse-deep_4.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 67726,
+   "tag": "cal-R-target-swap-warehouse-deep-swap-4",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 4,
+   "structure": "swap",
+   "structure_name": "swap",
+   "only": [
+    "f832f4ba0371237a"
+   ]
+  },
+  "cal-R-target-swap@0.5-blocks-swap@0.5-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 55314,
+   "tag": "cal-R-target-swap@0.5-blocks-swap@0.5-1",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 1,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "3344985582dc31d1",
+    "2656880d522806af"
+   ]
+  },
+  "cal-R-target-swap@0.5-empty-swap@0.5-1": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "translate4",
+   "fleet": "46x2x2,23x3x3,91x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 57186,
+   "tag": "cal-R-target-swap@0.5-empty-swap@0.5-1",
+   "setting": "R",
+   "agents": 160,
+   "map_type": "empty",
+   "map_seed": 1,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "c946c520186fb256",
+    "d6076d5344d1ab44"
+   ]
+  },
+  "cal-R-target-swap@0.5-maze-swap@0.5-1": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "translate4",
+   "fleet": "5x2x2,2x3x3,9x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 59492,
+   "tag": "cal-R-target-swap@0.5-maze-swap@0.5-1",
+   "setting": "R",
+   "agents": 16,
+   "map_type": "maze",
+   "map_seed": 1,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "e7d801f732471aeb",
+    "7b5fb726578bca97"
+   ]
+  },
+  "cal-R-target-swap@0.5-rooms-swap@0.5-1": {
+   "layout": "data/layouts/suite/rooms_1.json",
+   "motion": "translate4",
+   "fleet": "24x2x2,12x3x3,49x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 65969,
+   "tag": "cal-R-target-swap@0.5-rooms-swap@0.5-1",
+   "setting": "R",
+   "agents": 85,
+   "map_type": "rooms",
+   "map_seed": 1,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "19e4d26648efe386"
+   ]
+  },
+  "cal-R-target-swap@0.5-warehouse-swap@0.5-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 60948,
+   "tag": "cal-R-target-swap@0.5-warehouse-swap@0.5-1",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse",
+   "map_seed": 1,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "6a82859d5abadadb",
+    "87fbdedf14cc150c"
+   ]
+  },
+  "cal-R-target-swap@0.5-warehouse-deep-swap@0.5-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 50703,
+   "tag": "cal-R-target-swap@0.5-warehouse-deep-swap@0.5-1",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 1,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "54b0c0a4c137aff4",
+    "76547c5dc7345137"
+   ]
+  },
+  "cal-R-target-swap@0.5-empty-swap@0.5-2": {
+   "layout": "data/layouts/suite/empty_2.json",
+   "motion": "translate4",
+   "fleet": "46x2x2,23x3x3,91x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 63208,
+   "tag": "cal-R-target-swap@0.5-empty-swap@0.5-2",
+   "setting": "R",
+   "agents": 160,
+   "map_type": "empty",
+   "map_seed": 2,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "8e47db61df0e8b7f"
+   ]
+  },
+  "cal-R-target-swap@0.5-maze-swap@0.5-2": {
+   "layout": "data/layouts/suite/maze_2.json",
+   "motion": "translate4",
+   "fleet": "5x2x2,2x3x3,9x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 63342,
+   "tag": "cal-R-target-swap@0.5-maze-swap@0.5-2",
+   "setting": "R",
+   "agents": 16,
+   "map_type": "maze",
+   "map_seed": 2,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "4b33e654c57aa2be"
+   ]
+  },
+  "cal-R-target-swap@0.5-warehouse-swap@0.5-2": {
+   "layout": "data/layouts/suite/warehouse_2.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 63422,
+   "tag": "cal-R-target-swap@0.5-warehouse-swap@0.5-2",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse",
+   "map_seed": 2,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "73b1d6f373e3c04c",
+    "d3d4064e832f4ec6"
+   ]
+  },
+  "cal-R-target-swap@0.5-warehouse-deep-swap@0.5-2": {
+   "layout": "data/layouts/suite/warehouse-deep_2.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 53829,
+   "tag": "cal-R-target-swap@0.5-warehouse-deep-swap@0.5-2",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 2,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "7fdfee04d49562a7",
+    "9e17df2481e807f1"
+   ]
+  },
+  "cal-R-target-swap@0.5-warehouse-wide-swap@0.5-2": {
+   "layout": "data/layouts/suite/warehouse-wide_2.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 62263,
+   "tag": "cal-R-target-swap@0.5-warehouse-wide-swap@0.5-2",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse-wide",
+   "map_seed": 2,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "1373467c486a89d0",
+    "36178609ccd9b616"
+   ]
+  },
+  "cal-R-target-swap@0.5-empty-swap@0.5-3": {
+   "layout": "data/layouts/suite/empty_3.json",
+   "motion": "translate4",
+   "fleet": "46x2x2,23x3x3,91x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 65566,
+   "tag": "cal-R-target-swap@0.5-empty-swap@0.5-3",
+   "setting": "R",
+   "agents": 160,
+   "map_type": "empty",
+   "map_seed": 3,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "68ca3b0468ce2a05"
+   ]
+  },
+  "cal-R-target-swap@0.5-rooms-swap@0.5-3": {
+   "layout": "data/layouts/suite/rooms_3.json",
+   "motion": "translate4",
+   "fleet": "24x2x2,12x3x3,49x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 52781,
+   "tag": "cal-R-target-swap@0.5-rooms-swap@0.5-3",
+   "setting": "R",
+   "agents": 85,
+   "map_type": "rooms",
+   "map_seed": 3,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "602d9d65a012dd79"
+   ]
+  },
+  "cal-R-target-swap@0.5-warehouse-swap@0.5-3": {
+   "layout": "data/layouts/suite/warehouse_3.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 56584,
+   "tag": "cal-R-target-swap@0.5-warehouse-swap@0.5-3",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse",
+   "map_seed": 3,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "1c90ca1a9541d6c3"
+   ]
+  },
+  "cal-R-target-swap@0.5-warehouse-wide-swap@0.5-3": {
+   "layout": "data/layouts/suite/warehouse-wide_3.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 55937,
+   "tag": "cal-R-target-swap@0.5-warehouse-wide-swap@0.5-3",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse-wide",
+   "map_seed": 3,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "410748ba5c18a9b9"
+   ]
+  },
+  "cal-R-target-swap@0.5-blocks-swap@0.5-4": {
+   "layout": "data/layouts/suite/blocks_4.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 60269,
+   "tag": "cal-R-target-swap@0.5-blocks-swap@0.5-4",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 4,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "e491d3dc27a454fb"
+   ]
+  },
+  "cal-R-target-swap@0.5-maze-swap@0.5-4": {
+   "layout": "data/layouts/suite/maze_4.json",
+   "motion": "translate4",
+   "fleet": "5x2x2,2x3x3,9x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 65115,
+   "tag": "cal-R-target-swap@0.5-maze-swap@0.5-4",
+   "setting": "R",
+   "agents": 16,
+   "map_type": "maze",
+   "map_seed": 4,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "d3b4edb5e6d1f8cb"
+   ]
+  },
+  "cal-R-target-swap@0.5-rooms-swap@0.5-4": {
+   "layout": "data/layouts/suite/rooms_4.json",
+   "motion": "translate4",
+   "fleet": "24x2x2,12x3x3,49x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 49134,
+   "tag": "cal-R-target-swap@0.5-rooms-swap@0.5-4",
+   "setting": "R",
+   "agents": 85,
+   "map_type": "rooms",
+   "map_seed": 4,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "c58cab36c1f23aa1"
+   ]
+  },
+  "cal-R-target-swap@0.5-warehouse-swap@0.5-4": {
+   "layout": "data/layouts/suite/warehouse_4.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 57099,
+   "tag": "cal-R-target-swap@0.5-warehouse-swap@0.5-4",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse",
+   "map_seed": 4,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "4dc919e53312b614"
+   ]
+  },
+  "cal-R-target-swap@0.5-warehouse-deep-swap@0.5-4": {
+   "layout": "data/layouts/suite/warehouse-deep_4.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 62288,
+   "tag": "cal-R-target-swap@0.5-warehouse-deep-swap@0.5-4",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 4,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "b3705d252e2d5adf"
+   ]
+  },
+  "cal-R-target-swap@0.5-warehouse-wide-swap@0.5-4": {
+   "layout": "data/layouts/suite/warehouse-wide_4.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 63874,
+   "tag": "cal-R-target-swap@0.5-warehouse-wide-swap@0.5-4",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse-wide",
+   "map_seed": 4,
+   "structure": "swap@0.5",
+   "structure_name": "swap@0.5",
+   "only": [
+    "a783641b75f7c277"
+   ]
+  },
+  "cal-R-target-stations-blocks-stations-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 68562,
+   "tag": "cal-R-target-stations-blocks-stations-1",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 1,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "adc689b76559dcbf",
+    "614ce57b07c4aeac"
+   ]
+  },
+  "cal-R-target-stations-empty-stations-1": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "translate4",
+   "fleet": "46x2x2,23x3x3,91x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 55816,
+   "tag": "cal-R-target-stations-empty-stations-1",
+   "setting": "R",
+   "agents": 160,
+   "map_type": "empty",
+   "map_seed": 1,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "a71c4076a3450ed1",
+    "b2fdd2f279a6def9"
+   ]
+  },
+  "cal-R-target-stations-maze-stations-1": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "translate4",
+   "fleet": "5x2x2,2x3x3,9x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 67952,
+   "tag": "cal-R-target-stations-maze-stations-1",
+   "setting": "R",
+   "agents": 16,
+   "map_type": "maze",
+   "map_seed": 1,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "155e193ed9435cce"
+   ]
+  },
+  "cal-R-target-stations-rooms-stations-1": {
+   "layout": "data/layouts/suite/rooms_1.json",
+   "motion": "translate4",
+   "fleet": "24x2x2,12x3x3,49x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 54235,
+   "tag": "cal-R-target-stations-rooms-stations-1",
+   "setting": "R",
+   "agents": 85,
+   "map_type": "rooms",
+   "map_seed": 1,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "48f24e271255bae8",
+    "9a2f26459d0dbee5"
+   ]
+  },
+  "cal-R-target-stations-warehouse-stations-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 62915,
+   "tag": "cal-R-target-stations-warehouse-stations-1",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse",
+   "map_seed": 1,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "d9983afc2e0af97e",
+    "2662f6557beb2dc0"
+   ]
+  },
+  "cal-R-target-stations-warehouse-deep-stations-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 57153,
+   "tag": "cal-R-target-stations-warehouse-deep-stations-1",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 1,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "73787278e7bcc0c8",
+    "84e037fbd60fd8cf"
+   ]
+  },
+  "cal-R-target-stations-warehouse-wide-stations-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 61587,
+   "tag": "cal-R-target-stations-warehouse-wide-stations-1",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse-wide",
+   "map_seed": 1,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "8fa50892feebec60",
+    "494dd44ed04e52e1"
+   ]
+  },
+  "cal-R-target-stations-blocks-stations-2": {
+   "layout": "data/layouts/suite/blocks_2.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 54648,
+   "tag": "cal-R-target-stations-blocks-stations-2",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 2,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "a1cf30f6c1ea6611",
+    "57b4137c95222672"
+   ]
+  },
+  "cal-R-target-stations-empty-stations-2": {
+   "layout": "data/layouts/suite/empty_2.json",
+   "motion": "translate4",
+   "fleet": "46x2x2,23x3x3,91x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 64898,
+   "tag": "cal-R-target-stations-empty-stations-2",
+   "setting": "R",
+   "agents": 160,
+   "map_type": "empty",
+   "map_seed": 2,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "af1b0f1527b8d6c0",
+    "f95b4d22e18b7526"
+   ]
+  },
+  "cal-R-target-stations-maze-stations-2": {
+   "layout": "data/layouts/suite/maze_2.json",
+   "motion": "translate4",
+   "fleet": "5x2x2,2x3x3,9x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 58234,
+   "tag": "cal-R-target-stations-maze-stations-2",
+   "setting": "R",
+   "agents": 16,
+   "map_type": "maze",
+   "map_seed": 2,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "c388e9c9c60bb863",
+    "318a70eca8e26104"
+   ]
+  },
+  "cal-R-target-stations-rooms-stations-2": {
+   "layout": "data/layouts/suite/rooms_2.json",
+   "motion": "translate4",
+   "fleet": "24x2x2,12x3x3,49x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 59665,
+   "tag": "cal-R-target-stations-rooms-stations-2",
+   "setting": "R",
+   "agents": 85,
+   "map_type": "rooms",
+   "map_seed": 2,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "eceb8053db5e7752",
+    "d8806184d0c0dcfb"
+   ]
+  },
+  "cal-R-target-stations-warehouse-stations-2": {
+   "layout": "data/layouts/suite/warehouse_2.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 57449,
+   "tag": "cal-R-target-stations-warehouse-stations-2",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse",
+   "map_seed": 2,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "592c9c782bc83430",
+    "3525b6a9f2bfcf47"
+   ]
+  },
+  "cal-R-target-stations-warehouse-deep-stations-2": {
+   "layout": "data/layouts/suite/warehouse-deep_2.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 63755,
+   "tag": "cal-R-target-stations-warehouse-deep-stations-2",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 2,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "e88eb21cd3ee3cc8",
+    "ca5028ae9444c562"
+   ]
+  },
+  "cal-R-target-stations-warehouse-wide-stations-2": {
+   "layout": "data/layouts/suite/warehouse-wide_2.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 50649,
+   "tag": "cal-R-target-stations-warehouse-wide-stations-2",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse-wide",
+   "map_seed": 2,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "f4596d6c6f944ebd",
+    "73daa434dcb3f39e"
+   ]
+  },
+  "cal-R-target-stations-blocks-stations-3": {
+   "layout": "data/layouts/suite/blocks_3.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 52814,
+   "tag": "cal-R-target-stations-blocks-stations-3",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 3,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "37c120e36ec52214"
+   ]
+  },
+  "cal-R-target-stations-empty-stations-3": {
+   "layout": "data/layouts/suite/empty_3.json",
+   "motion": "translate4",
+   "fleet": "46x2x2,23x3x3,91x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 51252,
+   "tag": "cal-R-target-stations-empty-stations-3",
+   "setting": "R",
+   "agents": 160,
+   "map_type": "empty",
+   "map_seed": 3,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "2dd29b4cb5b9a6e5"
+   ]
+  },
+  "cal-R-target-stations-rooms-stations-3": {
+   "layout": "data/layouts/suite/rooms_3.json",
+   "motion": "translate4",
+   "fleet": "24x2x2,12x3x3,49x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 62727,
+   "tag": "cal-R-target-stations-rooms-stations-3",
+   "setting": "R",
+   "agents": 85,
+   "map_type": "rooms",
+   "map_seed": 3,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "74040ab7fda5e5ae"
+   ]
+  },
+  "cal-R-target-stations-warehouse-stations-3": {
+   "layout": "data/layouts/suite/warehouse_3.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 60095,
+   "tag": "cal-R-target-stations-warehouse-stations-3",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse",
+   "map_seed": 3,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "06e6dc94b82b69dd"
+   ]
+  },
+  "cal-R-target-stations-warehouse-deep-stations-3": {
+   "layout": "data/layouts/suite/warehouse-deep_3.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 53405,
+   "tag": "cal-R-target-stations-warehouse-deep-stations-3",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 3,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "ef286f192dca240e"
+   ]
+  },
+  "cal-R-target-stations-warehouse-wide-stations-3": {
+   "layout": "data/layouts/suite/warehouse-wide_3.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 60239,
+   "tag": "cal-R-target-stations-warehouse-wide-stations-3",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse-wide",
+   "map_seed": 3,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "88a254272e8a288c"
+   ]
+  },
+  "cal-R-target-stations-blocks-stations-4": {
+   "layout": "data/layouts/suite/blocks_4.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 60301,
+   "tag": "cal-R-target-stations-blocks-stations-4",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 4,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "9cb340a106f7d781"
+   ]
+  },
+  "cal-R-target-stations-empty-stations-4": {
+   "layout": "data/layouts/suite/empty_4.json",
+   "motion": "translate4",
+   "fleet": "46x2x2,23x3x3,91x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 62487,
+   "tag": "cal-R-target-stations-empty-stations-4",
+   "setting": "R",
+   "agents": 160,
+   "map_type": "empty",
+   "map_seed": 4,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "2e805724541dede9"
+   ]
+  },
+  "cal-R-target-stations-maze-stations-4": {
+   "layout": "data/layouts/suite/maze_4.json",
+   "motion": "translate4",
+   "fleet": "5x2x2,2x3x3,9x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 61807,
+   "tag": "cal-R-target-stations-maze-stations-4",
+   "setting": "R",
+   "agents": 16,
+   "map_type": "maze",
+   "map_seed": 4,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "539a8a656bd64394"
+   ]
+  },
+  "cal-R-target-stations-rooms-stations-4": {
+   "layout": "data/layouts/suite/rooms_4.json",
+   "motion": "translate4",
+   "fleet": "24x2x2,12x3x3,49x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 54436,
+   "tag": "cal-R-target-stations-rooms-stations-4",
+   "setting": "R",
+   "agents": 85,
+   "map_type": "rooms",
+   "map_seed": 4,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "bba6e47139f3bdda"
+   ]
+  },
+  "cal-R-target-stations-warehouse-stations-4": {
+   "layout": "data/layouts/suite/warehouse_4.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 51548,
+   "tag": "cal-R-target-stations-warehouse-stations-4",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse",
+   "map_seed": 4,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "c6a69af875c35c89"
+   ]
+  },
+  "cal-R-target-stations-warehouse-deep-stations-4": {
+   "layout": "data/layouts/suite/warehouse-deep_4.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 68318,
+   "tag": "cal-R-target-stations-warehouse-deep-stations-4",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 4,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "c84bfb799deed892"
+   ]
+  },
+  "cal-R-target-stations-warehouse-wide-stations-4": {
+   "layout": "data/layouts/suite/warehouse-wide_4.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 53964,
+   "tag": "cal-R-target-stations-warehouse-wide-stations-4",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse-wide",
+   "map_seed": 4,
+   "structure": "stations",
+   "structure_name": "stations",
+   "only": [
+    "437c447b659eea00"
+   ]
+  },
+  "cal-R-target-stations@0.4-blocks-stations@0.4-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 53630,
+   "tag": "cal-R-target-stations@0.4-blocks-stations@0.4-1",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 1,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "3323c5bf664d29ff",
+    "0b953024a3a9d0d1"
+   ]
+  },
+  "cal-R-target-stations@0.4-empty-stations@0.4-1": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "translate4",
+   "fleet": "46x2x2,23x3x3,91x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 52207,
+   "tag": "cal-R-target-stations@0.4-empty-stations@0.4-1",
+   "setting": "R",
+   "agents": 160,
+   "map_type": "empty",
+   "map_seed": 1,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "8828d43ab7e092dd",
+    "74deb4a487ebcb07"
+   ]
+  },
+  "cal-R-target-stations@0.4-maze-stations@0.4-1": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "translate4",
+   "fleet": "5x2x2,2x3x3,9x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 58690,
+   "tag": "cal-R-target-stations@0.4-maze-stations@0.4-1",
+   "setting": "R",
+   "agents": 16,
+   "map_type": "maze",
+   "map_seed": 1,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "ff8a6f51b5f21729",
+    "3293986a41c59148"
+   ]
+  },
+  "cal-R-target-stations@0.4-rooms-stations@0.4-1": {
+   "layout": "data/layouts/suite/rooms_1.json",
+   "motion": "translate4",
+   "fleet": "24x2x2,12x3x3,49x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 57700,
+   "tag": "cal-R-target-stations@0.4-rooms-stations@0.4-1",
+   "setting": "R",
+   "agents": 85,
+   "map_type": "rooms",
+   "map_seed": 1,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "36563e4edf3bc8ff",
+    "79f5bb9ecb2bf3a2"
+   ]
+  },
+  "cal-R-target-stations@0.4-warehouse-stations@0.4-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 53534,
+   "tag": "cal-R-target-stations@0.4-warehouse-stations@0.4-1",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse",
+   "map_seed": 1,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "c73364e45d8e40ab",
+    "cfd799c40366f4d7"
+   ]
+  },
+  "cal-R-target-stations@0.4-warehouse-deep-stations@0.4-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 62581,
+   "tag": "cal-R-target-stations@0.4-warehouse-deep-stations@0.4-1",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 1,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "f91323f7efbc3965",
+    "399e6dd002ca7ba7"
+   ]
+  },
+  "cal-R-target-stations@0.4-warehouse-wide-stations@0.4-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 62519,
+   "tag": "cal-R-target-stations@0.4-warehouse-wide-stations@0.4-1",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse-wide",
+   "map_seed": 1,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "edd6cd9a245021ef",
+    "5369ebbdd2077b59"
+   ]
+  },
+  "cal-R-target-stations@0.4-blocks-stations@0.4-2": {
+   "layout": "data/layouts/suite/blocks_2.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 59828,
+   "tag": "cal-R-target-stations@0.4-blocks-stations@0.4-2",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 2,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "0e6bd181fa53dd29",
+    "19576fa34e2d6a78"
+   ]
+  },
+  "cal-R-target-stations@0.4-empty-stations@0.4-2": {
+   "layout": "data/layouts/suite/empty_2.json",
+   "motion": "translate4",
+   "fleet": "46x2x2,23x3x3,91x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 64613,
+   "tag": "cal-R-target-stations@0.4-empty-stations@0.4-2",
+   "setting": "R",
+   "agents": 160,
+   "map_type": "empty",
+   "map_seed": 2,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "6555899e3645e09a",
+    "e270aa9849aa0b23"
+   ]
+  },
+  "cal-R-target-stations@0.4-maze-stations@0.4-2": {
+   "layout": "data/layouts/suite/maze_2.json",
+   "motion": "translate4",
+   "fleet": "5x2x2,2x3x3,9x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 54952,
+   "tag": "cal-R-target-stations@0.4-maze-stations@0.4-2",
+   "setting": "R",
+   "agents": 16,
+   "map_type": "maze",
+   "map_seed": 2,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "da947efb8807715e",
+    "e12665a4e6035317"
+   ]
+  },
+  "cal-R-target-stations@0.4-rooms-stations@0.4-2": {
+   "layout": "data/layouts/suite/rooms_2.json",
+   "motion": "translate4",
+   "fleet": "24x2x2,12x3x3,49x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 52238,
+   "tag": "cal-R-target-stations@0.4-rooms-stations@0.4-2",
+   "setting": "R",
+   "agents": 85,
+   "map_type": "rooms",
+   "map_seed": 2,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "7a78b026f37f996f"
+   ]
+  },
+  "cal-R-target-stations@0.4-warehouse-stations@0.4-2": {
+   "layout": "data/layouts/suite/warehouse_2.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 57844,
+   "tag": "cal-R-target-stations@0.4-warehouse-stations@0.4-2",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse",
+   "map_seed": 2,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "e863f6344e21acf4",
+    "e47fb1e078950ca6"
+   ]
+  },
+  "cal-R-target-stations@0.4-warehouse-deep-stations@0.4-2": {
+   "layout": "data/layouts/suite/warehouse-deep_2.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 61535,
+   "tag": "cal-R-target-stations@0.4-warehouse-deep-stations@0.4-2",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 2,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "87538eaf69c73c92",
+    "985466a495817175"
+   ]
+  },
+  "cal-R-target-stations@0.4-warehouse-wide-stations@0.4-2": {
+   "layout": "data/layouts/suite/warehouse-wide_2.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 50589,
+   "tag": "cal-R-target-stations@0.4-warehouse-wide-stations@0.4-2",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse-wide",
+   "map_seed": 2,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "26a5b2c7bf9d39e5",
+    "b15cbd370f621b85"
+   ]
+  },
+  "cal-R-target-stations@0.4-blocks-stations@0.4-3": {
+   "layout": "data/layouts/suite/blocks_3.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 55330,
+   "tag": "cal-R-target-stations@0.4-blocks-stations@0.4-3",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 3,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "a83c35122a973207"
+   ]
+  },
+  "cal-R-target-stations@0.4-empty-stations@0.4-3": {
+   "layout": "data/layouts/suite/empty_3.json",
+   "motion": "translate4",
+   "fleet": "46x2x2,23x3x3,91x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 55187,
+   "tag": "cal-R-target-stations@0.4-empty-stations@0.4-3",
+   "setting": "R",
+   "agents": 160,
+   "map_type": "empty",
+   "map_seed": 3,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "568012a1b3f7d905"
+   ]
+  },
+  "cal-R-target-stations@0.4-maze-stations@0.4-3": {
+   "layout": "data/layouts/suite/maze_3.json",
+   "motion": "translate4",
+   "fleet": "5x2x2,2x3x3,9x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 57310,
+   "tag": "cal-R-target-stations@0.4-maze-stations@0.4-3",
+   "setting": "R",
+   "agents": 16,
+   "map_type": "maze",
+   "map_seed": 3,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "685e892aa074f37f"
+   ]
+  },
+  "cal-R-target-stations@0.4-rooms-stations@0.4-3": {
+   "layout": "data/layouts/suite/rooms_3.json",
+   "motion": "translate4",
+   "fleet": "24x2x2,12x3x3,49x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 54232,
+   "tag": "cal-R-target-stations@0.4-rooms-stations@0.4-3",
+   "setting": "R",
+   "agents": 85,
+   "map_type": "rooms",
+   "map_seed": 3,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "ac5e577489f49c0e"
+   ]
+  },
+  "cal-R-target-stations@0.4-warehouse-deep-stations@0.4-3": {
+   "layout": "data/layouts/suite/warehouse-deep_3.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 56105,
+   "tag": "cal-R-target-stations@0.4-warehouse-deep-stations@0.4-3",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 3,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "cb195d52a8edfb78"
+   ]
+  },
+  "cal-R-target-stations@0.4-warehouse-wide-stations@0.4-3": {
+   "layout": "data/layouts/suite/warehouse-wide_3.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 50219,
+   "tag": "cal-R-target-stations@0.4-warehouse-wide-stations@0.4-3",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse-wide",
+   "map_seed": 3,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "f0493071d7ea18e8"
+   ]
+  },
+  "cal-R-target-stations@0.4-blocks-stations@0.4-4": {
+   "layout": "data/layouts/suite/blocks_4.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 58177,
+   "tag": "cal-R-target-stations@0.4-blocks-stations@0.4-4",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 4,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "c140a54d29ce6726"
+   ]
+  },
+  "cal-R-target-stations@0.4-empty-stations@0.4-4": {
+   "layout": "data/layouts/suite/empty_4.json",
+   "motion": "translate4",
+   "fleet": "46x2x2,23x3x3,91x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 61648,
+   "tag": "cal-R-target-stations@0.4-empty-stations@0.4-4",
+   "setting": "R",
+   "agents": 160,
+   "map_type": "empty",
+   "map_seed": 4,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "46a301f2f343bbf7"
+   ]
+  },
+  "cal-R-target-stations@0.4-maze-stations@0.4-4": {
+   "layout": "data/layouts/suite/maze_4.json",
+   "motion": "translate4",
+   "fleet": "5x2x2,2x3x3,9x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 59037,
+   "tag": "cal-R-target-stations@0.4-maze-stations@0.4-4",
+   "setting": "R",
+   "agents": 16,
+   "map_type": "maze",
+   "map_seed": 4,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "387fc05df55392df"
+   ]
+  },
+  "cal-R-target-stations@0.4-warehouse-stations@0.4-4": {
+   "layout": "data/layouts/suite/warehouse_4.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 66881,
+   "tag": "cal-R-target-stations@0.4-warehouse-stations@0.4-4",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse",
+   "map_seed": 4,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "3266a705360dd1ef"
+   ]
+  },
+  "cal-R-target-stations@0.4-warehouse-deep-stations@0.4-4": {
+   "layout": "data/layouts/suite/warehouse-deep_4.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 56234,
+   "tag": "cal-R-target-stations@0.4-warehouse-deep-stations@0.4-4",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 4,
+   "structure": "stations@0.4",
+   "structure_name": "stations@0.4",
+   "only": [
+    "9535f3a34547bdc7"
+   ]
+  },
+  "cal-R-target-stations@0.6-blocks-stations@0.6-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 66009,
+   "tag": "cal-R-target-stations@0.6-blocks-stations@0.6-1",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 1,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "45e47b0a5963bebf",
+    "5af07c887389543d"
+   ]
+  },
+  "cal-R-target-stations@0.6-empty-stations@0.6-1": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "translate4",
+   "fleet": "46x2x2,23x3x3,91x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 51121,
+   "tag": "cal-R-target-stations@0.6-empty-stations@0.6-1",
+   "setting": "R",
+   "agents": 160,
+   "map_type": "empty",
+   "map_seed": 1,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "ae01f16cc6116bb0"
+   ]
+  },
+  "cal-R-target-stations@0.6-rooms-stations@0.6-1": {
+   "layout": "data/layouts/suite/rooms_1.json",
+   "motion": "translate4",
+   "fleet": "24x2x2,12x3x3,49x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 53882,
+   "tag": "cal-R-target-stations@0.6-rooms-stations@0.6-1",
+   "setting": "R",
+   "agents": 85,
+   "map_type": "rooms",
+   "map_seed": 1,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "3d6554c65b99e739",
+    "f3ff051b637704e2"
+   ]
+  },
+  "cal-R-target-stations@0.6-warehouse-stations@0.6-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 61503,
+   "tag": "cal-R-target-stations@0.6-warehouse-stations@0.6-1",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse",
+   "map_seed": 1,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "99f7538506ad870e",
+    "cbe4cef6824d60f2"
+   ]
+  },
+  "cal-R-target-stations@0.6-warehouse-deep-stations@0.6-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 53321,
+   "tag": "cal-R-target-stations@0.6-warehouse-deep-stations@0.6-1",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 1,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "1517e20188c422a7",
+    "92e0a610b666179d"
+   ]
+  },
+  "cal-R-target-stations@0.6-warehouse-wide-stations@0.6-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 60491,
+   "tag": "cal-R-target-stations@0.6-warehouse-wide-stations@0.6-1",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse-wide",
+   "map_seed": 1,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "15e61d6adc332083",
+    "0110c11f90ff46ba"
+   ]
+  },
+  "cal-R-target-stations@0.6-blocks-stations@0.6-2": {
+   "layout": "data/layouts/suite/blocks_2.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 63283,
+   "tag": "cal-R-target-stations@0.6-blocks-stations@0.6-2",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 2,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "9285bdb680511828",
+    "d15467db7bcd98c4"
+   ]
+  },
+  "cal-R-target-stations@0.6-empty-stations@0.6-2": {
+   "layout": "data/layouts/suite/empty_2.json",
+   "motion": "translate4",
+   "fleet": "46x2x2,23x3x3,91x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 62011,
+   "tag": "cal-R-target-stations@0.6-empty-stations@0.6-2",
+   "setting": "R",
+   "agents": 160,
+   "map_type": "empty",
+   "map_seed": 2,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "2d86cf913c6aebc1",
+    "3c5ec8aa4f1512ab"
+   ]
+  },
+  "cal-R-target-stations@0.6-maze-stations@0.6-2": {
+   "layout": "data/layouts/suite/maze_2.json",
+   "motion": "translate4",
+   "fleet": "5x2x2,2x3x3,9x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 62619,
+   "tag": "cal-R-target-stations@0.6-maze-stations@0.6-2",
+   "setting": "R",
+   "agents": 16,
+   "map_type": "maze",
+   "map_seed": 2,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "74f60ad049f166dc",
+    "ef8781c7245d8b53"
+   ]
+  },
+  "cal-R-target-stations@0.6-rooms-stations@0.6-2": {
+   "layout": "data/layouts/suite/rooms_2.json",
+   "motion": "translate4",
+   "fleet": "24x2x2,12x3x3,49x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 50960,
+   "tag": "cal-R-target-stations@0.6-rooms-stations@0.6-2",
+   "setting": "R",
+   "agents": 85,
+   "map_type": "rooms",
+   "map_seed": 2,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "754907124a69a43c",
+    "9a257ce8ac596767"
+   ]
+  },
+  "cal-R-target-stations@0.6-warehouse-stations@0.6-2": {
+   "layout": "data/layouts/suite/warehouse_2.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 56597,
+   "tag": "cal-R-target-stations@0.6-warehouse-stations@0.6-2",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse",
+   "map_seed": 2,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "e4cae5717e8a3141",
+    "89589263a936100c"
+   ]
+  },
+  "cal-R-target-stations@0.6-warehouse-deep-stations@0.6-2": {
+   "layout": "data/layouts/suite/warehouse-deep_2.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 55107,
+   "tag": "cal-R-target-stations@0.6-warehouse-deep-stations@0.6-2",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 2,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "42b7dd0e44eaac83",
+    "8036124e1fb42ca9"
+   ]
+  },
+  "cal-R-target-stations@0.6-warehouse-wide-stations@0.6-2": {
+   "layout": "data/layouts/suite/warehouse-wide_2.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 55361,
+   "tag": "cal-R-target-stations@0.6-warehouse-wide-stations@0.6-2",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse-wide",
+   "map_seed": 2,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "baa3370380c547ca",
+    "9590fcd4b6749010"
+   ]
+  },
+  "cal-R-target-stations@0.6-blocks-stations@0.6-3": {
+   "layout": "data/layouts/suite/blocks_3.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 49125,
+   "tag": "cal-R-target-stations@0.6-blocks-stations@0.6-3",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 3,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "f1ae17ea8e09ca50"
+   ]
+  },
+  "cal-R-target-stations@0.6-empty-stations@0.6-3": {
+   "layout": "data/layouts/suite/empty_3.json",
+   "motion": "translate4",
+   "fleet": "46x2x2,23x3x3,91x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 50701,
+   "tag": "cal-R-target-stations@0.6-empty-stations@0.6-3",
+   "setting": "R",
+   "agents": 160,
+   "map_type": "empty",
+   "map_seed": 3,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "04227bb51ce3ecb0"
+   ]
+  },
+  "cal-R-target-stations@0.6-maze-stations@0.6-3": {
+   "layout": "data/layouts/suite/maze_3.json",
+   "motion": "translate4",
+   "fleet": "5x2x2,2x3x3,9x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 54605,
+   "tag": "cal-R-target-stations@0.6-maze-stations@0.6-3",
+   "setting": "R",
+   "agents": 16,
+   "map_type": "maze",
+   "map_seed": 3,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "2b1ce09e680e8e07"
+   ]
+  },
+  "cal-R-target-stations@0.6-rooms-stations@0.6-3": {
+   "layout": "data/layouts/suite/rooms_3.json",
+   "motion": "translate4",
+   "fleet": "24x2x2,12x3x3,49x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 54854,
+   "tag": "cal-R-target-stations@0.6-rooms-stations@0.6-3",
+   "setting": "R",
+   "agents": 85,
+   "map_type": "rooms",
+   "map_seed": 3,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "f1511d49d5e64f1c"
+   ]
+  },
+  "cal-R-target-stations@0.6-warehouse-deep-stations@0.6-3": {
+   "layout": "data/layouts/suite/warehouse-deep_3.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 60405,
+   "tag": "cal-R-target-stations@0.6-warehouse-deep-stations@0.6-3",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 3,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "83498cb8a04006b6"
+   ]
+  },
+  "cal-R-target-stations@0.6-warehouse-wide-stations@0.6-3": {
+   "layout": "data/layouts/suite/warehouse-wide_3.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 59479,
+   "tag": "cal-R-target-stations@0.6-warehouse-wide-stations@0.6-3",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse-wide",
+   "map_seed": 3,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "6ee2e29f416c82d8"
+   ]
+  },
+  "cal-R-target-stations@0.6-blocks-stations@0.6-4": {
+   "layout": "data/layouts/suite/blocks_4.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 64934,
+   "tag": "cal-R-target-stations@0.6-blocks-stations@0.6-4",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 4,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "9746d81bfdb82887"
+   ]
+  },
+  "cal-R-target-stations@0.6-maze-stations@0.6-4": {
+   "layout": "data/layouts/suite/maze_4.json",
+   "motion": "translate4",
+   "fleet": "5x2x2,2x3x3,9x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 67086,
+   "tag": "cal-R-target-stations@0.6-maze-stations@0.6-4",
+   "setting": "R",
+   "agents": 16,
+   "map_type": "maze",
+   "map_seed": 4,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "cb32595183ec1d75"
+   ]
+  },
+  "cal-R-target-stations@0.6-rooms-stations@0.6-4": {
+   "layout": "data/layouts/suite/rooms_4.json",
+   "motion": "translate4",
+   "fleet": "24x2x2,12x3x3,49x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 52581,
+   "tag": "cal-R-target-stations@0.6-rooms-stations@0.6-4",
+   "setting": "R",
+   "agents": 85,
+   "map_type": "rooms",
+   "map_seed": 4,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "3813ba4b8338126a"
+   ]
+  },
+  "cal-R-target-stations@0.6-warehouse-stations@0.6-4": {
+   "layout": "data/layouts/suite/warehouse_4.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 65024,
+   "tag": "cal-R-target-stations@0.6-warehouse-stations@0.6-4",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse",
+   "map_seed": 4,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "4fe5c73e12f3bc80"
+   ]
+  },
+  "cal-R-target-stations@0.6-warehouse-deep-stations@0.6-4": {
+   "layout": "data/layouts/suite/warehouse-deep_4.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 49334,
+   "tag": "cal-R-target-stations@0.6-warehouse-deep-stations@0.6-4",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 4,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "bbba4c4fa38bb78a"
+   ]
+  },
+  "cal-R-target-stations@0.6-warehouse-wide-stations@0.6-4": {
+   "layout": "data/layouts/suite/warehouse-wide_4.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 55252,
+   "tag": "cal-R-target-stations@0.6-warehouse-wide-stations@0.6-4",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse-wide",
+   "map_seed": 4,
+   "structure": "stations@0.6",
+   "structure_name": "stations@0.6",
+   "only": [
+    "fe757c047d075a5d"
+   ]
+  }
+ },
+ "candidates": {
+  "S3-target-swap|pp_pibt-tuned": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-target-swap",
+    "role": "certifier"
+   }
+  },
+  "S3-target-swap|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-target-swap",
+    "role": "certifier"
+   }
+  },
+  "S3-target-swap|lacam-time": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-target-swap",
+    "role": "certifier"
+   }
+  },
+  "S3-target-swap@0.5|pp_pibt-tuned": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-target-swap@0.5",
+    "role": "certifier"
+   }
+  },
+  "S3-target-swap@0.5|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-target-swap@0.5",
+    "role": "certifier"
+   }
+  },
+  "S3-target-swap@0.5|lacam-time": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-target-swap@0.5",
+    "role": "certifier"
+   }
+  },
+  "S3-target-stations|pp_pibt-tuned": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-target-stations",
+    "role": "certifier"
+   }
+  },
+  "S3-target-stations|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-target-stations",
+    "role": "certifier"
+   }
+  },
+  "S3-target-stations|lacam-time": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-target-stations",
+    "role": "certifier"
+   }
+  },
+  "S3-target-stations@0.4|pp_pibt-tuned": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-target-stations@0.4",
+    "role": "certifier"
+   }
+  },
+  "S3-target-stations@0.4|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-target-stations@0.4",
+    "role": "certifier"
+   }
+  },
+  "S3-target-stations@0.4|lacam-time": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-target-stations@0.4",
+    "role": "certifier"
+   }
+  },
+  "S3-target-stations@0.6|pp_pibt-tuned": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-target-stations@0.6",
+    "role": "certifier"
+   }
+  },
+  "S3-target-stations@0.6|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-target-stations@0.6",
+    "role": "certifier"
+   }
+  },
+  "S3-target-stations@0.6|lacam-time": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-target-stations@0.6",
+    "role": "certifier"
+   }
+  },
+  "R-target-random|pp_pibt-tuned": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "R-target-random",
+    "role": "certifier"
+   }
+  },
+  "R-target-random|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "R-target-random",
+    "role": "certifier"
+   }
+  },
+  "R-target-random|lacam-time": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "R-target-random",
+    "role": "certifier"
+   }
+  },
+  "R-target-flow|pp_pibt-tuned": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "R-target-flow",
+    "role": "certifier"
+   }
+  },
+  "R-target-flow|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "R-target-flow",
+    "role": "certifier"
+   }
+  },
+  "R-target-flow|lacam-time": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "R-target-flow",
+    "role": "certifier"
+   }
+  },
+  "R-target-flow@0.5|pp_pibt-tuned": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "R-target-flow@0.5",
+    "role": "certifier"
+   }
+  },
+  "R-target-flow@0.5|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "R-target-flow@0.5",
+    "role": "certifier"
+   }
+  },
+  "R-target-flow@0.5|lacam-time": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "R-target-flow@0.5",
+    "role": "certifier"
+   }
+  },
+  "R-target-swap|pp_pibt-tuned": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "R-target-swap",
+    "role": "certifier"
+   }
+  },
+  "R-target-swap|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "R-target-swap",
+    "role": "certifier"
+   }
+  },
+  "R-target-swap|lacam-time": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "R-target-swap",
+    "role": "certifier"
+   }
+  },
+  "R-target-swap@0.5|pp_pibt-tuned": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "R-target-swap@0.5",
+    "role": "certifier"
+   }
+  },
+  "R-target-swap@0.5|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "R-target-swap@0.5",
+    "role": "certifier"
+   }
+  },
+  "R-target-swap@0.5|lacam-time": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "R-target-swap@0.5",
+    "role": "certifier"
+   }
+  },
+  "R-target-stations|pp_pibt-tuned": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "R-target-stations",
+    "role": "certifier"
+   }
+  },
+  "R-target-stations|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "R-target-stations",
+    "role": "certifier"
+   }
+  },
+  "R-target-stations|lacam-time": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "R-target-stations",
+    "role": "certifier"
+   }
+  },
+  "R-target-stations@0.4|pp_pibt-tuned": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "R-target-stations@0.4",
+    "role": "certifier"
+   }
+  },
+  "R-target-stations@0.4|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "R-target-stations@0.4",
+    "role": "certifier"
+   }
+  },
+  "R-target-stations@0.4|lacam-time": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "R-target-stations@0.4",
+    "role": "certifier"
+   }
+  },
+  "R-target-stations@0.6|pp_pibt-tuned": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "R-target-stations@0.6",
+    "role": "certifier"
+   }
+  },
+  "R-target-stations@0.6|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "R-target-stations@0.6",
+    "role": "certifier"
+   }
+  },
+  "R-target-stations@0.6|lacam-time": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "R-target-stations@0.6",
+    "role": "certifier"
+   }
+  }
+ },
+ "groups": [
+  {
+   "sets": [
+    "cal-S3-target-swap-blocks-swap-1",
+    "cal-S3-target-swap-empty-swap-1",
+    "cal-S3-target-swap-maze-swap-1",
+    "cal-S3-target-swap-warehouse-swap-1",
+    "cal-S3-target-swap-warehouse-deep-swap-1",
+    "cal-S3-target-swap-warehouse-tight-swap-1",
+    "cal-S3-target-swap-warehouse-wide-swap-1",
+    "cal-S3-target-swap-blocks-swap-2",
+    "cal-S3-target-swap-empty-swap-2",
+    "cal-S3-target-swap-maze-swap-2",
+    "cal-S3-target-swap-warehouse-swap-2",
+    "cal-S3-target-swap-warehouse-deep-swap-2",
+    "cal-S3-target-swap-warehouse-tight-swap-2",
+    "cal-S3-target-swap-warehouse-wide-swap-2",
+    "cal-S3-target-swap-blocks-swap-3",
+    "cal-S3-target-swap-empty-swap-3",
+    "cal-S3-target-swap-maze-swap-3",
+    "cal-S3-target-swap-warehouse-swap-3",
+    "cal-S3-target-swap-warehouse-deep-swap-3",
+    "cal-S3-target-swap-blocks-swap-4",
+    "cal-S3-target-swap-empty-swap-4",
+    "cal-S3-target-swap-maze-swap-4",
+    "cal-S3-target-swap-warehouse-swap-4",
+    "cal-S3-target-swap-warehouse-tight-swap-4",
+    "cal-S3-target-swap-warehouse-wide-swap-4"
+   ],
+   "candidates": [
+    "S3-target-swap|pp_pibt-tuned",
+    "S3-target-swap|pp",
+    "S3-target-swap|lacam-time"
+   ],
+   "time_limit": 600.0,
+   "metric": "success",
+   "setting": "S3-target-swap"
+  },
+  {
+   "sets": [
+    "cal-S3-target-swap@0.5-blocks-swap@0.5-1",
+    "cal-S3-target-swap@0.5-empty-swap@0.5-1",
+    "cal-S3-target-swap@0.5-maze-swap@0.5-1",
+    "cal-S3-target-swap@0.5-warehouse-tight-swap@0.5-1",
+    "cal-S3-target-swap@0.5-warehouse-wide-swap@0.5-1",
+    "cal-S3-target-swap@0.5-blocks-swap@0.5-2",
+    "cal-S3-target-swap@0.5-empty-swap@0.5-2",
+    "cal-S3-target-swap@0.5-maze-swap@0.5-2",
+    "cal-S3-target-swap@0.5-warehouse-swap@0.5-2",
+    "cal-S3-target-swap@0.5-warehouse-deep-swap@0.5-2",
+    "cal-S3-target-swap@0.5-warehouse-tight-swap@0.5-2",
+    "cal-S3-target-swap@0.5-warehouse-wide-swap@0.5-2",
+    "cal-S3-target-swap@0.5-blocks-swap@0.5-3",
+    "cal-S3-target-swap@0.5-empty-swap@0.5-3",
+    "cal-S3-target-swap@0.5-maze-swap@0.5-3",
+    "cal-S3-target-swap@0.5-warehouse-tight-swap@0.5-3",
+    "cal-S3-target-swap@0.5-warehouse-wide-swap@0.5-3",
+    "cal-S3-target-swap@0.5-warehouse-deep-swap@0.5-4",
+    "cal-S3-target-swap@0.5-warehouse-wide-swap@0.5-4"
+   ],
+   "candidates": [
+    "S3-target-swap@0.5|pp_pibt-tuned",
+    "S3-target-swap@0.5|pp",
+    "S3-target-swap@0.5|lacam-time"
+   ],
+   "time_limit": 600.0,
+   "metric": "success",
+   "setting": "S3-target-swap@0.5"
+  },
+  {
+   "sets": [
+    "cal-S3-target-stations-blocks-stations-1",
+    "cal-S3-target-stations-maze-stations-1",
+    "cal-S3-target-stations-warehouse-stations-1",
+    "cal-S3-target-stations-warehouse-tight-stations-1",
+    "cal-S3-target-stations-warehouse-wide-stations-1",
+    "cal-S3-target-stations-blocks-stations-2",
+    "cal-S3-target-stations-empty-stations-2",
+    "cal-S3-target-stations-maze-stations-2",
+    "cal-S3-target-stations-warehouse-stations-2",
+    "cal-S3-target-stations-warehouse-deep-stations-2",
+    "cal-S3-target-stations-warehouse-tight-stations-2",
+    "cal-S3-target-stations-warehouse-wide-stations-2",
+    "cal-S3-target-stations-empty-stations-3",
+    "cal-S3-target-stations-maze-stations-3",
+    "cal-S3-target-stations-warehouse-stations-3",
+    "cal-S3-target-stations-warehouse-wide-stations-3",
+    "cal-S3-target-stations-blocks-stations-4",
+    "cal-S3-target-stations-empty-stations-4",
+    "cal-S3-target-stations-warehouse-deep-stations-4",
+    "cal-S3-target-stations-warehouse-tight-stations-4",
+    "cal-S3-target-stations-warehouse-wide-stations-4"
+   ],
+   "candidates": [
+    "S3-target-stations|pp_pibt-tuned",
+    "S3-target-stations|pp",
+    "S3-target-stations|lacam-time"
+   ],
+   "time_limit": 600.0,
+   "metric": "success",
+   "setting": "S3-target-stations"
+  },
+  {
+   "sets": [
+    "cal-S3-target-stations@0.4-blocks-stations@0.4-1",
+    "cal-S3-target-stations@0.4-empty-stations@0.4-1",
+    "cal-S3-target-stations@0.4-maze-stations@0.4-1",
+    "cal-S3-target-stations@0.4-warehouse-deep-stations@0.4-1",
+    "cal-S3-target-stations@0.4-warehouse-tight-stations@0.4-1",
+    "cal-S3-target-stations@0.4-warehouse-wide-stations@0.4-1",
+    "cal-S3-target-stations@0.4-blocks-stations@0.4-2",
+    "cal-S3-target-stations@0.4-maze-stations@0.4-2",
+    "cal-S3-target-stations@0.4-warehouse-stations@0.4-2",
+    "cal-S3-target-stations@0.4-warehouse-deep-stations@0.4-2",
+    "cal-S3-target-stations@0.4-warehouse-wide-stations@0.4-2",
+    "cal-S3-target-stations@0.4-maze-stations@0.4-3",
+    "cal-S3-target-stations@0.4-warehouse-wide-stations@0.4-3",
+    "cal-S3-target-stations@0.4-warehouse-stations@0.4-4",
+    "cal-S3-target-stations@0.4-warehouse-deep-stations@0.4-4",
+    "cal-S3-target-stations@0.4-warehouse-tight-stations@0.4-4",
+    "cal-S3-target-stations@0.4-warehouse-wide-stations@0.4-4"
+   ],
+   "candidates": [
+    "S3-target-stations@0.4|pp_pibt-tuned",
+    "S3-target-stations@0.4|pp",
+    "S3-target-stations@0.4|lacam-time"
+   ],
+   "time_limit": 600.0,
+   "metric": "success",
+   "setting": "S3-target-stations@0.4"
+  },
+  {
+   "sets": [
+    "cal-S3-target-stations@0.6-blocks-stations@0.6-1",
+    "cal-S3-target-stations@0.6-maze-stations@0.6-1",
+    "cal-S3-target-stations@0.6-warehouse-stations@0.6-1",
+    "cal-S3-target-stations@0.6-warehouse-deep-stations@0.6-1",
+    "cal-S3-target-stations@0.6-warehouse-tight-stations@0.6-1",
+    "cal-S3-target-stations@0.6-warehouse-wide-stations@0.6-1",
+    "cal-S3-target-stations@0.6-blocks-stations@0.6-2",
+    "cal-S3-target-stations@0.6-empty-stations@0.6-2",
+    "cal-S3-target-stations@0.6-maze-stations@0.6-2",
+    "cal-S3-target-stations@0.6-warehouse-deep-stations@0.6-2",
+    "cal-S3-target-stations@0.6-warehouse-tight-stations@0.6-2",
+    "cal-S3-target-stations@0.6-warehouse-wide-stations@0.6-2",
+    "cal-S3-target-stations@0.6-warehouse-deep-stations@0.6-3",
+    "cal-S3-target-stations@0.6-blocks-stations@0.6-4",
+    "cal-S3-target-stations@0.6-maze-stations@0.6-4",
+    "cal-S3-target-stations@0.6-warehouse-deep-stations@0.6-4"
+   ],
+   "candidates": [
+    "S3-target-stations@0.6|pp_pibt-tuned",
+    "S3-target-stations@0.6|pp",
+    "S3-target-stations@0.6|lacam-time"
+   ],
+   "time_limit": 600.0,
+   "metric": "success",
+   "setting": "S3-target-stations@0.6"
+  },
+  {
+   "sets": [
+    "cal-R-target-random-blocks-random-1",
+    "cal-R-target-random-maze-random-1",
+    "cal-R-target-random-rooms-random-1",
+    "cal-R-target-random-warehouse-random-1",
+    "cal-R-target-random-warehouse-deep-random-1",
+    "cal-R-target-random-warehouse-wide-random-1",
+    "cal-R-target-random-blocks-random-2",
+    "cal-R-target-random-maze-random-2",
+    "cal-R-target-random-warehouse-random-2",
+    "cal-R-target-random-warehouse-deep-random-2",
+    "cal-R-target-random-warehouse-wide-random-2",
+    "cal-R-target-random-blocks-random-3",
+    "cal-R-target-random-maze-random-3",
+    "cal-R-target-random-empty-random-4",
+    "cal-R-target-random-maze-random-4",
+    "cal-R-target-random-warehouse-deep-random-4"
+   ],
+   "candidates": [
+    "R-target-random|pp_pibt-tuned",
+    "R-target-random|pp",
+    "R-target-random|lacam-time"
+   ],
+   "time_limit": 600.0,
+   "metric": "success",
+   "setting": "R-target-random"
+  },
+  {
+   "sets": [
+    "cal-R-target-flow-blocks-flow-1",
+    "cal-R-target-flow-empty-flow-1",
+    "cal-R-target-flow-maze-flow-1",
+    "cal-R-target-flow-rooms-flow-1",
+    "cal-R-target-flow-warehouse-flow-1",
+    "cal-R-target-flow-warehouse-deep-flow-1",
+    "cal-R-target-flow-warehouse-wide-flow-1",
+    "cal-R-target-flow-blocks-flow-2",
+    "cal-R-target-flow-empty-flow-2",
+    "cal-R-target-flow-rooms-flow-2",
+    "cal-R-target-flow-warehouse-flow-2",
+    "cal-R-target-flow-warehouse-deep-flow-2",
+    "cal-R-target-flow-warehouse-wide-flow-2",
+    "cal-R-target-flow-blocks-flow-3",
+    "cal-R-target-flow-empty-flow-3",
+    "cal-R-target-flow-rooms-flow-3",
+    "cal-R-target-flow-warehouse-deep-flow-3",
+    "cal-R-target-flow-warehouse-wide-flow-3",
+    "cal-R-target-flow-blocks-flow-4",
+    "cal-R-target-flow-empty-flow-4",
+    "cal-R-target-flow-rooms-flow-4",
+    "cal-R-target-flow-warehouse-deep-flow-4",
+    "cal-R-target-flow-warehouse-wide-flow-4"
+   ],
+   "candidates": [
+    "R-target-flow|pp_pibt-tuned",
+    "R-target-flow|pp",
+    "R-target-flow|lacam-time"
+   ],
+   "time_limit": 600.0,
+   "metric": "success",
+   "setting": "R-target-flow"
+  },
+  {
+   "sets": [
+    "cal-R-target-flow@0.5-blocks-flow@0.5-1",
+    "cal-R-target-flow@0.5-empty-flow@0.5-1",
+    "cal-R-target-flow@0.5-maze-flow@0.5-1",
+    "cal-R-target-flow@0.5-rooms-flow@0.5-1",
+    "cal-R-target-flow@0.5-warehouse-flow@0.5-1",
+    "cal-R-target-flow@0.5-warehouse-deep-flow@0.5-1",
+    "cal-R-target-flow@0.5-warehouse-wide-flow@0.5-1",
+    "cal-R-target-flow@0.5-blocks-flow@0.5-2",
+    "cal-R-target-flow@0.5-empty-flow@0.5-2",
+    "cal-R-target-flow@0.5-maze-flow@0.5-2",
+    "cal-R-target-flow@0.5-rooms-flow@0.5-2",
+    "cal-R-target-flow@0.5-warehouse-flow@0.5-2",
+    "cal-R-target-flow@0.5-warehouse-deep-flow@0.5-2",
+    "cal-R-target-flow@0.5-warehouse-wide-flow@0.5-2",
+    "cal-R-target-flow@0.5-blocks-flow@0.5-3",
+    "cal-R-target-flow@0.5-empty-flow@0.5-3",
+    "cal-R-target-flow@0.5-rooms-flow@0.5-3",
+    "cal-R-target-flow@0.5-warehouse-flow@0.5-3",
+    "cal-R-target-flow@0.5-warehouse-deep-flow@0.5-3",
+    "cal-R-target-flow@0.5-warehouse-wide-flow@0.5-3",
+    "cal-R-target-flow@0.5-blocks-flow@0.5-4",
+    "cal-R-target-flow@0.5-empty-flow@0.5-4",
+    "cal-R-target-flow@0.5-rooms-flow@0.5-4",
+    "cal-R-target-flow@0.5-warehouse-flow@0.5-4",
+    "cal-R-target-flow@0.5-warehouse-deep-flow@0.5-4",
+    "cal-R-target-flow@0.5-warehouse-wide-flow@0.5-4"
+   ],
+   "candidates": [
+    "R-target-flow@0.5|pp_pibt-tuned",
+    "R-target-flow@0.5|pp",
+    "R-target-flow@0.5|lacam-time"
+   ],
+   "time_limit": 600.0,
+   "metric": "success",
+   "setting": "R-target-flow@0.5"
+  },
+  {
+   "sets": [
+    "cal-R-target-swap-blocks-swap-1",
+    "cal-R-target-swap-maze-swap-1",
+    "cal-R-target-swap-rooms-swap-1",
+    "cal-R-target-swap-warehouse-swap-1",
+    "cal-R-target-swap-warehouse-deep-swap-1",
+    "cal-R-target-swap-warehouse-wide-swap-1",
+    "cal-R-target-swap-blocks-swap-2",
+    "cal-R-target-swap-maze-swap-2",
+    "cal-R-target-swap-warehouse-swap-2",
+    "cal-R-target-swap-warehouse-deep-swap-2",
+    "cal-R-target-swap-warehouse-wide-swap-2",
+    "cal-R-target-swap-blocks-swap-3",
+    "cal-R-target-swap-maze-swap-3",
+    "cal-R-target-swap-rooms-swap-3",
+    "cal-R-target-swap-warehouse-swap-3",
+    "cal-R-target-swap-empty-swap-4",
+    "cal-R-target-swap-maze-swap-4",
+    "cal-R-target-swap-rooms-swap-4",
+    "cal-R-target-swap-warehouse-swap-4",
+    "cal-R-target-swap-warehouse-deep-swap-4"
+   ],
+   "candidates": [
+    "R-target-swap|pp_pibt-tuned",
+    "R-target-swap|pp",
+    "R-target-swap|lacam-time"
+   ],
+   "time_limit": 600.0,
+   "metric": "success",
+   "setting": "R-target-swap"
+  },
+  {
+   "sets": [
+    "cal-R-target-swap@0.5-blocks-swap@0.5-1",
+    "cal-R-target-swap@0.5-empty-swap@0.5-1",
+    "cal-R-target-swap@0.5-maze-swap@0.5-1",
+    "cal-R-target-swap@0.5-rooms-swap@0.5-1",
+    "cal-R-target-swap@0.5-warehouse-swap@0.5-1",
+    "cal-R-target-swap@0.5-warehouse-deep-swap@0.5-1",
+    "cal-R-target-swap@0.5-empty-swap@0.5-2",
+    "cal-R-target-swap@0.5-maze-swap@0.5-2",
+    "cal-R-target-swap@0.5-warehouse-swap@0.5-2",
+    "cal-R-target-swap@0.5-warehouse-deep-swap@0.5-2",
+    "cal-R-target-swap@0.5-warehouse-wide-swap@0.5-2",
+    "cal-R-target-swap@0.5-empty-swap@0.5-3",
+    "cal-R-target-swap@0.5-rooms-swap@0.5-3",
+    "cal-R-target-swap@0.5-warehouse-swap@0.5-3",
+    "cal-R-target-swap@0.5-warehouse-wide-swap@0.5-3",
+    "cal-R-target-swap@0.5-blocks-swap@0.5-4",
+    "cal-R-target-swap@0.5-maze-swap@0.5-4",
+    "cal-R-target-swap@0.5-rooms-swap@0.5-4",
+    "cal-R-target-swap@0.5-warehouse-swap@0.5-4",
+    "cal-R-target-swap@0.5-warehouse-deep-swap@0.5-4",
+    "cal-R-target-swap@0.5-warehouse-wide-swap@0.5-4"
+   ],
+   "candidates": [
+    "R-target-swap@0.5|pp_pibt-tuned",
+    "R-target-swap@0.5|pp",
+    "R-target-swap@0.5|lacam-time"
+   ],
+   "time_limit": 600.0,
+   "metric": "success",
+   "setting": "R-target-swap@0.5"
+  },
+  {
+   "sets": [
+    "cal-R-target-stations-blocks-stations-1",
+    "cal-R-target-stations-empty-stations-1",
+    "cal-R-target-stations-maze-stations-1",
+    "cal-R-target-stations-rooms-stations-1",
+    "cal-R-target-stations-warehouse-stations-1",
+    "cal-R-target-stations-warehouse-deep-stations-1",
+    "cal-R-target-stations-warehouse-wide-stations-1",
+    "cal-R-target-stations-blocks-stations-2",
+    "cal-R-target-stations-empty-stations-2",
+    "cal-R-target-stations-maze-stations-2",
+    "cal-R-target-stations-rooms-stations-2",
+    "cal-R-target-stations-warehouse-stations-2",
+    "cal-R-target-stations-warehouse-deep-stations-2",
+    "cal-R-target-stations-warehouse-wide-stations-2",
+    "cal-R-target-stations-blocks-stations-3",
+    "cal-R-target-stations-empty-stations-3",
+    "cal-R-target-stations-rooms-stations-3",
+    "cal-R-target-stations-warehouse-stations-3",
+    "cal-R-target-stations-warehouse-deep-stations-3",
+    "cal-R-target-stations-warehouse-wide-stations-3",
+    "cal-R-target-stations-blocks-stations-4",
+    "cal-R-target-stations-empty-stations-4",
+    "cal-R-target-stations-maze-stations-4",
+    "cal-R-target-stations-rooms-stations-4",
+    "cal-R-target-stations-warehouse-stations-4",
+    "cal-R-target-stations-warehouse-deep-stations-4",
+    "cal-R-target-stations-warehouse-wide-stations-4"
+   ],
+   "candidates": [
+    "R-target-stations|pp_pibt-tuned",
+    "R-target-stations|pp",
+    "R-target-stations|lacam-time"
+   ],
+   "time_limit": 600.0,
+   "metric": "success",
+   "setting": "R-target-stations"
+  },
+  {
+   "sets": [
+    "cal-R-target-stations@0.4-blocks-stations@0.4-1",
+    "cal-R-target-stations@0.4-empty-stations@0.4-1",
+    "cal-R-target-stations@0.4-maze-stations@0.4-1",
+    "cal-R-target-stations@0.4-rooms-stations@0.4-1",
+    "cal-R-target-stations@0.4-warehouse-stations@0.4-1",
+    "cal-R-target-stations@0.4-warehouse-deep-stations@0.4-1",
+    "cal-R-target-stations@0.4-warehouse-wide-stations@0.4-1",
+    "cal-R-target-stations@0.4-blocks-stations@0.4-2",
+    "cal-R-target-stations@0.4-empty-stations@0.4-2",
+    "cal-R-target-stations@0.4-maze-stations@0.4-2",
+    "cal-R-target-stations@0.4-rooms-stations@0.4-2",
+    "cal-R-target-stations@0.4-warehouse-stations@0.4-2",
+    "cal-R-target-stations@0.4-warehouse-deep-stations@0.4-2",
+    "cal-R-target-stations@0.4-warehouse-wide-stations@0.4-2",
+    "cal-R-target-stations@0.4-blocks-stations@0.4-3",
+    "cal-R-target-stations@0.4-empty-stations@0.4-3",
+    "cal-R-target-stations@0.4-maze-stations@0.4-3",
+    "cal-R-target-stations@0.4-rooms-stations@0.4-3",
+    "cal-R-target-stations@0.4-warehouse-deep-stations@0.4-3",
+    "cal-R-target-stations@0.4-warehouse-wide-stations@0.4-3",
+    "cal-R-target-stations@0.4-blocks-stations@0.4-4",
+    "cal-R-target-stations@0.4-empty-stations@0.4-4",
+    "cal-R-target-stations@0.4-maze-stations@0.4-4",
+    "cal-R-target-stations@0.4-warehouse-stations@0.4-4",
+    "cal-R-target-stations@0.4-warehouse-deep-stations@0.4-4"
+   ],
+   "candidates": [
+    "R-target-stations@0.4|pp_pibt-tuned",
+    "R-target-stations@0.4|pp",
+    "R-target-stations@0.4|lacam-time"
+   ],
+   "time_limit": 600.0,
+   "metric": "success",
+   "setting": "R-target-stations@0.4"
+  },
+  {
+   "sets": [
+    "cal-R-target-stations@0.6-blocks-stations@0.6-1",
+    "cal-R-target-stations@0.6-empty-stations@0.6-1",
+    "cal-R-target-stations@0.6-rooms-stations@0.6-1",
+    "cal-R-target-stations@0.6-warehouse-stations@0.6-1",
+    "cal-R-target-stations@0.6-warehouse-deep-stations@0.6-1",
+    "cal-R-target-stations@0.6-warehouse-wide-stations@0.6-1",
+    "cal-R-target-stations@0.6-blocks-stations@0.6-2",
+    "cal-R-target-stations@0.6-empty-stations@0.6-2",
+    "cal-R-target-stations@0.6-maze-stations@0.6-2",
+    "cal-R-target-stations@0.6-rooms-stations@0.6-2",
+    "cal-R-target-stations@0.6-warehouse-stations@0.6-2",
+    "cal-R-target-stations@0.6-warehouse-deep-stations@0.6-2",
+    "cal-R-target-stations@0.6-warehouse-wide-stations@0.6-2",
+    "cal-R-target-stations@0.6-blocks-stations@0.6-3",
+    "cal-R-target-stations@0.6-empty-stations@0.6-3",
+    "cal-R-target-stations@0.6-maze-stations@0.6-3",
+    "cal-R-target-stations@0.6-rooms-stations@0.6-3",
+    "cal-R-target-stations@0.6-warehouse-deep-stations@0.6-3",
+    "cal-R-target-stations@0.6-warehouse-wide-stations@0.6-3",
+    "cal-R-target-stations@0.6-blocks-stations@0.6-4",
+    "cal-R-target-stations@0.6-maze-stations@0.6-4",
+    "cal-R-target-stations@0.6-rooms-stations@0.6-4",
+    "cal-R-target-stations@0.6-warehouse-stations@0.6-4",
+    "cal-R-target-stations@0.6-warehouse-deep-stations@0.6-4",
+    "cal-R-target-stations@0.6-warehouse-wide-stations@0.6-4"
+   ],
+   "candidates": [
+    "R-target-stations@0.6|pp_pibt-tuned",
+    "R-target-stations@0.6|pp",
+    "R-target-stations@0.6|lacam-time"
+   ],
+   "time_limit": 600.0,
+   "metric": "success",
+   "setting": "R-target-stations@0.6"
+  }
+ ]
+}

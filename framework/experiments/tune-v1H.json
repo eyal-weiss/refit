@@ -1,0 +1,633 @@
+{
+ "name": "tune-v1H",
+ "code_hash": "dc0c464518",
+ "kind": "tune",
+ "family": "pp_pibt",
+ "sets": {
+  "tune-H-target-blocks-random-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "13x2x2@rear,6x3x2@rear,26x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 81930,
+   "tag": "tune-H-target-blocks-random-1",
+   "setting": "H",
+   "agents": 45,
+   "map_type": "blocks",
+   "map_seed": 1
+  },
+  "tune-H-target-empty-random-1": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "20x2x2@rear,10x3x2@rear,40x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 88202,
+   "tag": "tune-H-target-empty-random-1",
+   "setting": "H",
+   "agents": 70,
+   "map_type": "empty",
+   "map_seed": 1
+  },
+  "tune-H-target-warehouse-random-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "13x2x2@rear,6x3x2@rear,26x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 78743,
+   "tag": "tune-H-target-warehouse-random-1",
+   "setting": "H",
+   "agents": 45,
+   "map_type": "warehouse",
+   "map_seed": 1
+  },
+  "tune-H-target-warehouse-deep-random-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "11x2x2@rear,6x3x2@rear,23x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 91461,
+   "tag": "tune-H-target-warehouse-deep-random-1",
+   "setting": "H",
+   "agents": 40,
+   "map_type": "warehouse-deep",
+   "map_seed": 1
+  },
+  "tune-H-target-warehouse-tight-random-1": {
+   "layout": "data/layouts/suite/warehouse-tight_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "10x2x2@rear,5x3x2@rear,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 94252,
+   "tag": "tune-H-target-warehouse-tight-random-1",
+   "setting": "H",
+   "agents": 36,
+   "map_type": "warehouse-tight",
+   "map_seed": 1
+  },
+  "tune-H-target-warehouse-wide-random-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "14x2x2@rear,7x3x2@rear,29x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 77740,
+   "tag": "tune-H-target-warehouse-wide-random-1",
+   "setting": "H",
+   "agents": 50,
+   "map_type": "warehouse-wide",
+   "map_seed": 1
+  },
+  "tune-H-target-blocks-flow@0.5-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "13x2x2@rear,6x3x2@rear,26x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 81012,
+   "tag": "tune-H-target-blocks-flow@0.5-1",
+   "setting": "H",
+   "agents": 45,
+   "map_type": "blocks",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-H-target-empty-flow@0.5-1": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "20x2x2@rear,10x3x2@rear,40x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 84528,
+   "tag": "tune-H-target-empty-flow@0.5-1",
+   "setting": "H",
+   "agents": 70,
+   "map_type": "empty",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-H-target-warehouse-flow@0.5-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "13x2x2@rear,6x3x2@rear,26x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 84704,
+   "tag": "tune-H-target-warehouse-flow@0.5-1",
+   "setting": "H",
+   "agents": 45,
+   "map_type": "warehouse",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-H-target-warehouse-deep-flow@0.5-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "11x2x2@rear,6x3x2@rear,23x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 94099,
+   "tag": "tune-H-target-warehouse-deep-flow@0.5-1",
+   "setting": "H",
+   "agents": 40,
+   "map_type": "warehouse-deep",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-H-target-warehouse-tight-flow@0.5-1": {
+   "layout": "data/layouts/suite/warehouse-tight_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "10x2x2@rear,5x3x2@rear,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 81104,
+   "tag": "tune-H-target-warehouse-tight-flow@0.5-1",
+   "setting": "H",
+   "agents": 36,
+   "map_type": "warehouse-tight",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-H-target-warehouse-wide-flow@0.5-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "14x2x2@rear,7x3x2@rear,29x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 88193,
+   "tag": "tune-H-target-warehouse-wide-flow@0.5-1",
+   "setting": "H",
+   "agents": 50,
+   "map_type": "warehouse-wide",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-H-target-blocks-swap@0.5-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "13x2x2@rear,6x3x2@rear,26x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 76376,
+   "tag": "tune-H-target-blocks-swap@0.5-1",
+   "setting": "H",
+   "agents": 45,
+   "map_type": "blocks",
+   "map_seed": 1,
+   "structure": "swap@0.5"
+  },
+  "tune-H-target-empty-swap@0.5-1": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "20x2x2@rear,10x3x2@rear,40x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 89628,
+   "tag": "tune-H-target-empty-swap@0.5-1",
+   "setting": "H",
+   "agents": 70,
+   "map_type": "empty",
+   "map_seed": 1,
+   "structure": "swap@0.5"
+  },
+  "tune-H-target-warehouse-swap@0.5-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "13x2x2@rear,6x3x2@rear,26x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 90092,
+   "tag": "tune-H-target-warehouse-swap@0.5-1",
+   "setting": "H",
+   "agents": 45,
+   "map_type": "warehouse",
+   "map_seed": 1,
+   "structure": "swap@0.5"
+  },
+  "tune-H-target-warehouse-deep-swap@0.5-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "11x2x2@rear,6x3x2@rear,23x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 75679,
+   "tag": "tune-H-target-warehouse-deep-swap@0.5-1",
+   "setting": "H",
+   "agents": 40,
+   "map_type": "warehouse-deep",
+   "map_seed": 1,
+   "structure": "swap@0.5"
+  },
+  "tune-H-target-warehouse-tight-swap@0.5-1": {
+   "layout": "data/layouts/suite/warehouse-tight_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "10x2x2@rear,5x3x2@rear,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 92188,
+   "tag": "tune-H-target-warehouse-tight-swap@0.5-1",
+   "setting": "H",
+   "agents": 36,
+   "map_type": "warehouse-tight",
+   "map_seed": 1,
+   "structure": "swap@0.5"
+  },
+  "tune-H-target-warehouse-wide-swap@0.5-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "14x2x2@rear,7x3x2@rear,29x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 78445,
+   "tag": "tune-H-target-warehouse-wide-swap@0.5-1",
+   "setting": "H",
+   "agents": 50,
+   "map_type": "warehouse-wide",
+   "map_seed": 1,
+   "structure": "swap@0.5"
+  },
+  "tune-H-target-blocks-random-2": {
+   "layout": "data/layouts/suite/blocks_2.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "13x2x2@rear,6x3x2@rear,26x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 90336,
+   "tag": "tune-H-target-blocks-random-2",
+   "setting": "H",
+   "agents": 45,
+   "map_type": "blocks",
+   "map_seed": 2
+  },
+  "tune-H-target-empty-random-2": {
+   "layout": "data/layouts/suite/empty_2.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "20x2x2@rear,10x3x2@rear,40x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 79616,
+   "tag": "tune-H-target-empty-random-2",
+   "setting": "H",
+   "agents": 70,
+   "map_type": "empty",
+   "map_seed": 2
+  }
+ },
+ "candidates": {
+  "tune-H-target|default": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "tune-H-target",
+    "role": "config"
+   }
+  },
+  "tune-H-target|attempts=2;first_share=0.05;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 2,
+    "first_share": 0.05,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-H-target",
+    "role": "config"
+   }
+  },
+  "tune-H-target|attempts=2;first_share=0.05;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 2,
+    "first_share": 0.05,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-H-target",
+    "role": "config"
+   }
+  },
+  "tune-H-target|attempts=2;first_share=0.2;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 2,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-H-target",
+    "role": "config"
+   }
+  },
+  "tune-H-target|attempts=2;first_share=0.2;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 2,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-H-target",
+    "role": "config"
+   }
+  },
+  "tune-H-target|attempts=2;first_share=0.5;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 2,
+    "first_share": 0.5,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-H-target",
+    "role": "config"
+   }
+  },
+  "tune-H-target|attempts=2;first_share=0.5;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 2,
+    "first_share": 0.5,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-H-target",
+    "role": "config"
+   }
+  },
+  "tune-H-target|attempts=5;first_share=0.05;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 5,
+    "first_share": 0.05,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-H-target",
+    "role": "config"
+   }
+  },
+  "tune-H-target|attempts=5;first_share=0.05;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 5,
+    "first_share": 0.05,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-H-target",
+    "role": "config"
+   }
+  },
+  "tune-H-target|attempts=5;first_share=0.2;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 5,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-H-target",
+    "role": "config"
+   }
+  },
+  "tune-H-target|attempts=5;first_share=0.2;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 5,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-H-target",
+    "role": "config"
+   }
+  },
+  "tune-H-target|attempts=5;first_share=0.5;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 5,
+    "first_share": 0.5,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-H-target",
+    "role": "config"
+   }
+  },
+  "tune-H-target|attempts=5;first_share=0.5;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 5,
+    "first_share": 0.5,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-H-target",
+    "role": "config"
+   }
+  },
+  "tune-H-target|attempts=10;first_share=0.05;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.05,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-H-target",
+    "role": "config"
+   }
+  },
+  "tune-H-target|attempts=10;first_share=0.05;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.05,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-H-target",
+    "role": "config"
+   }
+  },
+  "tune-H-target|attempts=10;first_share=0.2;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-H-target",
+    "role": "config"
+   }
+  },
+  "tune-H-target|attempts=10;first_share=0.2;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-H-target",
+    "role": "config"
+   }
+  },
+  "tune-H-target|attempts=10;first_share=0.5;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.5,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-H-target",
+    "role": "config"
+   }
+  },
+  "tune-H-target|attempts=10;first_share=0.5;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.5,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-H-target",
+    "role": "config"
+   }
+  }
+ },
+ "groups": [
+  {
+   "sets": [
+    "tune-H-target-blocks-random-1",
+    "tune-H-target-empty-random-1",
+    "tune-H-target-warehouse-random-1",
+    "tune-H-target-warehouse-deep-random-1",
+    "tune-H-target-warehouse-tight-random-1",
+    "tune-H-target-warehouse-wide-random-1",
+    "tune-H-target-blocks-flow@0.5-1",
+    "tune-H-target-empty-flow@0.5-1",
+    "tune-H-target-warehouse-flow@0.5-1",
+    "tune-H-target-warehouse-deep-flow@0.5-1",
+    "tune-H-target-warehouse-tight-flow@0.5-1",
+    "tune-H-target-warehouse-wide-flow@0.5-1",
+    "tune-H-target-blocks-swap@0.5-1",
+    "tune-H-target-empty-swap@0.5-1",
+    "tune-H-target-warehouse-swap@0.5-1",
+    "tune-H-target-warehouse-deep-swap@0.5-1",
+    "tune-H-target-warehouse-tight-swap@0.5-1",
+    "tune-H-target-warehouse-wide-swap@0.5-1",
+    "tune-H-target-blocks-random-2",
+    "tune-H-target-empty-random-2"
+   ],
+   "candidates": [
+    "tune-H-target|default",
+    "tune-H-target|attempts=2;first_share=0.05;max_expansions=20000;retry=5",
+    "tune-H-target|attempts=2;first_share=0.05;max_expansions=20000;retry=10",
+    "tune-H-target|attempts=2;first_share=0.2;max_expansions=20000;retry=5",
+    "tune-H-target|attempts=2;first_share=0.2;max_expansions=20000;retry=10",
+    "tune-H-target|attempts=2;first_share=0.5;max_expansions=20000;retry=5",
+    "tune-H-target|attempts=2;first_share=0.5;max_expansions=20000;retry=10",
+    "tune-H-target|attempts=5;first_share=0.05;max_expansions=20000;retry=5",
+    "tune-H-target|attempts=5;first_share=0.05;max_expansions=20000;retry=10",
+    "tune-H-target|attempts=5;first_share=0.2;max_expansions=20000;retry=5",
+    "tune-H-target|attempts=5;first_share=0.2;max_expansions=20000;retry=10",
+    "tune-H-target|attempts=5;first_share=0.5;max_expansions=20000;retry=5",
+    "tune-H-target|attempts=5;first_share=0.5;max_expansions=20000;retry=10",
+    "tune-H-target|attempts=10;first_share=0.05;max_expansions=20000;retry=5",
+    "tune-H-target|attempts=10;first_share=0.05;max_expansions=20000;retry=10",
+    "tune-H-target|attempts=10;first_share=0.2;max_expansions=20000;retry=5",
+    "tune-H-target|attempts=10;first_share=0.2;max_expansions=20000;retry=10",
+    "tune-H-target|attempts=10;first_share=0.5;max_expansions=20000;retry=5",
+    "tune-H-target|attempts=10;first_share=0.5;max_expansions=20000;retry=10"
+   ],
+   "time_limit": 120.0,
+   "metric": "success",
+   "setting": "tune-H-target"
+  }
+ ]
+}

@@ -1,0 +1,212 @@
+{
+ "name": "sel-v1+whrandom-S1-pibt-r2",
+ "code_hash": "dc0c464518",
+ "kind": "selection",
+ "recipe": "v1",
+ "sets": {
+  "val-v1+whrandom-S1-pibt-r2-warehouse-random-101": {
+   "layout": "data/layouts/suite/warehouse_101.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x2,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 25,
+   "rng_seed": 39685,
+   "tag": "val-v1+whrandom-S1-pibt-r2-warehouse-random-101",
+   "setting": "S1",
+   "agents": 115,
+   "map_type": "warehouse",
+   "map_seed": 101
+  },
+  "val-v1+whrandom-S1-pibt-r2-warehouse-random-102": {
+   "layout": "data/layouts/suite/warehouse_102.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x2,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 25,
+   "rng_seed": 48639,
+   "tag": "val-v1+whrandom-S1-pibt-r2-warehouse-random-102",
+   "setting": "S1",
+   "agents": 115,
+   "map_type": "warehouse",
+   "map_seed": 102
+  },
+  "sanity-v1+whrandom-S1-pibt-r2-warehouse-random-101": {
+   "layout": "data/layouts/suite/warehouse_101.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x2,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 5,
+   "rng_seed": 48898,
+   "tag": "sanity-v1+whrandom-S1-pibt-r2-warehouse-random-101",
+   "setting": "S1",
+   "agents": 115,
+   "map_type": "warehouse",
+   "map_seed": 101
+  },
+  "sanity-v1+whrandom-S1-pibt-r2-warehouse-random-102": {
+   "layout": "data/layouts/suite/warehouse_102.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x2,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 5,
+   "rng_seed": 48776,
+   "tag": "sanity-v1+whrandom-S1-pibt-r2-warehouse-random-102",
+   "setting": "S1",
+   "agents": 115,
+   "map_type": "warehouse",
+   "map_seed": 102
+  }
+ },
+ "candidates": {
+  "v1+whrandom-S1-pibt-r2:1b505e97": {
+   "family": "pibt",
+   "sources": {
+    "pibt.generator": "def generate(order, step, view):\n    # Large-agent PIBT: in priority order, each agent takes its best compatible move and\n    # recursively pushes every agent in the way; a failed push undoes the whole branch.\n    # A turn blocked only by agents standing in its sweep makes the agent wait and push\n    # them out of the sweep area, so it can turn next step.\n    def push(i, depth):\n        if depth > 0 and step.exhausted():\n            return False\n        opts = step.options(i)\n        here_dist = step.state(i)[\"dist\"]\n        for k in step.rank(i, opts):\n            o = opts[k]\n            if depth > 0 and o[\"wait\"]:\n                continue\n            ok, blockers = step.check(i, o[\"pose\"])\n            if not ok:\n                if depth == 0 and o[\"dist\"] < here_dist and step.sweepers(i, o[\"pose\"]):\n                    m = step.mark()\n                    out = step.clear(i, o[\"pose\"])\n                    if out is not None and push_all(out, 0):\n                        return True\n                    step.undo(m)\n                continue\n            m = step.mark()\n            step.assign(i, o[\"pose\"])\n            if push_all(blockers, depth):\n                return True\n            step.undo(m)\n        return False\n\n    def push_all(agents, depth):\n        for j in agents:\n            if step.assigned(j) is None and not push(j, depth + 1):\n                return False\n        return True\n\n    for i in step.constrained():\n        if not push_all(step.blockers_of(i), 0):\n            return\n    for i in order:\n        if step.assigned(i) is None and not push(i, 0):\n            here = step.pose(i)\n            ok, blockers = step.check(i, here)\n            if not ok or blockers:\n                return\n            step.assign(i, here)\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1+whrandom-S1-pibt-r2",
+    "key": "1b505e974f533068",
+    "role": "seed",
+    "final": false
+   }
+  },
+  "v1+whrandom-S1-pibt-r2:93e8e548": {
+   "family": "pibt",
+   "sources": {
+    "pibt.generator": "STATE = {}\n\n\ndef generate(order, step, view):\n    tb = view.toolbox\n    n = step.n_agents\n    t_now = step.time\n    st = STATE\n    if \"prio\" not in st:\n        st[\"prio\"] = sorted(\n            range(n),\n            key=lambda i: (-view.agents[i][\"area\"], -view.agents[i][\"start_dist\"], i),\n        )\n        st[\"plans\"] = {}\n        st[\"T0\"] = None\n        st[\"last_try\"] = -1000\n        st[\"first\"] = True\n\n    poses = [tuple(step.pose(i)) for i in range(n)]\n\n    def expected(i, k):\n        p = st[\"plans\"][i]\n        if k < 0:\n            return None\n        return p[min(k, len(p) - 1)]\n\n    need = st[\"T0\"] is None or t_now < st[\"T0\"]\n    if not need:\n        k = t_now - st[\"T0\"]\n        for i in st[\"plans\"]:\n            if expected(i, k) != poses[i]:\n                need = True\n                break\n    if not need:\n        unplanned_active = False\n        for i in range(n):\n            if i not in st[\"plans\"] and step.state(i)[\"dist\"] > 0:\n                unplanned_active = True\n                break\n        if unplanned_active and t_now - st[\"last_try\"] >= 8:\n            need = True\n\n    if need:\n        st[\"last_try\"] = t_now\n        cap = 20000 if st[\"first\"] else 8000\n        rounds = 3 if st[\"first\"] else 2\n        st[\"first\"] = False\n\n        def plan_round(prio):\n            table = tb.new_table()\n            plans = {}\n            failed = []\n            cost = 0\n            for i in prio:\n                path = table.path(i, poses[i], cap=cap)\n                if path is None or len(path) == 0:\n                    failed.append(i)\n                    continue\n                path = [tuple(p) for p in path]\n                table.add_path(i, path)\n                plans[i] = path\n                cost += len(path)\n            return plans, failed, cost\n\n        try:\n            prio = list(st[\"prio\"])\n            best = None\n            for r in range(rounds):\n                plans, failed, cost = plan_round(prio)\n                key = (len(failed), cost)\n                if best is None or key < best[0]:\n                    best = (key, plans, prio)\n                if not failed:\n                    break\n                fs = set(failed)\n                prio = failed + [x for x in prio if x not in fs]\n            st[\"plans\"] = best[1]\n            st[\"prio\"] = best[2]\n            st[\"T0\"] = t_now\n        except ValueError:\n            st[\"plans\"] = {}\n            st[\"T0\"] = t_now\n\n    plans = st[\"plans\"]\n    kk = t_now - st[\"T0\"] if st[\"T0\"] is not None else -1\n    nxt = {}\n    if kk >= 0:\n        for i in plans:\n            nxt[i] = expected(i, kk + 1)\n\n    def ranked(i):\n        opts = step.options(i)\n        idx = list(step.rank(i, opts))\n        e = nxt.get(i)\n        if e is not None:\n            for pos, k in enumerate(idx):\n                if tuple(opts[k][\"pose\"]) == e:\n                    idx.pop(pos)\n                    idx.insert(0, k)\n                    break\n        return opts, idx\n\n    def push(i, depth):\n        if depth > 0 and step.exhausted():\n            return False\n        opts, idx = ranked(i)\n        here_dist = step.state(i)[\"dist\"]\n        for k in idx:\n            o = opts[k]\n            if depth > 0 and o[\"wait\"]:\n                continue\n            ok, blockers = step.check(i, o[\"pose\"])\n            if not ok:\n                if depth == 0 and o[\"dist\"] < here_dist and step.sweepers(i, o[\"pose\"]):\n                    m = step.mark()\n                    out = step.clear(i, o[\"pose\"])\n                    if out is not None and push_all(out, 0):\n                        return True\n                    step.undo(m)\n                continue\n            m = step.mark()\n            step.assign(i, o[\"pose\"])\n            if push_all(blockers, depth):\n                return True\n            step.undo(m)\n        return False\n\n    def push_all(agents, depth):\n        for j in agents:\n            if step.assigned(j) is None and not push(j, depth + 1):\n                return False\n        return True\n\n    for i in step.constrained():\n        if not push_all(step.blockers_of(i), 0):\n            return\n\n    seq = [i for i in st[\"prio\"] if i in plans]\n    seen = set(seq)\n    for i in order:\n        if i not in seen:\n            seq.append(i)\n            seen.add(i)\n\n    for i in seq:\n        if step.assigned(i) is None and not push(i, 0):\n            here = step.pose(i)\n            ok, blockers = step.check(i, here)\n            if ok and not blockers:\n                step.assign(i, here)\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1+whrandom-S1-pibt-r2",
+    "key": "93e8e5488a595fd7",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1+whrandom-S1-pibt-r2:f79199e0": {
+   "family": "pibt",
+   "sources": {
+    "pibt.generator": "STATE = {}\n\n\ndef generate(order, step, view):\n    tb = view.toolbox\n    n = step.n_agents\n    t_now = step.time\n    st = STATE\n    if not st:\n        st.update(\n            prio=sorted(range(n), key=lambda i: (-view.agents[i][\"area\"],\n                                                 -view.agents[i][\"start_dist\"], i)),\n            plans={}, T0=None, last_try=-1000, first=True,\n        )\n    poses = [tuple(step.pose(i)) for i in range(n)]\n\n    def expected(i, k):\n        p = st[\"plans\"][i]\n        return p[min(k, len(p) - 1)]\n\n    # ---- decide whether to (re)plan ----\n    def needs_replan():\n        if st[\"T0\"] is None or t_now < st[\"T0\"]:\n            return True\n        k = t_now - st[\"T0\"]\n        if any(expected(i, k) != poses[i] for i in st[\"plans\"]):\n            return True\n        if t_now - st[\"last_try\"] < 8:\n            return False\n        return any(i not in st[\"plans\"] and step.state(i)[\"dist\"] > 0 for i in range(n))\n\n    def plan_round(prio, cap):\n        table = tb.new_table()\n        plans, failed, cost = {}, [], 0\n        for i in prio:\n            path = table.path(i, poses[i], cap=cap)\n            if not path:\n                failed.append(i)\n                continue\n            path = [tuple(p) for p in path]\n            table.add_path(i, path)\n            plans[i] = path\n            cost += len(path)\n        return plans, failed, cost\n\n    if needs_replan():\n        st[\"last_try\"] = t_now\n        cap, rounds = (20000, 3) if st[\"first\"] else (8000, 2)\n        st[\"first\"] = False\n        try:\n            prio = list(st[\"prio\"])\n            best = None\n            for _ in range(rounds):\n                plans, failed, cost = plan_round(prio, cap)\n                key = (len(failed), cost)\n                if best is None or key < best[0]:\n                    best = (key, plans, prio)\n                if not failed:\n                    break\n                fs = set(failed)\n                prio = failed + [x for x in prio if x not in fs]\n            st[\"plans\"], st[\"prio\"] = best[1], best[2]\n        except ValueError:\n            st[\"plans\"] = {}\n        st[\"T0\"] = t_now\n\n    plans = st[\"plans\"]\n    kk = t_now - st[\"T0\"]\n    nxt = {i: expected(i, kk + 1) for i in plans}\n\n    # ---- PIBT with plan-first preference ----\n    def ranked(i):\n        opts = step.options(i)\n        idx = list(step.rank(i, opts))\n        e = nxt.get(i)\n        if e is not None:\n            for pos, k in enumerate(idx):\n                if tuple(opts[k][\"pose\"]) == e:\n                    idx.insert(0, idx.pop(pos))\n                    break\n        return opts, idx\n\n    def push(i, depth):\n        if depth > 0 and step.exhausted():\n            return False\n        opts, idx = ranked(i)\n        here_dist = step.state(i)[\"dist\"]\n        for k in idx:\n            o = opts[k]\n            if depth > 0 and o[\"wait\"]:\n                continue\n            ok, blockers = step.check(i, o[\"pose\"])\n            m = step.mark()\n            if ok:\n                step.assign(i, o[\"pose\"])\n                if push_all(blockers, depth):\n                    return True\n                step.undo(m)\n            elif depth == 0 and o[\"dist\"] < here_dist and step.sweepers(i, o[\"pose\"]):\n                out = step.clear(i, o[\"pose\"])\n                if out is not None and push_all(out, 0):\n                    return True\n                step.undo(m)\n        return False\n\n    def push_all(agents, depth):\n        return all(step.assigned(j) is not None or push(j, depth + 1) for j in agents)\n\n    for i in step.constrained():\n        if not push_all(step.blockers_of(i), 0):\n            return\n\n    seq = [i for i in st[\"prio\"] if i in plans]\n    seen = set(seq)\n    for i in order:\n        if i not in seen:\n            seq.append(i)\n            seen.add(i)\n\n    for i in seq:\n        if step.assigned(i) is None and not push(i, 0):\n            here = step.pose(i)\n            ok, blockers = step.check(i, here)\n            if ok and not blockers:\n                step.assign(i, here)\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1+whrandom-S1-pibt-r2",
+    "key": "f79199e0e2d98fa7",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1+whrandom-S1-pibt-r2:f8ef7202": {
+   "family": "pibt",
+   "sources": {
+    "pibt.generator": "import random\n\nSTATE = {}\n\n\ndef generate(order, step, view):\n    tb = view.toolbox\n    n = step.n_agents\n    t_now = step.time\n    st = STATE\n    if \"prio\" not in st:\n        st[\"prio\"] = sorted(\n            range(n),\n            key=lambda i: (-view.agents[i][\"area\"], -view.agents[i][\"start_dist\"], i),\n        )\n        st[\"plans\"] = {}\n        st[\"T0\"] = None\n        st[\"last_try\"] = -1000\n        st[\"first\"] = True\n        st[\"ucool\"] = 8\n        st[\"nfail\"] = 0\n        st[\"fails\"] = [0] * n\n        st[\"best_goal\"] = -1\n        st[\"last_improve\"] = t_now\n        st[\"last_perturb\"] = -1000\n\n    poses = [tuple(step.pose(i)) for i in range(n)]\n    states = [step.state(i) for i in range(n)]\n    at_goal = [states[i][\"dist\"] <= 0 for i in range(n)]\n    ngoal = sum(1 for v in at_goal if v)\n\n    if ngoal > st[\"best_goal\"]:\n        st[\"best_goal\"] = ngoal\n        st[\"last_improve\"] = t_now\n    if t_now < st[\"last_improve\"]:\n        st[\"last_improve\"] = t_now\n\n    force = False\n    if (t_now - st[\"last_improve\"] > 40 and t_now - st[\"last_perturb\"] > 40\n            and ngoal < n):\n        rng = random.Random(t_now * 7919 + ngoal * 31 + n)\n        unf = [i for i in range(n) if not at_goal[i]]\n        rng.shuffle(unf)\n        us = set(unf)\n        st[\"prio\"] = unf + [x for x in st[\"prio\"] if x not in us]\n        st[\"last_perturb\"] = t_now\n        st[\"last_improve\"] = t_now\n        st[\"best_goal\"] = ngoal\n        force = True\n\n    def expected(i, k):\n        p = st[\"plans\"][i]\n        if k < 0:\n            return None\n        return p[min(k, len(p) - 1)]\n\n    def compute_sync():\n        T0 = st[\"T0\"]\n        ins = set()\n        if T0 is None or t_now < T0:\n            return ins, -1\n        kk = t_now - T0\n        for i in st[\"plans\"]:\n            if expected(i, kk) == poses[i]:\n                ins.add(i)\n        return ins, kk\n\n    insync, kk = compute_sync()\n    need = force or st[\"T0\"] is None or t_now < st[\"T0\"]\n    since = t_now - st[\"last_try\"]\n    if not need:\n        dev = False\n        unpl = False\n        for i in range(n):\n            if i in insync:\n                continue\n            if at_goal[i]:\n                continue\n            if i in st[\"plans\"]:\n                dev = True\n            else:\n                unpl = True\n        if dev and since >= 3:\n            need = True\n        elif unpl and since >= st[\"ucool\"]:\n            need = True\n\n    if need:\n        st[\"last_try\"] = t_now\n        cap = 20000 if st[\"first\"] else 8000\n        rounds = 3 if st[\"first\"] else 2\n        st[\"first\"] = False\n        fails = st[\"fails\"]\n\n        def plan_round(prio):\n            table = tb.new_table()\n            plans = {}\n            failed = []\n            cost = 0\n            for i in prio:\n                path = table.path(i, poses[i], cap=cap)\n                if path is None or len(path) == 0:\n                    failed.append(i)\n                    continue\n                path = [tuple(p) for p in path]\n                table.add_path(i, path)\n                plans[i] = path\n                cost += len(path)\n            return plans, failed, cost\n\n        try:\n            prio = list(st[\"prio\"])\n            best = None\n            next_prio = prio\n            for r in range(rounds):\n                plans, failed, cost = plan_round(prio)\n                key = (len(failed), cost)\n                if best is None or key < best[0]:\n                    best = (key, plans)\n                if not failed:\n                    next_prio = prio\n                    break\n                for f in failed:\n                    fails[f] += 1\n                fs = set(failed)\n                prio = failed + [x for x in prio if x not in fs]\n                pos = {x: k for k, x in enumerate(prio)}\n                prio = sorted(prio, key=lambda x: (-fails[x], pos[x]))\n                next_prio = prio\n            st[\"plans\"] = best[1]\n            st[\"prio\"] = next_prio\n            st[\"T0\"] = t_now\n            nf = best[0][0]\n            if nf == 0:\n                st[\"ucool\"] = 8\n            elif nf >= st[\"nfail\"]:\n                st[\"ucool\"] = min(st[\"ucool\"] * 2, 32)\n            else:\n                st[\"ucool\"] = max(8, st[\"ucool\"] // 2)\n            st[\"nfail\"] = nf\n        except ValueError:\n            st[\"plans\"] = {}\n            st[\"T0\"] = t_now\n        insync, kk = compute_sync()\n\n    plans = st[\"plans\"]\n    nxt = {}\n    moving = []\n    parked = []\n    if kk >= 0:\n        for i in st[\"prio\"]:\n            if i not in plans or i not in insync:\n                continue\n            e = expected(i, kk + 1)\n            nxt[i] = e\n            p = plans[i]\n            if kk + 1 >= len(p) - 1 and e == poses[i]:\n                parked.append(i)\n            else:\n                moving.append(i)\n\n    def ranked(i):\n        opts = step.options(i)\n        idx = list(step.rank(i, opts))\n        e = nxt.get(i)\n        if e is not None:\n            for pos, k in enumerate(idx):\n                if tuple(opts[k][\"pose\"]) == e:\n                    idx.pop(pos)\n                    idx.insert(0, k)\n                    break\n        return opts, idx\n\n    def push(i, depth):\n        if depth > 0 and step.exhausted():\n            return False\n        opts, idx = ranked(i)\n        here_dist = states[i][\"dist\"]\n        for k in idx:\n            o = opts[k]\n            if depth > 0 and o[\"wait\"]:\n                continue\n            ok, blockers = step.check(i, o[\"pose\"])\n            if not ok:\n                if depth == 0 and o[\"dist\"] < here_dist and step.sweepers(i, o[\"pose\"]):\n                    m = step.mark()\n                    out = step.clear(i, o[\"pose\"])\n                    if out is not None and push_all(out, 0):\n                        return True\n                    step.undo(m)\n                continue\n            m = step.mark()\n            step.assign(i, o[\"pose\"])\n            if push_all(blockers, depth):\n                return True\n            step.undo(m)\n        return False\n\n    def push_all(agents, depth):\n        for j in agents:\n            if step.assigned(j) is None and not push(j, depth + 1):\n                return False\n        return True\n\n    for i in step.constrained():\n        if not push_all(step.blockers_of(i), 0):\n            return\n\n    seq = list(moving)\n    seen = set(seq)\n    pset = set(parked)\n    for i in order:\n        if i not in seen and i not in pset:\n            seq.append(i)\n            seen.add(i)\n    for i in parked:\n        if i not in seen:\n            seq.append(i)\n            seen.add(i)\n\n    for i in seq:\n        if step.assigned(i) is None and not push(i, 0):\n            here = step.pose(i)\n            ok, blockers = step.check(i, here)\n            if ok and not blockers:\n                step.assign(i, here)\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1+whrandom-S1-pibt-r2",
+    "key": "f8ef7202163a6be3",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1+whrandom-S1-pibt-r2:856ff0c9": {
+   "family": "pibt",
+   "sources": {
+    "pibt.generator": "import random\n\nSTATE = {}\n\n\ndef generate(order, step, view):\n    tb = view.toolbox\n    n = step.n_agents\n    t_now = step.time\n    st = STATE\n    if \"prio\" not in st:\n        st[\"prio\"] = sorted(\n            range(n),\n            key=lambda i: (-view.agents[i][\"area\"], -view.agents[i][\"start_dist\"], i),\n        )\n        st[\"plans\"] = {}\n        st[\"T0\"] = None\n        st[\"last_try\"] = -1000\n        st[\"first\"] = True\n        st[\"ucool\"] = 8\n        st[\"nfail\"] = 0\n        st[\"fails\"] = [0] * n\n        st[\"best_goal\"] = -1\n        st[\"last_improve\"] = t_now\n        st[\"last_perturb\"] = -1000\n\n    poses = [tuple(step.pose(i)) for i in range(n)]\n    states = [step.state(i) for i in range(n)]\n    at_goal = [states[i][\"dist\"] <= 0 for i in range(n)]\n    ngoal = sum(1 for v in at_goal if v)\n\n    if ngoal > st[\"best_goal\"]:\n        st[\"best_goal\"] = ngoal\n        st[\"last_improve\"] = t_now\n    if t_now < st[\"last_improve\"]:\n        st[\"last_improve\"] = t_now\n\n    force = False\n    if (t_now - st[\"last_improve\"] > 40 and t_now - st[\"last_perturb\"] > 40\n            and ngoal < n):\n        rng = random.Random(t_now * 7919 + ngoal * 31 + n)\n        unf = [i for i in range(n) if not at_goal[i]]\n        rng.shuffle(unf)\n        us = set(unf)\n        st[\"prio\"] = unf + [x for x in st[\"prio\"] if x not in us]\n        st[\"last_perturb\"] = t_now\n        st[\"last_improve\"] = t_now\n        st[\"best_goal\"] = ngoal\n        st[\"ucool\"] = 8\n        force = True\n\n    def expected(i, k):\n        p = st[\"plans\"][i]\n        if k < 0:\n            return None\n        return p[min(k, len(p) - 1)]\n\n    def compute_sync():\n        T0 = st[\"T0\"]\n        ins = set()\n        if T0 is None or t_now < T0:\n            return ins, -1\n        kk = t_now - T0\n        for i in st[\"plans\"]:\n            if expected(i, kk) == poses[i]:\n                ins.add(i)\n        return ins, kk\n\n    insync, kk = compute_sync()\n    need = force or st[\"T0\"] is None or t_now < st[\"T0\"]\n    since = t_now - st[\"last_try\"]\n    if not need:\n        dev = False\n        unpl = False\n        for i in range(n):\n            if i in insync or at_goal[i]:\n                continue\n            if i in st[\"plans\"]:\n                dev = True\n            else:\n                unpl = True\n        if dev and since >= 3:\n            need = True\n        elif unpl and since >= st[\"ucool\"]:\n            need = True\n\n    if need:\n        st[\"last_try\"] = t_now\n        cap = 20000 if st[\"first\"] else 8000\n        rounds = 3 if st[\"first\"] else 2\n        st[\"first\"] = False\n        fails = st[\"fails\"]\n\n        def plan_round(prio):\n            table = tb.new_table()\n            plans = {}\n            failed = []\n            cost = 0\n            for i in prio:\n                path = table.path(i, poses[i], cap=cap)\n                if path is None or len(path) == 0:\n                    failed.append(i)\n                    continue\n                path = [tuple(p) for p in path]\n                table.add_path(i, path)\n                plans[i] = path\n                cost += len(path)\n            return plans, failed, cost\n\n        try:\n            prio = list(st[\"prio\"])\n            best = None\n            next_prio = prio\n            for r in range(rounds):\n                plans, failed, cost = plan_round(prio)\n                key = (len(failed), cost)\n                if best is None or key < best[0]:\n                    best = (key, plans, prio)\n                if not failed:\n                    next_prio = prio\n                    break\n                for f in failed:\n                    fails[f] += 1\n                fs = set(failed)\n                prio = failed + [x for x in prio if x not in fs]\n                pos = {x: k for k, x in enumerate(prio)}\n                prio = sorted(prio, key=lambda x: (-fails[x], pos[x]))\n                next_prio = prio\n            st[\"plans\"] = best[1]\n            if best[0][0] == 0:\n                st[\"prio\"] = best[2]\n            else:\n                st[\"prio\"] = next_prio\n            st[\"T0\"] = t_now\n            nf = best[0][0]\n            if nf == 0:\n                st[\"ucool\"] = 8\n            elif nf >= st[\"nfail\"]:\n                st[\"ucool\"] = min(st[\"ucool\"] * 2, 32)\n            else:\n                st[\"ucool\"] = max(8, st[\"ucool\"] // 2)\n            st[\"nfail\"] = nf\n        except ValueError:\n            st[\"plans\"] = {}\n            st[\"T0\"] = t_now\n        insync, kk = compute_sync()\n\n    plans = st[\"plans\"]\n    nxt = {}\n    moving = []\n    parked = []\n    if kk >= 0:\n        for i in st[\"prio\"]:\n            if i not in plans:\n                continue\n            e = expected(i, kk + 1)\n            if i not in insync:\n                # off-plan agent: still bias toward the planned pose if adjacent\n                if not at_goal[i]:\n                    nxt[i] = e\n                continue\n            nxt[i] = e\n            p = plans[i]\n            if kk + 1 >= len(p) - 1 and e == poses[i]:\n                parked.append(i)\n            else:\n                moving.append(i)\n\n    def ranked(i):\n        opts = step.options(i)\n        idx = list(step.rank(i, opts))\n        e = nxt.get(i)\n        if e is not None:\n            for pos, k in enumerate(idx):\n                if tuple(opts[k][\"pose\"]) == e:\n                    idx.pop(pos)\n                    idx.insert(0, k)\n                    break\n        return opts, idx\n\n    def push(i, depth):\n        if depth > 0 and step.exhausted():\n            return False\n        opts, idx = ranked(i)\n        here_dist = states[i][\"dist\"]\n        for k in idx:\n            o = opts[k]\n            if depth > 0 and o[\"wait\"]:\n                continue\n            ok, blockers = step.check(i, o[\"pose\"])\n            if not ok:\n                if depth == 0 and o[\"dist\"] < here_dist and step.sweepers(i, o[\"pose\"]):\n                    m = step.mark()\n                    out = step.clear(i, o[\"pose\"])\n                    if out is not None and push_all(out, 0):\n                        return True\n                    step.undo(m)\n                continue\n            m = step.mark()\n            step.assign(i, o[\"pose\"])\n            if push_all(blockers, depth):\n                return True\n            step.undo(m)\n        return False\n\n    def push_all(agents, depth):\n        for j in agents:\n            if step.assigned(j) is None and not push(j, depth + 1):\n                return False\n        return True\n\n    for i in step.constrained():\n        if not push_all(step.blockers_of(i), 0):\n            return\n\n    seq = list(moving)\n    seen = set(seq)\n    pset = set(parked)\n    for i in order:\n        if i not in seen and i not in pset:\n            seq.append(i)\n            seen.add(i)\n    for i in parked:\n        if i not in seen:\n            seq.append(i)\n            seen.add(i)\n\n    for i in seq:\n        if step.assigned(i) is None and not push(i, 0):\n            here = step.pose(i)\n            ok, blockers = step.check(i, here)\n            if ok and not blockers:\n                step.assign(i, here)\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1+whrandom-S1-pibt-r2",
+    "key": "856ff0c9dfe3c5f5",
+    "role": "champion",
+    "final": true
+   }
+  },
+  "v1+whrandom-S1-pibt-r2:96149a9f": {
+   "family": "pibt",
+   "sources": {
+    "pibt.generator": "import random\n\nSTATE = {}\n\n\ndef generate(order, step, view):\n    tb = view.toolbox\n    n = step.n_agents\n    t_now = step.time\n    st = STATE\n    if \"prio\" not in st:\n        st[\"prio\"] = sorted(\n            range(n),\n            key=lambda i: (-view.agents[i][\"area\"], -view.agents[i][\"start_dist\"], i),\n        )\n        st[\"plans\"] = {}\n        st[\"T0\"] = None\n        st[\"last_try\"] = -1000\n        st[\"first\"] = True\n        st[\"ucool\"] = 8\n        st[\"nfail\"] = 0\n        st[\"fails\"] = [0] * n\n        st[\"best_goal\"] = -1\n        st[\"last_improve\"] = t_now\n        st[\"last_perturb\"] = -1000\n        st[\"rep_fail\"] = 0\n\n    poses = [tuple(step.pose(i)) for i in range(n)]\n    states = [step.state(i) for i in range(n)]\n    at_goal = [states[i][\"dist\"] <= 0 for i in range(n)]\n    ngoal = sum(1 for v in at_goal if v)\n\n    if ngoal > st[\"best_goal\"]:\n        st[\"best_goal\"] = ngoal\n        st[\"last_improve\"] = t_now\n    if t_now < st[\"last_improve\"]:\n        st[\"last_improve\"] = t_now\n\n    force = False\n    if (t_now - st[\"last_improve\"] > 40 and t_now - st[\"last_perturb\"] > 40\n            and ngoal < n):\n        rng = random.Random(t_now * 7919 + ngoal * 31 + n)\n        unf = [i for i in range(n) if not at_goal[i]]\n        rng.shuffle(unf)\n        us = set(unf)\n        st[\"prio\"] = unf + [x for x in st[\"prio\"] if x not in us]\n        st[\"last_perturb\"] = t_now\n        st[\"last_improve\"] = t_now\n        st[\"best_goal\"] = ngoal\n        force = True\n\n    def expected(i, k):\n        p = st[\"plans\"][i]\n        if k < 0:\n            return None\n        return p[min(k, len(p) - 1)]\n\n    def compute_sync():\n        T0 = st[\"T0\"]\n        ins = set()\n        if T0 is None or t_now < T0:\n            return ins, -1\n        kk = t_now - T0\n        for i in st[\"plans\"]:\n            if expected(i, kk) == poses[i]:\n                ins.add(i)\n        return ins, kk\n\n    def repair(k, dev):\n        try:\n            table = tb.new_table()\n            newp = {}\n            devs = set(dev)\n            for i in st[\"plans\"]:\n                if i in devs:\n                    continue\n                p = st[\"plans\"][i]\n                rem = p[k:] if k < len(p) else [p[-1]]\n                if not rem:\n                    rem = [p[-1]]\n                table.add_path(i, rem)\n                newp[i] = list(rem)\n            rank = {a: r for r, a in enumerate(st[\"prio\"])}\n            for i in sorted(dev, key=lambda a: rank.get(a, n)):\n                path = table.path(i, poses[i], cap=4000)\n                if not path:\n                    return False\n                path = [tuple(p) for p in path]\n                table.add_path(i, path)\n                newp[i] = path\n            st[\"plans\"] = newp\n            st[\"T0\"] = t_now\n            return True\n        except ValueError:\n            return False\n\n    insync, kk = compute_sync()\n    need = force or st[\"T0\"] is None or t_now < st[\"T0\"]\n    since = t_now - st[\"last_try\"]\n    if not need:\n        dev = []\n        unpl = False\n        for i in range(n):\n            if i in insync:\n                continue\n            if i in st[\"plans\"]:\n                if not at_goal[i] or expected(i, kk) != poses[i]:\n                    dev.append(i)\n            elif not at_goal[i]:\n                unpl = True\n        real_dev = [i for i in dev if not at_goal[i]]\n        if dev:\n            lim = max(2, n // 10)\n            repaired = False\n            if len(dev) <= lim and st[\"rep_fail\"] < 3:\n                if repair(kk, dev):\n                    repaired = True\n                    st[\"rep_fail\"] = 0\n                else:\n                    st[\"rep_fail\"] += 1\n            if repaired:\n                insync, kk = compute_sync()\n                if unpl and since >= st[\"ucool\"]:\n                    need = True\n            elif real_dev and since >= 3:\n                need = True\n            elif unpl and since >= st[\"ucool\"]:\n                need = True\n        elif unpl and since >= st[\"ucool\"]:\n            need = True\n\n    if need:\n        st[\"last_try\"] = t_now\n        st[\"rep_fail\"] = 0\n        cap = 20000 if st[\"first\"] else 8000\n        rounds = 3 if st[\"first\"] else 2\n        st[\"first\"] = False\n        fails = st[\"fails\"]\n\n        def plan_round(prio):\n            table = tb.new_table()\n            plans = {}\n            failed = []\n            cost = 0\n            for i in prio:\n                path = table.path(i, poses[i], cap=cap)\n                if path is None or len(path) == 0:\n                    failed.append(i)\n                    continue\n                path = [tuple(p) for p in path]\n                table.add_path(i, path)\n                plans[i] = path\n                cost += len(path)\n            return plans, failed, cost\n\n        try:\n            prio = list(st[\"prio\"])\n            best = None\n            next_prio = prio\n            for r in range(rounds):\n                plans, failed, cost = plan_round(prio)\n                key = (len(failed), cost)\n                if best is None or key < best[0]:\n                    best = (key, plans)\n                if not failed:\n                    next_prio = prio\n                    break\n                for f in failed:\n                    fails[f] += 1\n                fs = set(failed)\n                prio = failed + [x for x in prio if x not in fs]\n                pos = {x: k for k, x in enumerate(prio)}\n                prio = sorted(prio, key=lambda x: (-fails[x], pos[x]))\n                next_prio = prio\n            st[\"plans\"] = best[1]\n            st[\"prio\"] = next_prio\n            st[\"T0\"] = t_now\n            nf = best[0][0]\n            if nf == 0:\n                st[\"ucool\"] = 8\n            elif nf >= st[\"nfail\"]:\n                st[\"ucool\"] = min(st[\"ucool\"] * 2, 32)\n            else:\n                st[\"ucool\"] = max(8, st[\"ucool\"] // 2)\n            st[\"nfail\"] = nf\n        except ValueError:\n            st[\"plans\"] = {}\n            st[\"T0\"] = t_now\n        insync, kk = compute_sync()\n\n    plans = st[\"plans\"]\n    nxt = {}\n    moving = []\n    parked = []\n    if kk >= 0:\n        for i in st[\"prio\"]:\n            if i not in plans or i not in insync:\n                continue\n            e = expected(i, kk + 1)\n            nxt[i] = e\n            p = plans[i]\n            if kk + 1 >= len(p) - 1 and e == poses[i]:\n                parked.append(i)\n            else:\n                moving.append(i)\n\n    def ranked(i):\n        opts = step.options(i)\n        idx = list(step.rank(i, opts))\n        e = nxt.get(i)\n        if e is not None:\n            for pos, k in enumerate(idx):\n                if tuple(opts[k][\"pose\"]) == e:\n                    idx.pop(pos)\n                    idx.insert(0, k)\n                    break\n        return opts, idx\n\n    def push(i, depth):\n        if depth > 0 and step.exhausted():\n            return False\n        opts, idx = ranked(i)\n        here_dist = states[i][\"dist\"]\n        for k in idx:\n            o = opts[k]\n            if depth > 0 and o[\"wait\"]:\n                continue\n            ok, blockers = step.check(i, o[\"pose\"])\n            if not ok:\n                if depth == 0 and o[\"dist\"] < here_dist and step.sweepers(i, o[\"pose\"]):\n                    m = step.mark()\n                    out = step.clear(i, o[\"pose\"])\n                    if out is not None and push_all(out, 0):\n                        return True\n                    step.undo(m)\n                continue\n            m = step.mark()\n            step.assign(i, o[\"pose\"])\n            if push_all(blockers, depth):\n                return True\n            step.undo(m)\n        return False\n\n    def push_all(agents, depth):\n        for j in agents:\n            if step.assigned(j) is None and not push(j, depth + 1):\n                return False\n        return True\n\n    for i in step.constrained():\n        if not push_all(step.blockers_of(i), 0):\n            return\n\n    seq = list(moving)\n    seen = set(seq)\n    pset = set(parked)\n    for i in order:\n        if i not in seen and i not in pset:\n            seq.append(i)\n            seen.add(i)\n    for i in parked:\n        if i not in seen:\n            seq.append(i)\n            seen.add(i)\n\n    for i in seq:\n        if step.assigned(i) is None and not push(i, 0):\n            here = step.pose(i)\n            ok, blockers = step.check(i, here)\n            if ok and not blockers:\n                step.assign(i, here)\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1+whrandom-S1-pibt-r2",
+    "key": "96149a9f762fbb24",
+    "role": "top",
+    "final": false
+   }
+  },
+  "ref-pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "role": "ref"
+   }
+  }
+ },
+ "groups": [
+  {
+   "sets": [
+    "val-v1+whrandom-S1-pibt-r2-warehouse-random-101",
+    "val-v1+whrandom-S1-pibt-r2-warehouse-random-102",
+    "sanity-v1+whrandom-S1-pibt-r2-warehouse-random-101",
+    "sanity-v1+whrandom-S1-pibt-r2-warehouse-random-102"
+   ],
+   "candidates": [
+    "v1+whrandom-S1-pibt-r2:1b505e97",
+    "v1+whrandom-S1-pibt-r2:93e8e548",
+    "v1+whrandom-S1-pibt-r2:f79199e0",
+    "v1+whrandom-S1-pibt-r2:f8ef7202",
+    "v1+whrandom-S1-pibt-r2:856ff0c9",
+    "v1+whrandom-S1-pibt-r2:96149a9f",
+    "ref-pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "run": "v1+whrandom-S1-pibt-r2"
+  }
+ ],
+ "runs": {
+  "v1+whrandom-S1-pibt-r2": {
+   "family": "pibt",
+   "slot": "pibt.generator",
+   "params": {
+    "toolbox": true
+   },
+   "val_sets": [
+    "val-v1+whrandom-S1-pibt-r2-warehouse-random-101",
+    "val-v1+whrandom-S1-pibt-r2-warehouse-random-102"
+   ],
+   "test_sets": [
+    "sanity-v1+whrandom-S1-pibt-r2-warehouse-random-101",
+    "sanity-v1+whrandom-S1-pibt-r2-warehouse-random-102"
+   ],
+   "seed": "1b505e974f533068",
+   "final": "856ff0c9dfe3c5f5",
+   "refs": [
+    "ref-pp_pibt"
+   ]
+  }
+ }
+}

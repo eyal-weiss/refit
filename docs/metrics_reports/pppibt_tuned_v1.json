@@ -1,0 +1,27 @@
+{
+ "S1": {
+  "attempts": 5,
+  "first_share": 0.05,
+  "max_expansions": 20000,
+  "retry": 10
+ },
+ "S2": {
+  "attempts": 10,
+  "first_share": 0.2,
+  "max_expansions": 20000,
+  "retry": 5
+ },
+ "S3": {},
+ "R": {
+  "attempts": 10,
+  "first_share": 0.2,
+  "max_expansions": 20000,
+  "retry": 5
+ },
+ "H": {
+  "attempts": 5,
+  "first_share": 0.05,
+  "max_expansions": 20000,
+  "retry": 10
+ }
+}

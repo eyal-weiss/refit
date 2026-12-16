@@ -1,0 +1,1155 @@
+{
+ "name": "sel-v1-S2-lacam-r2",
+ "code_hash": "dc0c464518",
+ "kind": "selection",
+ "recipe": "v1",
+ "sets": {
+  "val-v1-S2-lacam-r2-blocks-random-101": {
+   "layout": "data/layouts/suite/blocks_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 38575,
+   "tag": "val-v1-S2-lacam-r2-blocks-random-101",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "blocks",
+   "map_seed": 101
+  },
+  "val-v1-S2-lacam-r2-empty-random-101": {
+   "layout": "data/layouts/suite/empty_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "21x2x2,11x3x2,43x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 49210,
+   "tag": "val-v1-S2-lacam-r2-empty-random-101",
+   "setting": "S2",
+   "agents": 75,
+   "map_type": "empty",
+   "map_seed": 101
+  },
+  "val-v1-S2-lacam-r2-maze-random-101": {
+   "layout": "data/layouts/suite/maze_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "2x2x2,1x3x2,5x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 45580,
+   "tag": "val-v1-S2-lacam-r2-maze-random-101",
+   "setting": "S2",
+   "agents": 8,
+   "map_type": "maze",
+   "map_seed": 101
+  },
+  "val-v1-S2-lacam-r2-warehouse-random-101": {
+   "layout": "data/layouts/suite/warehouse_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 39330,
+   "tag": "val-v1-S2-lacam-r2-warehouse-random-101",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "warehouse",
+   "map_seed": 101
+  },
+  "val-v1-S2-lacam-r2-warehouse-deep-random-101": {
+   "layout": "data/layouts/suite/warehouse-deep_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "11x2x2,6x3x2,23x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 35765,
+   "tag": "val-v1-S2-lacam-r2-warehouse-deep-random-101",
+   "setting": "S2",
+   "agents": 40,
+   "map_type": "warehouse-deep",
+   "map_seed": 101
+  },
+  "val-v1-S2-lacam-r2-warehouse-tight-random-101": {
+   "layout": "data/layouts/suite/warehouse-tight_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 36921,
+   "tag": "val-v1-S2-lacam-r2-warehouse-tight-random-101",
+   "setting": "S2",
+   "agents": 36,
+   "map_type": "warehouse-tight",
+   "map_seed": 101
+  },
+  "val-v1-S2-lacam-r2-warehouse-wide-random-101": {
+   "layout": "data/layouts/suite/warehouse-wide_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "14x2x2,7x3x2,29x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 36455,
+   "tag": "val-v1-S2-lacam-r2-warehouse-wide-random-101",
+   "setting": "S2",
+   "agents": 50,
+   "map_type": "warehouse-wide",
+   "map_seed": 101
+  },
+  "val-v1-S2-lacam-r2-blocks-flow@0.5-101": {
+   "layout": "data/layouts/suite/blocks_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 39487,
+   "tag": "val-v1-S2-lacam-r2-blocks-flow@0.5-101",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "blocks",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S2-lacam-r2-empty-flow@0.5-101": {
+   "layout": "data/layouts/suite/empty_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "21x2x2,11x3x2,43x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 48292,
+   "tag": "val-v1-S2-lacam-r2-empty-flow@0.5-101",
+   "setting": "S2",
+   "agents": 75,
+   "map_type": "empty",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S2-lacam-r2-maze-flow@0.5-101": {
+   "layout": "data/layouts/suite/maze_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "2x2x2,1x3x2,5x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 37604,
+   "tag": "val-v1-S2-lacam-r2-maze-flow@0.5-101",
+   "setting": "S2",
+   "agents": 8,
+   "map_type": "maze",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S2-lacam-r2-warehouse-flow@0.5-101": {
+   "layout": "data/layouts/suite/warehouse_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 32066,
+   "tag": "val-v1-S2-lacam-r2-warehouse-flow@0.5-101",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "warehouse",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S2-lacam-r2-warehouse-deep-flow@0.5-101": {
+   "layout": "data/layouts/suite/warehouse-deep_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "11x2x2,6x3x2,23x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 33663,
+   "tag": "val-v1-S2-lacam-r2-warehouse-deep-flow@0.5-101",
+   "setting": "S2",
+   "agents": 40,
+   "map_type": "warehouse-deep",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S2-lacam-r2-warehouse-tight-flow@0.5-101": {
+   "layout": "data/layouts/suite/warehouse-tight_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 42699,
+   "tag": "val-v1-S2-lacam-r2-warehouse-tight-flow@0.5-101",
+   "setting": "S2",
+   "agents": 36,
+   "map_type": "warehouse-tight",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S2-lacam-r2-warehouse-wide-flow@0.5-101": {
+   "layout": "data/layouts/suite/warehouse-wide_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "14x2x2,7x3x2,29x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 41767,
+   "tag": "val-v1-S2-lacam-r2-warehouse-wide-flow@0.5-101",
+   "setting": "S2",
+   "agents": 50,
+   "map_type": "warehouse-wide",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S2-lacam-r2-blocks-swap@0.5-101": {
+   "layout": "data/layouts/suite/blocks_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 33030,
+   "tag": "val-v1-S2-lacam-r2-blocks-swap@0.5-101",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "blocks",
+   "map_seed": 101,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S2-lacam-r2-empty-swap@0.5-101": {
+   "layout": "data/layouts/suite/empty_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "21x2x2,11x3x2,43x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 43069,
+   "tag": "val-v1-S2-lacam-r2-empty-swap@0.5-101",
+   "setting": "S2",
+   "agents": 75,
+   "map_type": "empty",
+   "map_seed": 101,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S2-lacam-r2-maze-swap@0.5-101": {
+   "layout": "data/layouts/suite/maze_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "2x2x2,1x3x2,5x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 37885,
+   "tag": "val-v1-S2-lacam-r2-maze-swap@0.5-101",
+   "setting": "S2",
+   "agents": 8,
+   "map_type": "maze",
+   "map_seed": 101,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S2-lacam-r2-warehouse-swap@0.5-101": {
+   "layout": "data/layouts/suite/warehouse_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 31771,
+   "tag": "val-v1-S2-lacam-r2-warehouse-swap@0.5-101",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "warehouse",
+   "map_seed": 101,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S2-lacam-r2-warehouse-deep-swap@0.5-101": {
+   "layout": "data/layouts/suite/warehouse-deep_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "11x2x2,6x3x2,23x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 35814,
+   "tag": "val-v1-S2-lacam-r2-warehouse-deep-swap@0.5-101",
+   "setting": "S2",
+   "agents": 40,
+   "map_type": "warehouse-deep",
+   "map_seed": 101,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S2-lacam-r2-warehouse-tight-swap@0.5-101": {
+   "layout": "data/layouts/suite/warehouse-tight_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 48786,
+   "tag": "val-v1-S2-lacam-r2-warehouse-tight-swap@0.5-101",
+   "setting": "S2",
+   "agents": 36,
+   "map_type": "warehouse-tight",
+   "map_seed": 101,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S2-lacam-r2-warehouse-wide-swap@0.5-101": {
+   "layout": "data/layouts/suite/warehouse-wide_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "14x2x2,7x3x2,29x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 40190,
+   "tag": "val-v1-S2-lacam-r2-warehouse-wide-swap@0.5-101",
+   "setting": "S2",
+   "agents": 50,
+   "map_type": "warehouse-wide",
+   "map_seed": 101,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S2-lacam-r2-blocks-random-102": {
+   "layout": "data/layouts/suite/blocks_102.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 39285,
+   "tag": "val-v1-S2-lacam-r2-blocks-random-102",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "blocks",
+   "map_seed": 102
+  },
+  "val-v1-S2-lacam-r2-empty-random-102": {
+   "layout": "data/layouts/suite/empty_102.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "21x2x2,11x3x2,43x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 32160,
+   "tag": "val-v1-S2-lacam-r2-empty-random-102",
+   "setting": "S2",
+   "agents": 75,
+   "map_type": "empty",
+   "map_seed": 102
+  },
+  "val-v1-S2-lacam-r2-maze-random-102": {
+   "layout": "data/layouts/suite/maze_102.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "2x2x2,1x3x2,5x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 35542,
+   "tag": "val-v1-S2-lacam-r2-maze-random-102",
+   "setting": "S2",
+   "agents": 8,
+   "map_type": "maze",
+   "map_seed": 102
+  },
+  "val-v1-S2-lacam-r2-warehouse-random-102": {
+   "layout": "data/layouts/suite/warehouse_102.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 40024,
+   "tag": "val-v1-S2-lacam-r2-warehouse-random-102",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "warehouse",
+   "map_seed": 102
+  },
+  "val-v1-S2-lacam-r2-warehouse-deep-random-102": {
+   "layout": "data/layouts/suite/warehouse-deep_102.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "11x2x2,6x3x2,23x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 47535,
+   "tag": "val-v1-S2-lacam-r2-warehouse-deep-random-102",
+   "setting": "S2",
+   "agents": 40,
+   "map_type": "warehouse-deep",
+   "map_seed": 102
+  },
+  "val-v1-S2-lacam-r2-warehouse-tight-random-102": {
+   "layout": "data/layouts/suite/warehouse-tight_102.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 40323,
+   "tag": "val-v1-S2-lacam-r2-warehouse-tight-random-102",
+   "setting": "S2",
+   "agents": 36,
+   "map_type": "warehouse-tight",
+   "map_seed": 102
+  },
+  "val-v1-S2-lacam-r2-warehouse-wide-random-102": {
+   "layout": "data/layouts/suite/warehouse-wide_102.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "14x2x2,7x3x2,29x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 48477,
+   "tag": "val-v1-S2-lacam-r2-warehouse-wide-random-102",
+   "setting": "S2",
+   "agents": 50,
+   "map_type": "warehouse-wide",
+   "map_seed": 102
+  },
+  "val-v1-S2-lacam-r2-blocks-flow@0.5-102": {
+   "layout": "data/layouts/suite/blocks_102.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 38789,
+   "tag": "val-v1-S2-lacam-r2-blocks-flow@0.5-102",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "blocks",
+   "map_seed": 102,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S2-lacam-r2-empty-flow@0.5-102": {
+   "layout": "data/layouts/suite/empty_102.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "21x2x2,11x3x2,43x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 44126,
+   "tag": "val-v1-S2-lacam-r2-empty-flow@0.5-102",
+   "setting": "S2",
+   "agents": 75,
+   "map_type": "empty",
+   "map_seed": 102,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S2-lacam-r2-maze-flow@0.5-102": {
+   "layout": "data/layouts/suite/maze_102.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "2x2x2,1x3x2,5x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 48542,
+   "tag": "val-v1-S2-lacam-r2-maze-flow@0.5-102",
+   "setting": "S2",
+   "agents": 8,
+   "map_type": "maze",
+   "map_seed": 102,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S2-lacam-r2-warehouse-flow@0.5-102": {
+   "layout": "data/layouts/suite/warehouse_102.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 33752,
+   "tag": "val-v1-S2-lacam-r2-warehouse-flow@0.5-102",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "warehouse",
+   "map_seed": 102,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S2-lacam-r2-warehouse-deep-flow@0.5-102": {
+   "layout": "data/layouts/suite/warehouse-deep_102.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "11x2x2,6x3x2,23x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 49733,
+   "tag": "val-v1-S2-lacam-r2-warehouse-deep-flow@0.5-102",
+   "setting": "S2",
+   "agents": 40,
+   "map_type": "warehouse-deep",
+   "map_seed": 102,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S2-lacam-r2-warehouse-tight-flow@0.5-102": {
+   "layout": "data/layouts/suite/warehouse-tight_102.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 48177,
+   "tag": "val-v1-S2-lacam-r2-warehouse-tight-flow@0.5-102",
+   "setting": "S2",
+   "agents": 36,
+   "map_type": "warehouse-tight",
+   "map_seed": 102,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S2-lacam-r2-warehouse-wide-flow@0.5-102": {
+   "layout": "data/layouts/suite/warehouse-wide_102.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "14x2x2,7x3x2,29x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 39229,
+   "tag": "val-v1-S2-lacam-r2-warehouse-wide-flow@0.5-102",
+   "setting": "S2",
+   "agents": 50,
+   "map_type": "warehouse-wide",
+   "map_seed": 102,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S2-lacam-r2-blocks-swap@0.5-102": {
+   "layout": "data/layouts/suite/blocks_102.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 46748,
+   "tag": "val-v1-S2-lacam-r2-blocks-swap@0.5-102",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "blocks",
+   "map_seed": 102,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S2-lacam-r2-empty-swap@0.5-102": {
+   "layout": "data/layouts/suite/empty_102.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "21x2x2,11x3x2,43x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 33351,
+   "tag": "val-v1-S2-lacam-r2-empty-swap@0.5-102",
+   "setting": "S2",
+   "agents": 75,
+   "map_type": "empty",
+   "map_seed": 102,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S2-lacam-r2-maze-swap@0.5-102": {
+   "layout": "data/layouts/suite/maze_102.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "2x2x2,1x3x2,5x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 34407,
+   "tag": "val-v1-S2-lacam-r2-maze-swap@0.5-102",
+   "setting": "S2",
+   "agents": 8,
+   "map_type": "maze",
+   "map_seed": 102,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S2-lacam-r2-warehouse-swap@0.5-102": {
+   "layout": "data/layouts/suite/warehouse_102.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 47905,
+   "tag": "val-v1-S2-lacam-r2-warehouse-swap@0.5-102",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "warehouse",
+   "map_seed": 102,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S2-lacam-r2-warehouse-deep-swap@0.5-102": {
+   "layout": "data/layouts/suite/warehouse-deep_102.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "11x2x2,6x3x2,23x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 37436,
+   "tag": "val-v1-S2-lacam-r2-warehouse-deep-swap@0.5-102",
+   "setting": "S2",
+   "agents": 40,
+   "map_type": "warehouse-deep",
+   "map_seed": 102,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S2-lacam-r2-warehouse-tight-swap@0.5-102": {
+   "layout": "data/layouts/suite/warehouse-tight_102.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 48744,
+   "tag": "val-v1-S2-lacam-r2-warehouse-tight-swap@0.5-102",
+   "setting": "S2",
+   "agents": 36,
+   "map_type": "warehouse-tight",
+   "map_seed": 102,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S2-lacam-r2-warehouse-wide-swap@0.5-102": {
+   "layout": "data/layouts/suite/warehouse-wide_102.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "14x2x2,7x3x2,29x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 43236,
+   "tag": "val-v1-S2-lacam-r2-warehouse-wide-swap@0.5-102",
+   "setting": "S2",
+   "agents": 50,
+   "map_type": "warehouse-wide",
+   "map_seed": 102,
+   "structure": "swap@0.5"
+  },
+  "sanity-v1-S2-lacam-r2-blocks-random-101": {
+   "layout": "data/layouts/suite/blocks_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 40835,
+   "tag": "sanity-v1-S2-lacam-r2-blocks-random-101",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "blocks",
+   "map_seed": 101
+  },
+  "sanity-v1-S2-lacam-r2-empty-random-101": {
+   "layout": "data/layouts/suite/empty_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "21x2x2,11x3x2,43x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 42716,
+   "tag": "sanity-v1-S2-lacam-r2-empty-random-101",
+   "setting": "S2",
+   "agents": 75,
+   "map_type": "empty",
+   "map_seed": 101
+  },
+  "sanity-v1-S2-lacam-r2-maze-random-101": {
+   "layout": "data/layouts/suite/maze_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "2x2x2,1x3x2,5x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 50287,
+   "tag": "sanity-v1-S2-lacam-r2-maze-random-101",
+   "setting": "S2",
+   "agents": 8,
+   "map_type": "maze",
+   "map_seed": 101
+  },
+  "sanity-v1-S2-lacam-r2-warehouse-random-101": {
+   "layout": "data/layouts/suite/warehouse_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 50394,
+   "tag": "sanity-v1-S2-lacam-r2-warehouse-random-101",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "warehouse",
+   "map_seed": 101
+  },
+  "sanity-v1-S2-lacam-r2-warehouse-deep-random-101": {
+   "layout": "data/layouts/suite/warehouse-deep_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "11x2x2,6x3x2,23x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 40663,
+   "tag": "sanity-v1-S2-lacam-r2-warehouse-deep-random-101",
+   "setting": "S2",
+   "agents": 40,
+   "map_type": "warehouse-deep",
+   "map_seed": 101
+  },
+  "sanity-v1-S2-lacam-r2-warehouse-tight-random-101": {
+   "layout": "data/layouts/suite/warehouse-tight_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 48301,
+   "tag": "sanity-v1-S2-lacam-r2-warehouse-tight-random-101",
+   "setting": "S2",
+   "agents": 36,
+   "map_type": "warehouse-tight",
+   "map_seed": 101
+  },
+  "sanity-v1-S2-lacam-r2-warehouse-wide-random-101": {
+   "layout": "data/layouts/suite/warehouse-wide_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "14x2x2,7x3x2,29x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 41285,
+   "tag": "sanity-v1-S2-lacam-r2-warehouse-wide-random-101",
+   "setting": "S2",
+   "agents": 50,
+   "map_type": "warehouse-wide",
+   "map_seed": 101
+  },
+  "sanity-v1-S2-lacam-r2-blocks-flow@0.5-101": {
+   "layout": "data/layouts/suite/blocks_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 55337,
+   "tag": "sanity-v1-S2-lacam-r2-blocks-flow@0.5-101",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "blocks",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  },
+  "sanity-v1-S2-lacam-r2-empty-flow@0.5-101": {
+   "layout": "data/layouts/suite/empty_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "21x2x2,11x3x2,43x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 46338,
+   "tag": "sanity-v1-S2-lacam-r2-empty-flow@0.5-101",
+   "setting": "S2",
+   "agents": 75,
+   "map_type": "empty",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  },
+  "sanity-v1-S2-lacam-r2-maze-flow@0.5-101": {
+   "layout": "data/layouts/suite/maze_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "2x2x2,1x3x2,5x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 50840,
+   "tag": "sanity-v1-S2-lacam-r2-maze-flow@0.5-101",
+   "setting": "S2",
+   "agents": 8,
+   "map_type": "maze",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  }
+ },
+ "candidates": {
+  "v1-S2-lacam-r2:9ef5b373": {
+   "family": "lacam",
+   "sources": {
+    "lacam.generator": "def generate(order, step, view):\n    # Large-agent PIBT: in priority order, each agent takes its best compatible move and\n    # recursively pushes every agent in the way; a failed push undoes the whole branch.\n    # A turn blocked only by agents standing in its sweep makes the agent wait and push\n    # them out of the sweep area, so it can turn next step.\n    def push(i, depth):\n        if depth > 0 and step.exhausted():\n            return False\n        opts = step.options(i)\n        here_dist = step.state(i)[\"dist\"]\n        for k in step.rank(i, opts):\n            o = opts[k]\n            if depth > 0 and o[\"wait\"]:\n                continue\n            ok, blockers = step.check(i, o[\"pose\"])\n            if not ok:\n                if depth == 0 and o[\"dist\"] < here_dist and step.sweepers(i, o[\"pose\"]):\n                    m = step.mark()\n                    out = step.clear(i, o[\"pose\"])\n                    if out is not None and push_all(out, 0):\n                        return True\n                    step.undo(m)\n                continue\n            m = step.mark()\n            step.assign(i, o[\"pose\"])\n            if push_all(blockers, depth):\n                return True\n            step.undo(m)\n        return False\n\n    def push_all(agents, depth):\n        for j in agents:\n            if step.assigned(j) is None and not push(j, depth + 1):\n                return False\n        return True\n\n    for i in step.constrained():\n        if not push_all(step.blockers_of(i), 0):\n            return\n    for i in order:\n        if step.assigned(i) is None and not push(i, 0):\n            here = step.pose(i)\n            ok, blockers = step.check(i, here)\n            if not ok or blockers:\n                return\n            step.assign(i, here)\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-S2-lacam-r2",
+    "key": "9ef5b37314661500",
+    "role": "seed",
+    "final": false
+   }
+  },
+  "v1-S2-lacam-r2:2adf35ec": {
+   "family": "lacam",
+   "sources": {
+    "lacam.generator": "PP_STATE = {\"plans\": {}, \"paths\": 0, \"replans\": 0}\n\n\ndef generate(order, step, view):\n    n = step.n_agents\n    PATH_LIMIT = 6000\n    REPLAN_LIMIT = 300\n    CAP = 3000\n    plans = PP_STATE[\"plans\"]\n\n    cfg = tuple(tuple(step.pose(i)) for i in range(n))\n\n    def plan_from(cfg):\n        tb = view.toolbox\n        pp_order = sorted(range(n), key=lambda i: (-min(view.dist(i, cfg[i]), view.INF),\n                                                   -view.agents[i][\"area\"], i))\n        paths = {}\n        failed = []\n        for attempt in range(2):\n            paths = {}\n            failed = []\n            for i in pp_order:\n                if PP_STATE[\"paths\"] >= PATH_LIMIT:\n                    failed.append(i)\n                    continue\n                t = tb.new_table()\n                for j, p in paths.items():\n                    t.add_path(j, p)\n                for j in range(n):\n                    if j != i and j not in paths:\n                        t.hold(j, cfg[j], 2)\n                PP_STATE[\"paths\"] += 1\n                p = t.path(i, cfg[i], CAP)\n                if p:\n                    paths[i] = [tuple(q) for q in p]\n                else:\n                    failed.append(i)\n            if not failed or PP_STATE[\"paths\"] >= PATH_LIMIT:\n                break\n            fs = set(failed)\n            pp_order = failed + [i for i in pp_order if i not in fs]\n        if not paths:\n            return\n        L = max(len(p) for p in paths.values())\n        if L < 2:\n            return\n\n        def conf_at(t):\n            return tuple(paths[i][min(t, len(paths[i]) - 1)] if i in paths else cfg[i]\n                         for i in range(n))\n\n        last = L - 1 if not failed else 1\n        prev = conf_at(0)\n        for t in range(1, last + 1):\n            cur = conf_at(t)\n            plans[prev] = cur\n            prev = cur\n\n    nxt = plans.get(cfg)\n    if (nxt is None and not step.constrained()\n            and PP_STATE[\"paths\"] < PATH_LIMIT and PP_STATE[\"replans\"] < REPLAN_LIMIT):\n        PP_STATE[\"replans\"] += 1\n        plan_from(cfg)\n        nxt = plans.get(cfg)\n\n    def follow(i):\n        if step.assigned(i) is not None:\n            return True\n        if nxt is None:\n            return False\n        tgt = nxt[i]\n        ok, bl = step.check(i, tgt)\n        if not ok:\n            return False\n        m = step.mark()\n        step.assign(i, tgt)\n        for b in bl:\n            if step.assigned(b) is None and not follow(b):\n                step.undo(m)\n                return False\n        return True\n\n    def push(i, depth):\n        if depth > 0 and step.exhausted():\n            return False\n        opts = step.options(i)\n        here_dist = step.state(i)[\"dist\"]\n        for k in step.rank(i, opts):\n            o = opts[k]\n            if depth > 0 and o[\"wait\"]:\n                continue\n            ok, blockers = step.check(i, o[\"pose\"])\n            if not ok:\n                if depth == 0 and o[\"dist\"] < here_dist and step.sweepers(i, o[\"pose\"]):\n                    m = step.mark()\n                    out = step.clear(i, o[\"pose\"])\n                    if out is not None and push_all(out, 0):\n                        return True\n                    step.undo(m)\n                continue\n            m = step.mark()\n            step.assign(i, o[\"pose\"])\n            if push_all(blockers, depth):\n                return True\n            step.undo(m)\n        return False\n\n    def push_all(agents, depth):\n        for j in agents:\n            if step.assigned(j) is None and not push(j, depth + 1):\n                return False\n        return True\n\n    # pass 1: follow the cached cooperative plan where it is consistent\n    if nxt is not None:\n        for i in order:\n            if step.assigned(i) is None:\n                follow(i)\n\n    # pass 2: make room for LaCAM's constrained agents\n    for i in step.constrained():\n        if not push_all(step.blockers_of(i), 0):\n            return\n\n    # pass 3: PIBT fallback for everyone else\n    for i in order:\n        if step.assigned(i) is None and not push(i, 0):\n            here = step.pose(i)\n            ok, blockers = step.check(i, here)\n            if not ok or blockers:\n                return\n            step.assign(i, here)\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-S2-lacam-r2",
+    "key": "2adf35ece3a0e21e",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-S2-lacam-r2:a9a94640": {
+   "family": "lacam",
+   "sources": {
+    "lacam.generator": "PP_STATE = {\"plans\": {}, \"paths\": 0, \"replans\": 0}\n\n\ndef generate(order, step, view):\n    n = step.n_agents\n    PATH_LIMIT = 9000\n    REPLAN_LIMIT = 500\n    MAX_ATT = 3\n    HOLD = 2\n    PARTIAL_MAX = 8\n    plans = PP_STATE[\"plans\"]\n\n    cfg = tuple(tuple(step.pose(i)) for i in range(n))\n\n    def cap_for(i, p):\n        d = view.dist(i, p)\n        if d >= view.INF:\n            d = 60\n        return int(min(9000, 2500 + 90 * d))\n\n    def run(pp_order):\n        tb = view.toolbox\n        paths = {}\n        failed = []\n        for i in pp_order:\n            if PP_STATE[\"paths\"] >= PATH_LIMIT:\n                failed.append(i)\n                continue\n            t = tb.new_table()\n            for j, p in paths.items():\n                t.add_path(j, p)\n            for f in failed:\n                t.add_path(f, [cfg[f]])\n            fs = set(failed)\n            for j in range(n):\n                if j != i and j not in paths and j not in fs:\n                    t.hold(j, cfg[j], HOLD)\n            PP_STATE[\"paths\"] += 1\n            p = t.path(i, cfg[i], cap_for(i, cfg[i]))\n            if p:\n                paths[i] = [tuple(q) for q in p]\n            else:\n                failed.append(i)\n        return paths, failed\n\n    def plan_from(cfg):\n        pp_order = sorted(range(n), key=lambda i: (-min(view.dist(i, cfg[i]), view.INF),\n                                                   -view.agents[i][\"area\"], i))\n        best = None\n        best_key = None\n        for attempt in range(MAX_ATT):\n            paths, failed = run(pp_order)\n            key = (len(failed), sum(len(p) for p in paths.values()))\n            if best is None or key < best_key:\n                best = (paths, failed)\n                best_key = key\n            if not failed or PP_STATE[\"paths\"] >= PATH_LIMIT:\n                break\n            fs = set(failed)\n            pp_order = failed + [i for i in pp_order if i not in fs]\n        paths, failed = best\n        if not paths:\n            return\n        L = max(len(p) for p in paths.values())\n        if L < 2:\n            return\n\n        def conf_at(t):\n            return tuple(paths[i][min(t, len(paths[i]) - 1)] if i in paths else cfg[i]\n                         for i in range(n))\n\n        if not failed:\n            last = L - 1\n        else:\n            blocked = set()\n            for f in failed:\n                for c in view.cells(f, cfg[f]):\n                    blocked.add(tuple(c))\n            last = 1\n            lim = min(L - 1, PARTIAL_MAX)\n            t = 2\n            while t <= lim:\n                bad = False\n                for i, p in paths.items():\n                    a = p[min(t, len(p) - 1)]\n                    b = p[min(t - 1, len(p) - 1)]\n                    for c in view.cells(i, a):\n                        if tuple(c) in blocked:\n                            bad = True\n                            break\n                    if bad:\n                        break\n                    if a != b:\n                        for c in view.cells(i, b):\n                            if tuple(c) in blocked:\n                                bad = True\n                                break\n                    if bad:\n                        break\n                if bad:\n                    break\n                last = t\n                t += 1\n        prev = conf_at(0)\n        for t in range(1, last + 1):\n            cur = conf_at(t)\n            if cur == prev:\n                continue\n            plans[prev] = cur\n            prev = cur\n\n    nxt = plans.get(cfg)\n    if (nxt is None and not step.constrained()\n            and PP_STATE[\"paths\"] < PATH_LIMIT and PP_STATE[\"replans\"] < REPLAN_LIMIT):\n        PP_STATE[\"replans\"] += 1\n        plan_from(cfg)\n        nxt = plans.get(cfg)\n\n    def follow(i):\n        if step.assigned(i) is not None:\n            return True\n        if nxt is None:\n            return False\n        tgt = nxt[i]\n        ok, bl = step.check(i, tgt)\n        if not ok:\n            return False\n        m = step.mark()\n        step.assign(i, tgt)\n        for b in bl:\n            if step.assigned(b) is None and not follow(b):\n                step.undo(m)\n                return False\n        return True\n\n    def push(i, depth):\n        if depth > 0 and step.exhausted():\n            return False\n        opts = step.options(i)\n        here_dist = step.state(i)[\"dist\"]\n        for k in step.rank(i, opts):\n            o = opts[k]\n            if depth > 0 and o[\"wait\"]:\n                continue\n            ok, blockers = step.check(i, o[\"pose\"])\n            if not ok:\n                if depth == 0 and o[\"dist\"] < here_dist and step.sweepers(i, o[\"pose\"]):\n                    m = step.mark()\n                    out = step.clear(i, o[\"pose\"])\n                    if out is not None and push_all(out, 0):\n                        return True\n                    step.undo(m)\n                continue\n            m = step.mark()\n            step.assign(i, o[\"pose\"])\n            if push_all(blockers, depth):\n                return True\n            step.undo(m)\n        return False\n\n    def push_all(agents, depth):\n        for j in agents:\n            if step.assigned(j) is None and not push(j, depth + 1):\n                return False\n        return True\n\n    # pass 1: follow the cached cooperative plan where it is consistent\n    if nxt is not None:\n        for i in order:\n            if step.assigned(i) is None:\n                follow(i)\n\n    # pass 2: make room for LaCAM's constrained agents\n    for i in step.constrained():\n        if not push_all(step.blockers_of(i), 0):\n            return\n\n    # pass 3: PIBT fallback for everyone else\n    for i in order:\n        if step.assigned(i) is None and not push(i, 0):\n            here = step.pose(i)\n            ok, blockers = step.check(i, here)\n            if not ok or blockers:\n                return\n            step.assign(i, here)\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-S2-lacam-r2",
+    "key": "a9a9464061263b92",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-S2-lacam-r2:1113bee6": {
+   "family": "lacam",
+   "sources": {
+    "lacam.generator": "PP_STATE = {\"plans\": {}, \"paths\": 0, \"replans\": 0}\n\n\ndef generate(order, step, view):\n    n = step.n_agents\n    PATH_LIMIT = 8000\n    REPLAN_LIMIT = 400\n    CAP = 3000\n    H = 10\n    plans = PP_STATE[\"plans\"]\n\n    cfg = tuple(tuple(step.pose(i)) for i in range(n))\n\n    def plan_round(pp_order, F, hold_f):\n        tb = view.toolbox\n        paths = {}\n        failed = []\n        for i in pp_order:\n            if i in F:\n                continue\n            if PP_STATE[\"paths\"] >= PATH_LIMIT:\n                failed.append(i)\n                continue\n            t = tb.new_table()\n            for j, p in paths.items():\n                t.add_path(j, p)\n            for j in range(n):\n                if j != i and j not in paths:\n                    t.hold(j, cfg[j], hold_f if j in F else 2)\n            PP_STATE[\"paths\"] += 1\n            p = t.path(i, cfg[i], CAP)\n            if p:\n                paths[i] = [tuple(q) for q in p]\n            else:\n                failed.append(i)\n        return paths, failed\n\n    def store(paths, last):\n        if not paths or last < 1:\n            return\n\n        def conf_at(t):\n            return tuple(paths[i][min(t, len(paths[i]) - 1)] if i in paths else cfg[i]\n                         for i in range(n))\n\n        prev = conf_at(0)\n        for t in range(1, last + 1):\n            cur = conf_at(t)\n            if cur == prev:\n                break\n            plans[prev] = cur\n            prev = cur\n\n    def plan_from():\n        pp_order = sorted(range(n), key=lambda i: (-min(view.dist(i, cfg[i]), view.INF),\n                                                   -view.agents[i][\"area\"], i))\n        paths, failed = plan_round(pp_order, set(), 2)\n        if not failed:\n            if paths:\n                store(paths, max(len(p) for p in paths.values()) - 1)\n            return\n        if PP_STATE[\"paths\"] >= PATH_LIMIT:\n            store(paths, 1)\n            return\n        fs = set(failed)\n        order1 = failed + [i for i in pp_order if i not in fs]\n        paths1, failed1 = plan_round(order1, set(), 2)\n        if not failed1:\n            if paths1:\n                store(paths1, max(len(p) for p in paths1.values()) - 1)\n            return\n        # windowed repair: hold persistent failures in place for H steps\n        F = set(failed1)\n        rest = [i for i in order1 if i not in F]\n        good = None\n        for r in range(3):\n            if PP_STATE[\"paths\"] >= PATH_LIMIT or len(F) * 2 > n:\n                break\n            pw, nf = plan_round(rest, F, H)\n            if not nf:\n                good = pw\n                break\n            F |= set(nf)\n            nfs = set(nf)\n            rest = [i for i in rest if i not in nfs]\n        if good:\n            L = max(len(p) for p in good.values())\n            store(good, min(L - 1, H - 1))\n        else:\n            store(paths1, 1)\n\n    nxt = plans.get(cfg)\n    if (nxt is None and not step.constrained()\n            and PP_STATE[\"paths\"] < PATH_LIMIT and PP_STATE[\"replans\"] < REPLAN_LIMIT):\n        PP_STATE[\"replans\"] += 1\n        plan_from()\n        nxt = plans.get(cfg)\n\n    def follow(i):\n        if step.assigned(i) is not None:\n            return True\n        if nxt is None:\n            return False\n        tgt = nxt[i]\n        ok, bl = step.check(i, tgt)\n        if not ok:\n            return False\n        m = step.mark()\n        step.assign(i, tgt)\n        for b in bl:\n            if step.assigned(b) is None and not follow(b):\n                step.undo(m)\n                return False\n        return True\n\n    def push(i, depth):\n        if depth > 0 and step.exhausted():\n            return False\n        opts = step.options(i)\n        here_dist = step.state(i)[\"dist\"]\n        for k in step.rank(i, opts):\n            o = opts[k]\n            if depth > 0 and o[\"wait\"]:\n                continue\n            ok, blockers = step.check(i, o[\"pose\"])\n            if not ok:\n                if depth == 0 and o[\"dist\"] < here_dist and step.sweepers(i, o[\"pose\"]):\n                    m = step.mark()\n                    out = step.clear(i, o[\"pose\"])\n                    if out is not None and push_all(out, 0):\n                        return True\n                    step.undo(m)\n                continue\n            m = step.mark()\n            step.assign(i, o[\"pose\"])\n            if push_all(blockers, depth):\n                return True\n            step.undo(m)\n        return False\n\n    def push_all(agents, depth):\n        for j in agents:\n            if step.assigned(j) is None and not push(j, depth + 1):\n                return False\n        return True\n\n    # pass 1: follow the cached cooperative plan where it is consistent\n    if nxt is not None:\n        for i in order:\n            if step.assigned(i) is None:\n                follow(i)\n\n    # pass 2: make room for LaCAM's constrained agents\n    for i in step.constrained():\n        if not push_all(step.blockers_of(i), 0):\n            return\n\n    # pass 3: PIBT fallback for everyone else\n    for i in order:\n        if step.assigned(i) is None and not push(i, 0):\n            here = step.pose(i)\n            ok, blockers = step.check(i, here)\n            if not ok or blockers:\n                return\n            step.assign(i, here)\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-S2-lacam-r2",
+    "key": "1113bee6a4db24a4",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-S2-lacam-r2:d1169744": {
+   "family": "lacam",
+   "sources": {
+    "lacam.generator": "import random\n\nST = {\"plans\": {}, \"amap\": {}, \"exp\": 0, \"replans\": 0, \"tried\": set(), \"greedy\": {}}\nEXP_LIMIT = 9000000\nREPLAN_LIMIT = 45\nROOT_ATT = 6\nMAX_ATT = 2\nHOLD = 2\nPARTIAL_MAX = 8\n\n\ndef _cap(view, i, p, root):\n    d = view.dist(i, p)\n    if d >= view.INF:\n        d = 60\n    if root:\n        return int(min(14000, 3000 + 150 * d))\n    return int(min(7000, 2000 + 90 * d))\n\n\ndef _greedy(view, i, p):\n    key = (i, p)\n    g = ST[\"greedy\"]\n    r = g.get(key)\n    if r is not None:\n        return r\n    cells = set()\n    for c in view.cells(i, p):\n        cells.add(tuple(c))\n    cur = p\n    d = view.dist(i, p)\n    steps = 0\n    if d < view.INF:\n        while d > 0 and steps < 400:\n            best, bd = None, d\n            for q in view.neighbours(i, cur):\n                q = tuple(q)\n                dq = view.dist(i, q)\n                if dq < bd:\n                    bd, best = dq, q\n            if best is None:\n                break\n            cur, d = best, bd\n            steps += 1\n            for c in view.cells(i, cur):\n                cells.add(tuple(c))\n    goal_cells = set(tuple(c) for c in view.cells(i, cur))\n    r = (cells, goal_cells)\n    g[key] = r\n    return r\n\n\ndef _heuristic_order(view, cfg):\n    n = len(cfg)\n    info = [_greedy(view, i, cfg[i]) for i in range(n)]\n    conf = [0] * n\n    for i in range(n):\n        gi = info[i][1]\n        cnt = 0\n        for j in range(n):\n            if j != i and not gi.isdisjoint(info[j][0]):\n                cnt += 1\n        conf[i] = cnt\n    return sorted(range(n), key=lambda i: (conf[i], -min(view.dist(i, cfg[i]), view.INF),\n                                           -view.agents[i][\"area\"], i))\n\n\ndef _plan_paths(view, cfg, pp_order, root):\n    n = len(cfg)\n    tb = view.toolbox\n    paths, failed = {}, []\n    for i in pp_order:\n        if ST[\"exp\"] >= EXP_LIMIT:\n            failed.append(i)\n            continue\n        t = tb.new_table()\n        for j, p in paths.items():\n            t.add_path(j, p)\n        for f in failed:\n            t.add_path(f, [cfg[f]])\n        fs = set(failed)\n        for j in range(n):\n            if j != i and j not in paths and j not in fs:\n                t.hold(j, cfg[j], HOLD)\n        cap = _cap(view, i, cfg[i], root)\n        ST[\"exp\"] += cap\n        p = t.path(i, cfg[i], cap)\n        if p:\n            paths[i] = [tuple(q) for q in p]\n        else:\n            failed.append(i)\n    return paths, failed\n\n\ndef _record_agent_paths(paths):\n    amap = ST[\"amap\"]\n    for i, p in paths.items():\n        if len(p) < 2:\n            continue\n        local = {}\n        nxt = None\n        for k in range(len(p) - 2, -1, -1):\n            if p[k + 1] != p[k]:\n                nxt = p[k + 1]\n            if nxt is not None and nxt != p[k]:\n                local[p[k]] = nxt\n        m = amap.get(i)\n        if m is None:\n            m = {}\n            amap[i] = m\n        m.update(local)\n\n\ndef _plan_from(view, cfg, root):\n    n = len(cfg)\n    pp_order = _heuristic_order(view, cfg)\n    best, best_key = None, None\n    att_max = ROOT_ATT if root else MAX_ATT\n    seen_fail = set()\n    rng = random.Random(7919 * n + 31 * ST[\"replans\"] + 3)\n    for att in range(att_max):\n        paths, failed = _plan_paths(view, cfg, pp_order, root)\n        key = (len(failed), sum(len(p) for p in paths.values()))\n        if best is None or key < best_key:\n            best, best_key = (paths, failed), key\n        if not failed or ST[\"exp\"] >= EXP_LIMIT:\n            break\n        fk = tuple(sorted(failed))\n        fs = set(failed)\n        if fk in seen_fail:\n            rest = [i for i in pp_order if i not in fs]\n            rng.shuffle(rest)\n            ff = list(failed)\n            rng.shuffle(ff)\n            pp_order = ff + rest\n        else:\n            seen_fail.add(fk)\n            pp_order = failed + [i for i in pp_order if i not in fs]\n    paths, failed = best\n    if not paths:\n        return\n    _record_agent_paths(paths)\n    L = max(len(p) for p in paths.values())\n    if L < 2:\n        return\n\n    def at(p, t):\n        return p[min(t, len(p) - 1)]\n\n    last = L - 1\n    if failed:\n        blocked = set()\n        for f in failed:\n            for c in view.cells(f, cfg[f]):\n                blocked.add(tuple(c))\n\n        def hits(i, pose):\n            return any(tuple(c) in blocked for c in view.cells(i, pose))\n\n        def clear_at(t):\n            for i, p in paths.items():\n                a, b = at(p, t), at(p, t - 1)\n                if hits(i, a) or (a != b and hits(i, b)):\n                    return False\n            return True\n\n        lim = min(L - 1, PARTIAL_MAX)\n        last = 1\n        while last < lim and clear_at(last + 1):\n            last += 1\n\n    plans = ST[\"plans\"]\n    prev = cfg\n    for t in range(1, last + 1):\n        cur = tuple(at(paths[i], t) if i in paths else cfg[i] for i in range(n))\n        if cur != prev:\n            if prev not in plans or not failed:\n                plans[prev] = cur\n            prev = cur\n\n\ndef generate(order, step, view):\n    n = step.n_agents\n    cfg = tuple(tuple(step.pose(i)) for i in range(n))\n    plans = ST[\"plans\"]\n    amap = ST[\"amap\"]\n    cons = step.constrained()\n\n    nxt = plans.get(cfg)\n    if (nxt is None and not cons and cfg not in ST[\"tried\"]\n            and ST[\"exp\"] < EXP_LIMIT and ST[\"replans\"] < REPLAN_LIMIT):\n        active = 0\n        missing = 0\n        for i in range(n):\n            if step.state(i)[\"at_goal\"]:\n                continue\n            active += 1\n            m = amap.get(i)\n            if m is None or cfg[i] not in m:\n                missing += 1\n        root = ST[\"replans\"] == 0\n        if active and (root or missing * 4 >= active or missing >= 6):\n            ST[\"tried\"].add(cfg)\n            ST[\"replans\"] += 1\n            _plan_from(view, cfg, root)\n            nxt = plans.get(cfg)\n\n    def target(i):\n        if nxt is not None:\n            return nxt[i]\n        m = amap.get(i)\n        if m is None:\n            return None\n        return m.get(cfg[i])\n\n    def follow(i, depth):\n        if step.assigned(i) is not None:\n            return True\n        if depth > 8 or (depth > 0 and step.exhausted()):\n            return False\n        t = target(i)\n        if t is None:\n            return False\n        ok, bl = step.check(i, t)\n        if not ok:\n            return False\n        m = step.mark()\n        step.assign(i, t)\n        for b in bl:\n            if step.assigned(b) is None:\n                if not (follow(b, depth + 1) or push(b, depth + 1)):\n                    step.undo(m)\n                    return False\n        return True\n\n    def push(i, depth):\n        if depth > 0 and step.exhausted():\n            return False\n        opts = step.options(i)\n        here_dist = step.state(i)[\"dist\"]\n        for k in step.rank(i, opts):\n            o = opts[k]\n            if depth > 0 and o[\"wait\"]:\n                continue\n            ok, blockers = step.check(i, o[\"pose\"])\n            if not ok:\n                if depth == 0 and o[\"dist\"] < here_dist and step.sweepers(i, o[\"pose\"]):\n                    m = step.mark()\n                    out = step.clear(i, o[\"pose\"])\n                    if out is not None and push_all(out, 0):\n                        return True\n                    step.undo(m)\n                continue\n            m = step.mark()\n            step.assign(i, o[\"pose\"])\n            if push_all(blockers, depth):\n                return True\n            step.undo(m)\n        return False\n\n    def push_all(agents, depth):\n        for j in agents:\n            if step.assigned(j) is None:\n                if not (follow(j, depth + 1) or push(j, depth + 1)):\n                    return False\n        return True\n\n    for i in order:\n        if step.assigned(i) is None:\n            follow(i, 0)\n\n    for i in cons:\n        if step.assigned(i) is None:\n            continue\n        if not push_all(step.blockers_of(i), 0):\n            return\n\n    for i in order:\n        if step.assigned(i) is None and not push(i, 0):\n            here = step.pose(i)\n            ok, blockers = step.check(i, here)\n            if not ok or blockers:\n                return\n            step.assign(i, here)\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-S2-lacam-r2",
+    "key": "d1169744218c885d",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-S2-lacam-r2:e4ef95fc": {
+   "family": "lacam",
+   "sources": {
+    "lacam.generator": "PP_STATE = {\"plans\": {}, \"tails\": {}, \"paths\": 0, \"replans\": 0}\n\n\ndef generate(order, step, view):\n    n = step.n_agents\n    PATH_LIMIT = 10000\n    REPLAN_LIMIT = 600\n    CAP = 3000\n    H = 10\n    plans = PP_STATE[\"plans\"]\n    tails = PP_STATE[\"tails\"]\n\n    cfg = tuple(tuple(step.pose(i)) for i in range(n))\n\n    def dkey(i):\n        return min(view.dist(i, cfg[i]), view.INF)\n\n    def plan_round(pp_order, F, hold_f, fixed=None):\n        tb = view.toolbox\n        paths = {}\n        failed = []\n        for i in pp_order:\n            if i in F or (fixed is not None and i in fixed):\n                continue\n            if PP_STATE[\"paths\"] >= PATH_LIMIT:\n                failed.append(i)\n                continue\n            t = tb.new_table()\n            if fixed is not None:\n                for j, p in fixed.items():\n                    t.add_path(j, p)\n            for j, p in paths.items():\n                t.add_path(j, p)\n            for j in range(n):\n                if j != i and j not in paths and (fixed is None or j not in fixed):\n                    t.hold(j, cfg[j], hold_f if j in F else 2)\n            PP_STATE[\"paths\"] += 1\n            p = t.path(i, cfg[i], CAP)\n            if p:\n                paths[i] = [tuple(q) for q in p]\n            else:\n                failed.append(i)\n        return paths, failed\n\n    def store(paths, last, F=None):\n        if not paths or last < 1:\n            return\n\n        def conf_at(t):\n            return tuple(paths[i][min(t, len(paths[i]) - 1)] if i in paths else cfg[i]\n                         for i in range(n))\n\n        prev = conf_at(0)\n        reached = True\n        for t in range(1, last + 1):\n            cur = conf_at(t)\n            if cur == prev:\n                reached = False\n                break\n            plans[prev] = cur\n            prev = cur\n        if F and reached:\n            tl = {}\n            for i, p in paths.items():\n                tl[i] = p[min(last, len(p) - 1):]\n            tails[prev] = (tl, sorted(F))\n\n    def warm():\n        ent = tails.get(cfg)\n        if ent is None:\n            return False\n        tl, F = ent\n        for i, p in tl.items():\n            if tuple(p[0]) != cfg[i]:\n                return False\n        if PP_STATE[\"paths\"] + len(F) > PATH_LIMIT:\n            return False\n        forder = sorted(F, key=lambda i: (-dkey(i), -view.agents[i][\"area\"], i))\n        paths, failed = plan_round(forder, set(), 2, fixed=tl)\n        if failed:\n            return False\n        merged = dict(tl)\n        merged.update(paths)\n        L = max(len(p) for p in merged.values())\n        store(merged, L - 1)\n        return cfg in plans\n\n    def plan_from():\n        if warm():\n            return\n        pp_order = sorted(range(n), key=lambda i: (-dkey(i), -view.agents[i][\"area\"], i))\n        cur_order = pp_order\n        first_paths = None\n        for r in range(3):\n            paths, failed = plan_round(cur_order, set(), 2)\n            if first_paths is None:\n                first_paths = paths\n            if not failed:\n                if paths:\n                    store(paths, max(len(p) for p in paths.values()) - 1)\n                return\n            if PP_STATE[\"paths\"] >= PATH_LIMIT:\n                store(paths, 1)\n                return\n            fs = set(failed)\n            last_paths, last_failed = paths, failed\n            cur_order = failed + [i for i in cur_order if i not in fs]\n        # windowed repair: hold persistent failures in place for H steps\n        F = set(last_failed)\n        rest = [i for i in cur_order if i not in F]\n        good = None\n        for r in range(3):\n            if PP_STATE[\"paths\"] >= PATH_LIMIT or len(F) * 2 > n:\n                break\n            pw, nf = plan_round(rest, F, H)\n            if not nf:\n                good = pw\n                break\n            F |= set(nf)\n            nfs = set(nf)\n            rest = [i for i in rest if i not in nfs]\n        if good:\n            L = max(len(p) for p in good.values())\n            store(good, min(L - 1, H - 1), F)\n        else:\n            store(last_paths, 1)\n\n    nxt = plans.get(cfg)\n    if (nxt is None and not step.constrained()\n            and PP_STATE[\"paths\"] < PATH_LIMIT and PP_STATE[\"replans\"] < REPLAN_LIMIT):\n        PP_STATE[\"replans\"] += 1\n        plan_from()\n        nxt = plans.get(cfg)\n\n    def follow(i):\n        if step.assigned(i) is not None:\n            return True\n        if nxt is None:\n            return False\n        tgt = nxt[i]\n        ok, bl = step.check(i, tgt)\n        if not ok:\n            return False\n        m = step.mark()\n        step.assign(i, tgt)\n        for b in bl:\n            if step.assigned(b) is None and not follow(b):\n                step.undo(m)\n                return False\n        return True\n\n    def push(i, depth):\n        if depth > 0 and step.exhausted():\n            return False\n        opts = step.options(i)\n        here_dist = step.state(i)[\"dist\"]\n        for k in step.rank(i, opts):\n            o = opts[k]\n            if depth > 0 and o[\"wait\"]:\n                continue\n            ok, blockers = step.check(i, o[\"pose\"])\n            if not ok:\n                if depth == 0 and o[\"dist\"] < here_dist and step.sweepers(i, o[\"pose\"]):\n                    m = step.mark()\n                    out = step.clear(i, o[\"pose\"])\n                    if out is not None and push_all(out, 0):\n                        return True\n                    step.undo(m)\n                continue\n            m = step.mark()\n            step.assign(i, o[\"pose\"])\n            if push_all(blockers, depth):\n                return True\n            step.undo(m)\n        return False\n\n    def push_all(agents, depth):\n        for j in agents:\n            if step.assigned(j) is None and not push(j, depth + 1):\n                return False\n        return True\n\n    # pass 1: follow the cached cooperative plan where it is consistent\n    if nxt is not None:\n        for i in order:\n            if step.assigned(i) is None:\n                follow(i)\n\n    # pass 2: make room for LaCAM's constrained agents\n    for i in step.constrained():\n        if not push_all(step.blockers_of(i), 0):\n            return\n\n    # pass 3: PIBT fallback for everyone else\n    for i in order:\n        if step.assigned(i) is None and not push(i, 0):\n            here = step.pose(i)\n            ok, blockers = step.check(i, here)\n            if not ok or blockers:\n                return\n            step.assign(i, here)\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-S2-lacam-r2",
+    "key": "e4ef95fcf7866cc6",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-S2-lacam-r2:2ab83404": {
+   "family": "lacam",
+   "sources": {
+    "lacam.generator": "import random\n\nPP_STATE = {\"plans\": {}, \"paths\": 0, \"replans\": 0, \"work\": 0, \"boost\": {}}\n\n\ndef generate(order, step, view):\n    n = step.n_agents\n    PATH_LIMIT = 12000\n    WORK_LIMIT = 15000000\n    REPLAN_LIMIT = 800\n    HOLD = 2\n    PARTIAL_MAX = 8\n    WIN = PARTIAL_MAX + 2\n    plans = PP_STATE[\"plans\"]\n    boost = PP_STATE[\"boost\"]\n    INF = view.INF\n\n    cfg = tuple(tuple(step.pose(i)) for i in range(n))\n\n    def budget_ok():\n        return PP_STATE[\"paths\"] < PATH_LIMIT and PP_STATE[\"work\"] < WORK_LIMIT\n\n    def cap_for(i, p):\n        d = view.dist(i, p)\n        if d >= INF:\n            d = 60\n        return int(min(8000, 2000 + 80 * d))\n\n    def run(pp_order):\n        tb = view.toolbox\n        paths = {}\n        failed = []\n        for i in pp_order:\n            di = view.dist(i, cfg[i])\n            if di >= INF or not budget_ok():\n                failed.append(i)\n                continue\n            t = tb.new_table()\n            for j, p in paths.items():\n                t.add_path(j, p)\n            for f in failed:\n                t.hold(f, cfg[f], WIN)\n            fs = set(failed)\n            for j in range(n):\n                if j != i and j not in paths and j not in fs:\n                    t.hold(j, cfg[j], HOLD)\n            cap = cap_for(i, cfg[i])\n            PP_STATE[\"paths\"] += 1\n            p = t.path(i, cfg[i], cap)\n            if p:\n                paths[i] = [tuple(q) for q in p]\n                PP_STATE[\"work\"] += min(cap, 40 * len(p) + 100)\n            else:\n                failed.append(i)\n                PP_STATE[\"work\"] += cap\n        return paths, failed\n\n    def plan_from():\n        base = sorted(range(n), key=lambda i: (-boost.get(i, 0),\n                                               -min(view.dist(i, cfg[i]), INF),\n                                               -view.agents[i][\"area\"], i))\n        first = PP_STATE[\"replans\"] <= 1\n        max_att = 8 if first else 4\n        rng = random.Random(hash(cfg) & 0xffffffff)\n        pp_order = base\n        best = None\n        best_key = None\n        stale = 0\n        for attempt in range(max_att):\n            if not budget_ok():\n                break\n            paths, failed = run(pp_order)\n            key = (len(failed), sum(len(p) for p in paths.values()))\n            if best is None or key < best_key:\n                best = (paths, failed, list(pp_order))\n                best_key = key\n                stale = 0\n            else:\n                stale += 1\n            if not failed:\n                break\n            if stale >= 2:\n                break\n            for f in failed:\n                boost[f] = boost.get(f, 0) + 1\n            if stale == 0:\n                fs = set(failed)\n                pp_order = failed + [i for i in pp_order if i not in fs]\n            else:\n                bf = list(best[1])\n                fs = set(bf)\n                rest = [i for i in best[2] if i not in fs]\n                rng.shuffle(bf)\n                for _ in range(max(1, len(rest) // 4)):\n                    if len(rest) > 1:\n                        k = rng.randrange(len(rest) - 1)\n                        rest[k], rest[k + 1] = rest[k + 1], rest[k]\n                pp_order = bf + rest\n        if best is None:\n            return\n        paths, failed, _o = best\n        if not paths:\n            return\n        L = max(len(p) for p in paths.values())\n        if L < 2:\n            return\n\n        def conf_at(t):\n            return tuple(paths[i][min(t, len(paths[i]) - 1)] if i in paths else cfg[i]\n                         for i in range(n))\n\n        if not failed:\n            last = L - 1\n        else:\n            blocked = set()\n            for f in failed:\n                for c in view.cells(f, cfg[f]):\n                    blocked.add(tuple(c))\n            last = 1\n            lim = min(L - 1, PARTIAL_MAX)\n            t = 2\n            while t <= lim:\n                bad = False\n                for i, p in paths.items():\n                    a = p[min(t, len(p) - 1)]\n                    b = p[min(t - 1, len(p) - 1)]\n                    for c in view.cells(i, a):\n                        if tuple(c) in blocked:\n                            bad = True\n                            break\n                    if bad:\n                        break\n                    if a != b:\n                        for c in view.cells(i, b):\n                            if tuple(c) in blocked:\n                                bad = True\n                                break\n                    if bad:\n                        break\n                if bad:\n                    break\n                last = t\n                t += 1\n        prev = conf_at(0)\n        for t in range(1, last + 1):\n            cur = conf_at(t)\n            if cur == prev:\n                continue\n            plans[prev] = cur\n            prev = cur\n\n    nxt = plans.get(cfg)\n    if (nxt is None and not step.constrained() and budget_ok()\n            and PP_STATE[\"replans\"] < REPLAN_LIMIT):\n        PP_STATE[\"replans\"] += 1\n        plan_from()\n        nxt = plans.get(cfg)\n\n    def push(i, depth):\n        if depth > 0 and step.exhausted():\n            return False\n        opts = step.options(i)\n        here_dist = step.state(i)[\"dist\"]\n        for k in step.rank(i, opts):\n            o = opts[k]\n            if depth > 0 and o[\"wait\"]:\n                continue\n            ok, blockers = step.check(i, o[\"pose\"])\n            if not ok:\n                if depth == 0 and o[\"dist\"] < here_dist and step.sweepers(i, o[\"pose\"]):\n                    m = step.mark()\n                    out = step.clear(i, o[\"pose\"])\n                    if out is not None and push_all(out, 0):\n                        return True\n                    step.undo(m)\n                continue\n            m = step.mark()\n            step.assign(i, o[\"pose\"])\n            if push_all(blockers, depth):\n                return True\n            step.undo(m)\n        return False\n\n    def push_all(agents, depth):\n        for j in agents:\n            if step.assigned(j) is None and not push(j, depth + 1):\n                return False\n        return True\n\n    def follow(i, depth):\n        if step.assigned(i) is not None:\n            return True\n        if nxt is None:\n            return False\n        if depth > 0 and step.exhausted():\n            return False\n        tgt = nxt[i]\n        ok, bl = step.check(i, tgt)\n        if not ok:\n            return False\n        m = step.mark()\n        step.assign(i, tgt)\n        for b in bl:\n            if step.assigned(b) is not None:\n                continue\n            if nxt[b] != cfg[b] and follow(b, depth + 1):\n                continue\n            if step.assigned(b) is None and push(b, depth + 1):\n                continue\n            step.undo(m)\n            return False\n        return True\n\n    def move_away(b):\n        if step.assigned(b) is not None:\n            return True\n        if nxt is not None and nxt[b] != cfg[b] and follow(b, 1):\n            return True\n        if step.assigned(b) is not None:\n            return True\n        return push(b, 1)\n\n    # pass 1: make room for LaCAM's constrained agents (preferring plan moves)\n    for c in step.constrained():\n        for b in step.blockers_of(c):\n            if step.assigned(b) is None and not move_away(b):\n                return\n\n    # pass 2: follow the cached cooperative plan where it is consistent\n    if nxt is not None:\n        for i in order:\n            if step.assigned(i) is None:\n                follow(i, 0)\n\n    # pass 3: PIBT fallback for everyone else\n    for i in order:\n        if step.assigned(i) is None and not push(i, 0):\n            here = step.pose(i)\n            ok, blockers = step.check(i, here)\n            if ok and not blockers:\n                step.assign(i, here)\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-S2-lacam-r2",
+    "key": "2ab83404623fc0c8",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-S2-lacam-r2:99d30bca": {
+   "family": "lacam",
+   "sources": {
+    "lacam.generator": "STATE = {\"plans\": {}, \"guide\": {}, \"paths\": 0, \"replans\": 0, \"fails\": {}}\nPATH_LIMIT = 9000\nREPLAN_LIMIT = 500\nMAX_ATT = 3\nHOLDS = (2, 4, 3)\nPARTIAL_MAX = 12\nFAIL_HOLD = PARTIAL_MAX + 2\nMAXD = 7\nGUIDE_SLACK = 2\n\n\ndef plan_round(view, cfg, pp_order, hold):\n    n = len(cfg)\n    paths, failed = {}, []\n    for i in pp_order:\n        if STATE[\"paths\"] >= PATH_LIMIT:\n            failed.append(i)\n            continue\n        t = view.toolbox.new_table()\n        for j, p in paths.items():\n            t.add_path(j, p)\n        for f in failed:\n            t.hold(f, cfg[f], FAIL_HOLD)\n        fs = set(failed)\n        for j in range(n):\n            if j != i and j not in paths and j not in fs:\n                t.hold(j, cfg[j], hold)\n        STATE[\"paths\"] += 1\n        d = view.dist(i, cfg[i])\n        cap = int(min(9000, 2500 + 90 * (60 if d >= view.INF else d)))\n        p = t.path(i, cfg[i], cap)\n        if p:\n            paths[i] = [tuple(q) for q in p]\n        else:\n            failed.append(i)\n    return paths, failed\n\n\ndef safe_prefix(view, paths, failed):\n    L = max(len(p) for p in paths.values())\n    if not failed:\n        return L - 1\n    blocked = set()\n    for f, pose in failed:\n        blocked.update(tuple(c) for c in view.cells(f, pose))\n\n    def hits(i, pose):\n        return any(tuple(c) in blocked for c in view.cells(i, pose))\n\n    last = 0\n    for t in range(1, min(L - 1, PARTIAL_MAX) + 1):\n        for i, p in paths.items():\n            a, b = p[min(t, len(p) - 1)], p[min(t - 1, len(p) - 1)]\n            if hits(i, a) or (a != b and hits(i, b)):\n                return last\n        last = t\n    return last\n\n\ndef record_guides(paths):\n    guide = STATE[\"guide\"]\n    for i, p in paths.items():\n        g = guide.get(i)\n        if g is None:\n            g = {}\n            guide[i] = g\n        for t in range(len(p) - 1):\n            if p[t + 1] != p[t]:\n                g[p[t]] = p[t + 1]\n\n\ndef make_plan(view, cfg):\n    n = len(cfg)\n    INF = view.INF\n    fails = STATE[\"fails\"]\n    pp_order = sorted(range(n), key=lambda i: (-min(fails.get(i, 0), 3),\n                                               -min(view.dist(i, cfg[i]), INF),\n                                               -view.agents[i][\"area\"], i))\n    best, best_key = None, None\n    for att in range(MAX_ATT):\n        paths, failed = plan_round(view, cfg, pp_order, HOLDS[att % len(HOLDS)])\n        key = (len(failed), sum(len(p) for p in paths.values()))\n        if best is None or key < best_key:\n            best, best_key = (paths, failed), key\n        if not failed or STATE[\"paths\"] >= PATH_LIMIT:\n            break\n        fs = set(failed)\n        pp_order = failed + [i for i in pp_order if i not in fs]\n    paths, failed = best\n    for f in failed:\n        fails[f] = fails.get(f, 0) + 1\n    if not paths or max(len(p) for p in paths.values()) < 2:\n        return\n    record_guides(paths)\n    last = safe_prefix(view, paths, [(f, cfg[f]) for f in failed])\n    if last < 1:\n        return\n\n    def conf_at(t):\n        return tuple(paths[i][min(t, len(paths[i]) - 1)] if i in paths else cfg[i]\n                     for i in range(n))\n\n    prev = conf_at(0)\n    for t in range(1, last + 1):\n        cur = conf_at(t)\n        if cur != prev:\n            STATE[\"plans\"][prev] = cur\n            prev = cur\n\n\ndef generate(order, step, view):\n    n = step.n_agents\n    cfg = tuple(tuple(step.pose(i)) for i in range(n))\n    plans = STATE[\"plans\"]\n    guide = STATE[\"guide\"]\n\n    nxt = plans.get(cfg)\n    if (nxt is None and not step.constrained()\n            and STATE[\"paths\"] < PATH_LIMIT and STATE[\"replans\"] < REPLAN_LIMIT):\n        STATE[\"replans\"] += 1\n        make_plan(view, cfg)\n        nxt = plans.get(cfg)\n\n    def follow(i, depth):\n        if step.assigned(i) is not None:\n            return True\n        if nxt is None or depth > 60:\n            return False\n        tgt = tuple(nxt[i])\n        ok, bl = step.check(i, tgt)\n        if not ok:\n            return False\n        m = step.mark()\n        step.assign(i, tgt)\n        for b in bl:\n            if step.assigned(b) is None and not follow(b, depth + 1):\n                step.undo(m)\n                return False\n        return True\n\n    budget = [0]\n\n    def out_of_work():\n        return budget[0] <= 0 or step.exhausted()\n\n    def push(i, depth):\n        if depth > 0 and (depth > MAXD or out_of_work()):\n            return False\n        budget[0] -= 1\n        opts = step.options(i)\n        rk = step.rank(i, opts)\n        pos = {k: r for r, k in enumerate(rk)}\n        here_dist = step.state(i)[\"dist\"]\n        if depth == 0:\n            idx = sorted(rk, key=lambda k: (opts[k][\"dist\"], opts[k][\"blockers\"], pos[k]))\n        else:\n            idx = sorted((k for k in rk if not opts[k][\"wait\"]),\n                         key=lambda k: (opts[k][\"blockers\"] > 0, opts[k][\"dist\"],\n                                        opts[k][\"blockers\"], pos[k]))\n        for k in idx:\n            o = opts[k]\n            ok, blockers = step.check(i, o[\"pose\"])\n            if not ok:\n                if depth == 0 and o[\"dist\"] < here_dist and step.sweepers(i, o[\"pose\"]):\n                    m = step.mark()\n                    out = step.clear(i, o[\"pose\"])\n                    if out is not None and push_all(out, 0):\n                        return True\n                    step.undo(m)\n                continue\n            m = step.mark()\n            step.assign(i, o[\"pose\"])\n            if push_all(blockers, depth):\n                return True\n            step.undo(m)\n            if depth > 0 and out_of_work():\n                return False\n        return False\n\n    def push_all(agents, depth):\n        for j in agents:\n            if step.assigned(j) is None and not push(j, depth + 1):\n                return False\n        return True\n\n    def try_guide(i):\n        g = guide.get(i)\n        if not g:\n            return False\n        here = cfg[i]\n        tgt = g.get(here)\n        if tgt is None:\n            return False\n        st = step.state(i)\n        if st[\"at_goal\"]:\n            return False\n        if view.dist(i, tgt) > st[\"dist\"] + GUIDE_SLACK:\n            return False\n        ok, blockers = step.check(i, tgt)\n        if not ok:\n            return False\n        m = step.mark()\n        step.assign(i, tgt)\n        budget[0] = 60\n        if push_all(blockers, 0):\n            return True\n        step.undo(m)\n        return False\n\n    # 1) follow the cached cooperative plan where consistent\n    if nxt is not None:\n        for i in order:\n            if step.assigned(i) is None:\n                follow(i, 0)\n\n    # 2) make room for LaCAM's constrained agents\n    for i in step.constrained():\n        bl = [b for b in step.blockers_of(i) if step.assigned(b) is None]\n        if bl:\n            budget[0] = 400\n            if not push_all(bl, 0):\n                return\n\n    # 3) guided move, then bounded PIBT; failures wait\n    for i in order:\n        if step.assigned(i) is not None:\n            continue\n        if try_guide(i):\n            continue\n        budget[0] = 120\n        if push(i, 0):\n            continue\n        here = step.pose(i)\n        ok, blockers = step.check(i, here)\n        if not ok:\n            return\n        m = step.mark()\n        step.assign(i, here)\n        if blockers:\n            budget[0] = 120\n            if not push_all(blockers, 0):\n                step.undo(m)\n                return\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-S2-lacam-r2",
+    "key": "99d30bcae8f34b8f",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-S2-lacam-r2:5c3877cb": {
+   "family": "lacam",
+   "sources": {
+    "lacam.generator": "PP_STATE = {\"plans\": {}, \"paths\": 0, \"replans\": 0, \"tried\": set()}\n\n\ndef generate(order, step, view):\n    n = step.n_agents\n    PATH_LIMIT = 10000\n    REPLAN_LIMIT = 500\n    if n <= 20:\n        CAP = 15000\n        ROUNDS = 5\n    elif n <= 40:\n        CAP = 8000\n        ROUNDS = 3\n    else:\n        CAP = 5000\n        ROUNDS = 3\n    HOLD = 24\n    plans = PP_STATE[\"plans\"]\n    tried = PP_STATE[\"tried\"]\n    INF = view.INF\n\n    cfg = tuple(tuple(step.pose(i)) for i in range(n))\n\n    def plan_from(cfg):\n        tb = view.toolbox\n        dist0 = [min(view.dist(i, cfg[i]), INF) for i in range(n)]\n        base = sorted(range(n), key=lambda i: (-dist0[i], -view.agents[i][\"area\"], i))\n        base_sum = sum(dist0)\n        best = None\n        prev_failed = []\n        for r in range(ROUNDS):\n            if PP_STATE[\"paths\"] >= PATH_LIMIT:\n                break\n            fs = set(prev_failed)\n            if r == 0:\n                pp_order = list(base)\n                frozen = set()\n            elif r % 2 == 1:\n                pp_order = list(prev_failed) + [i for i in base if i not in fs]\n                frozen = set()\n            else:\n                pp_order = [i for i in base if i not in fs] + list(prev_failed)\n                frozen = fs\n            paths = {}\n            failed = []\n            failed_set = set()\n            for k, i in enumerate(pp_order):\n                if PP_STATE[\"paths\"] >= PATH_LIMIT:\n                    failed.append(i)\n                    failed_set.add(i)\n                    continue\n                t = tb.new_table()\n                for j, p in paths.items():\n                    t.add_path(j, p)\n                for j in failed:\n                    t.hold(j, cfg[j], HOLD)\n                for j in pp_order[k + 1:]:\n                    t.hold(j, cfg[j], HOLD if j in frozen else 2)\n                PP_STATE[\"paths\"] += 1\n                p = t.path(i, cfg[i], CAP)\n                if p:\n                    paths[i] = [tuple(q) for q in p]\n                else:\n                    failed.append(i)\n                    failed_set.add(i)\n            if not paths:\n                prev_failed = failed\n                continue\n            L = max(len(p) for p in paths.values())\n            last = L - 1\n            if failed:\n                full = tb.new_table()\n                for j, p in paths.items():\n                    full.add_path(j, p)\n                for tt in range(L):\n                    bad = False\n                    for f in failed:\n                        if not full.step_ok(f, cfg[f], cfg[f], tt):\n                            bad = True\n                            break\n                    if bad:\n                        last = min(last, tt)\n                        break\n            if last >= 1:\n                rem = 0\n                for i in range(n):\n                    if i in paths:\n                        p = paths[i]\n                        rem += min(view.dist(i, p[min(last, len(p) - 1)]), INF)\n                    else:\n                        rem += dist0[i]\n            else:\n                rem = base_sum + 1\n            score = (1 if failed else 0, rem, len(failed), -last)\n            if best is None or score < best[0]:\n                best = (score, paths, failed_set, last)\n            if not failed:\n                break\n            prev_failed = failed\n        if best is None:\n            return\n        paths = best[1]\n        last = best[3]\n        if last < 1 or not paths:\n            return\n\n        def conf_at(t):\n            return tuple(paths[i][min(t, len(paths[i]) - 1)] if i in paths else cfg[i]\n                         for i in range(n))\n\n        prev = conf_at(0)\n        for t in range(1, last + 1):\n            cur = conf_at(t)\n            if cur == prev:\n                continue\n            if prev not in plans:\n                plans[prev] = cur\n            prev = cur\n\n    nxt = plans.get(cfg)\n    if (nxt is None and not step.constrained() and cfg not in tried\n            and PP_STATE[\"paths\"] < PATH_LIMIT and PP_STATE[\"replans\"] < REPLAN_LIMIT):\n        PP_STATE[\"replans\"] += 1\n        tried.add(cfg)\n        plan_from(cfg)\n        nxt = plans.get(cfg)\n\n    def follow(i):\n        if step.assigned(i) is not None:\n            return True\n        if nxt is None:\n            return False\n        tgt = nxt[i]\n        ok, bl = step.check(i, tgt)\n        if not ok:\n            return False\n        m = step.mark()\n        step.assign(i, tgt)\n        for b in bl:\n            if step.assigned(b) is None and not follow(b):\n                step.undo(m)\n                return False\n        return True\n\n    def push(i, depth):\n        if depth > 0 and step.exhausted():\n            return False\n        opts = step.options(i)\n        here_dist = step.state(i)[\"dist\"]\n        for k in step.rank(i, opts):\n            o = opts[k]\n            if depth > 0 and o[\"wait\"]:\n                continue\n            ok, blockers = step.check(i, o[\"pose\"])\n            if not ok:\n                if depth == 0 and o[\"dist\"] < here_dist and step.sweepers(i, o[\"pose\"]):\n                    m = step.mark()\n                    out = step.clear(i, o[\"pose\"])\n                    if out is not None and push_all(out, 0):\n                        return True\n                    step.undo(m)\n                continue\n            m = step.mark()\n            step.assign(i, o[\"pose\"])\n            if push_all(blockers, depth):\n                return True\n            step.undo(m)\n        return False\n\n    def push_all(agents, depth):\n        for j in agents:\n            if step.assigned(j) is None and not push(j, depth + 1):\n                return False\n        return True\n\n    # pass 1: follow the cached cooperative plan where it is consistent\n    if nxt is not None:\n        for i in order:\n            if step.assigned(i) is None:\n                follow(i)\n\n    # pass 2: make room for LaCAM's constrained agents\n    for i in step.constrained():\n        if not push_all(step.blockers_of(i), 0):\n            return\n\n    # pass 3: PIBT fallback for everyone else\n    for i in order:\n        if step.assigned(i) is None and not push(i, 0):\n            here = step.pose(i)\n            ok, blockers = step.check(i, here)\n            if not ok or blockers:\n                return\n            step.assign(i, here)\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-S2-lacam-r2",
+    "key": "5c3877cb78ae0d18",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-S2-lacam-r2:c4b4753e": {
+   "family": "lacam",
+   "sources": {
+    "lacam.generator": "import random\n\nSTATE = {\"plans\": {}, \"guide\": {}, \"paths\": 0, \"replans\": 0, \"work\": 0, \"boost\": {}}\nPATH_LIMIT = 10000\nWORK_LIMIT = 15000000\nREPLAN_LIMIT = 600\nHOLDS = (2, 4, 3, 2, 3, 2, 4)\nPARTIAL_MAX = 12\nFAIL_HOLD = PARTIAL_MAX + 2\nMAXD = 7\nGUIDE_SLACK = 2\n\n\ndef budget_ok():\n    return STATE[\"paths\"] < PATH_LIMIT and STATE[\"work\"] < WORK_LIMIT\n\n\ndef plan_round(view, cfg, pp_order, hold):\n    n = len(cfg)\n    INF = view.INF\n    paths, failed = {}, []\n    for i in pp_order:\n        d = view.dist(i, cfg[i])\n        if d >= INF or not budget_ok():\n            failed.append(i)\n            continue\n        t = view.toolbox.new_table()\n        for j, p in paths.items():\n            t.add_path(j, p)\n        for f in failed:\n            t.hold(f, cfg[f], FAIL_HOLD)\n        fs = set(failed)\n        for j in range(n):\n            if j != i and j not in paths and j not in fs:\n                t.hold(j, cfg[j], hold)\n        STATE[\"paths\"] += 1\n        cap = int(min(9000, 2500 + 90 * d))\n        p = t.path(i, cfg[i], cap)\n        if p:\n            paths[i] = [tuple(q) for q in p]\n            STATE[\"work\"] += min(cap, 40 * len(p) + 100)\n        else:\n            failed.append(i)\n            STATE[\"work\"] += cap\n    return paths, failed\n\n\ndef safe_prefix(view, paths, failed):\n    L = max(len(p) for p in paths.values())\n    if not failed:\n        return L - 1\n    blocked = set()\n    for f, pose in failed:\n        blocked.update(tuple(c) for c in view.cells(f, pose))\n\n    def hits(i, pose):\n        return any(tuple(c) in blocked for c in view.cells(i, pose))\n\n    last = 0\n    for t in range(1, min(L - 1, PARTIAL_MAX) + 1):\n        for i, p in paths.items():\n            a, b = p[min(t, len(p) - 1)], p[min(t - 1, len(p) - 1)]\n            if hits(i, a) or (a != b and hits(i, b)):\n                return last\n        last = t\n    return last\n\n\ndef record_guides(paths):\n    guide = STATE[\"guide\"]\n    for i, p in paths.items():\n        g = guide.get(i)\n        if g is None:\n            g = {}\n            guide[i] = g\n        for t in range(len(p) - 1):\n            if p[t + 1] != p[t]:\n                g[p[t]] = p[t + 1]\n\n\ndef make_plan(view, cfg):\n    n = len(cfg)\n    INF = view.INF\n    boost = STATE[\"boost\"]\n    base = sorted(range(n), key=lambda i: (-min(boost.get(i, 0), 4),\n                                           -min(view.dist(i, cfg[i]), INF),\n                                           -view.agents[i][\"area\"], i))\n    first = STATE[\"replans\"] <= 1\n    max_att = 7 if first else 3\n    rng = random.Random(hash(cfg) & 0xffffffff)\n    pp_order = base\n    best, best_key = None, None\n    stale = 0\n    for att in range(max_att):\n        if not budget_ok():\n            break\n        paths, failed = plan_round(view, cfg, pp_order, HOLDS[att % len(HOLDS)])\n        key = (len(failed), sum(len(p) for p in paths.values()))\n        if best is None or key < best_key:\n            best, best_key = (paths, failed, list(pp_order)), key\n            stale = 0\n        else:\n            stale += 1\n        if not failed or stale >= 2:\n            break\n        if stale == 0:\n            fs = set(failed)\n            pp_order = failed + [i for i in pp_order if i not in fs]\n        else:\n            bf = list(best[1])\n            fs = set(bf)\n            rest = [i for i in best[2] if i not in fs]\n            rng.shuffle(bf)\n            for _ in range(max(1, len(rest) // 4)):\n                if len(rest) > 1:\n                    k = rng.randrange(len(rest) - 1)\n                    rest[k], rest[k + 1] = rest[k + 1], rest[k]\n            pp_order = bf + rest\n    if best is None:\n        return\n    paths, failed, _o = best\n    for f in failed:\n        boost[f] = boost.get(f, 0) + 1\n    if not paths or max(len(p) for p in paths.values()) < 2:\n        return\n    record_guides(paths)\n    last = safe_prefix(view, paths, [(f, cfg[f]) for f in failed])\n    if last < 1:\n        return\n\n    def conf_at(t):\n        return tuple(paths[i][min(t, len(paths[i]) - 1)] if i in paths else cfg[i]\n                     for i in range(n))\n\n    prev = conf_at(0)\n    for t in range(1, last + 1):\n        cur = conf_at(t)\n        if cur != prev:\n            STATE[\"plans\"][prev] = cur\n            prev = cur\n\n\ndef generate(order, step, view):\n    n = step.n_agents\n    cfg = tuple(tuple(step.pose(i)) for i in range(n))\n    plans = STATE[\"plans\"]\n    guide = STATE[\"guide\"]\n\n    nxt = plans.get(cfg)\n    if (nxt is None and not step.constrained() and budget_ok()\n            and STATE[\"replans\"] < REPLAN_LIMIT):\n        STATE[\"replans\"] += 1\n        make_plan(view, cfg)\n        nxt = plans.get(cfg)\n\n    budget = [0]\n\n    def out_of_work():\n        return budget[0] <= 0 or step.exhausted()\n\n    def push(i, depth):\n        if depth > 0 and (depth > MAXD or out_of_work()):\n            return False\n        budget[0] -= 1\n        opts = step.options(i)\n        rk = step.rank(i, opts)\n        pos = {k: r for r, k in enumerate(rk)}\n        here_dist = step.state(i)[\"dist\"]\n        if depth == 0:\n            idx = sorted(rk, key=lambda k: (opts[k][\"dist\"], opts[k][\"blockers\"], pos[k]))\n        else:\n            idx = sorted((k for k in rk if not opts[k][\"wait\"]),\n                         key=lambda k: (opts[k][\"blockers\"] > 0, opts[k][\"dist\"],\n                                        opts[k][\"blockers\"], pos[k]))\n        for k in idx:\n            o = opts[k]\n            ok, blockers = step.check(i, o[\"pose\"])\n            if not ok:\n                if depth == 0 and o[\"dist\"] < here_dist and step.sweepers(i, o[\"pose\"]):\n                    m = step.mark()\n                    out = step.clear(i, o[\"pose\"])\n                    if out is not None and push_all(out, 0):\n                        return True\n                    step.undo(m)\n                continue\n            m = step.mark()\n            step.assign(i, o[\"pose\"])\n            if push_all(blockers, depth):\n                return True\n            step.undo(m)\n            if depth > 0 and out_of_work():\n                return False\n        return False\n\n    def push_all(agents, depth):\n        for j in agents:\n            if step.assigned(j) is None and not push(j, depth + 1):\n                return False\n        return True\n\n    def follow(i, depth):\n        if step.assigned(i) is not None:\n            return True\n        if nxt is None or depth > 60:\n            return False\n        if depth > 0 and step.exhausted():\n            return False\n        tgt = tuple(nxt[i])\n        ok, bl = step.check(i, tgt)\n        if not ok:\n            return False\n        m = step.mark()\n        step.assign(i, tgt)\n        for b in bl:\n            if step.assigned(b) is not None:\n                continue\n            if tuple(nxt[b]) != cfg[b] and follow(b, depth + 1):\n                continue\n            if step.assigned(b) is None:\n                budget[0] = 60\n                if push(b, 1):\n                    continue\n            step.undo(m)\n            return False\n        return True\n\n    def move_away(b):\n        if step.assigned(b) is not None:\n            return True\n        if nxt is not None and tuple(nxt[b]) != cfg[b] and follow(b, 1):\n            return True\n        if step.assigned(b) is not None:\n            return True\n        budget[0] = 400\n        return push(b, 1)\n\n    def try_guide(i):\n        g = guide.get(i)\n        if not g:\n            return False\n        tgt = g.get(cfg[i])\n        if tgt is None:\n            return False\n        st = step.state(i)\n        if st[\"at_goal\"]:\n            return False\n        if view.dist(i, tgt) > st[\"dist\"] + GUIDE_SLACK:\n            return False\n        ok, blockers = step.check(i, tgt)\n        if not ok:\n            return False\n        m = step.mark()\n        step.assign(i, tgt)\n        budget[0] = 60\n        if push_all(blockers, 0):\n            return True\n        step.undo(m)\n        return False\n\n    # 1) make room for LaCAM's constrained agents (prefer plan moves)\n    for c in step.constrained():\n        for b in step.blockers_of(c):\n            if step.assigned(b) is None and not move_away(b):\n                return\n\n    # 2) follow the cached cooperative plan where consistent\n    if nxt is not None:\n        for i in order:\n            if step.assigned(i) is None:\n                follow(i, 0)\n\n    # 3) guided move, then bounded PIBT; failures wait\n    for i in order:\n        if step.assigned(i) is not None:\n            continue\n        if try_guide(i):\n            continue\n        budget[0] = 120\n        if push(i, 0):\n            continue\n        here = step.pose(i)\n        ok, blockers = step.check(i, here)\n        if not ok:\n            return\n        m = step.mark()\n        step.assign(i, here)\n        if blockers:\n            budget[0] = 120\n            if not push_all(blockers, 0):\n                step.undo(m)\n                return\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-S2-lacam-r2",
+    "key": "c4b4753e605e05b3",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-S2-lacam-r2:c198812d": {
+   "family": "lacam",
+   "sources": {
+    "lacam.generator": "import random\n\nSTATE = {\"plans\": {}, \"guide\": {}, \"paths\": 0, \"replans\": 0, \"fails\": {}}\nPATH_LIMIT = 10000\nREPLAN_LIMIT = 550\nFIRST_ATT = 6\nMAX_ATT = 3\nHOLDS = (2, 4, 3)\nPARTIAL_MAX = 12\nFAIL_HOLD = PARTIAL_MAX + 2\nMAXD = 7\nGUIDE_SLACK = 2\n\n\ndef plan_round(view, cfg, pp_order, hold):\n    n = len(cfg)\n    paths, failed = {}, []\n    for i in pp_order:\n        if STATE[\"paths\"] >= PATH_LIMIT:\n            failed.append(i)\n            continue\n        d = view.dist(i, cfg[i])\n        if d >= view.INF:\n            failed.append(i)\n            continue\n        t = view.toolbox.new_table()\n        for j, p in paths.items():\n            t.add_path(j, p)\n        for f in failed:\n            t.hold(f, cfg[f], FAIL_HOLD)\n        fs = set(failed)\n        for j in range(n):\n            if j != i and j not in paths and j not in fs:\n                t.hold(j, cfg[j], hold)\n        STATE[\"paths\"] += 1\n        cap = int(min(9000, 2500 + 90 * d))\n        p = t.path(i, cfg[i], cap)\n        if p:\n            paths[i] = [tuple(q) for q in p]\n        else:\n            failed.append(i)\n    return paths, failed\n\n\ndef safe_prefix(view, paths, failed):\n    L = max(len(p) for p in paths.values())\n    if not failed:\n        return L - 1\n    blocked = set()\n    for f, pose in failed:\n        blocked.update(tuple(c) for c in view.cells(f, pose))\n\n    def hits(i, pose):\n        return any(tuple(c) in blocked for c in view.cells(i, pose))\n\n    last = 0\n    for t in range(1, min(L - 1, PARTIAL_MAX) + 1):\n        for i, p in paths.items():\n            a, b = p[min(t, len(p) - 1)], p[min(t - 1, len(p) - 1)]\n            if hits(i, a) or (a != b and hits(i, b)):\n                return last\n        last = t\n    return last\n\n\ndef record_guides(paths):\n    guide = STATE[\"guide\"]\n    for i, p in paths.items():\n        g = guide.get(i)\n        if g is None:\n            g = {}\n            guide[i] = g\n        for t in range(len(p) - 1):\n            if p[t + 1] != p[t]:\n                g[p[t]] = p[t + 1]\n\n\ndef make_plan(view, cfg):\n    n = len(cfg)\n    INF = view.INF\n    fails = STATE[\"fails\"]\n    base = sorted(range(n), key=lambda i: (-min(fails.get(i, 0), 3),\n                                           -min(view.dist(i, cfg[i]), INF),\n                                           -view.agents[i][\"area\"], i))\n    max_att = FIRST_ATT if STATE[\"replans\"] <= 1 else MAX_ATT\n    rng = random.Random(hash(cfg) & 0xffffffff)\n    pp_order = base\n    best, best_key = None, None\n    stale = 0\n    for att in range(max_att):\n        if STATE[\"paths\"] >= PATH_LIMIT:\n            break\n        paths, failed = plan_round(view, cfg, pp_order, HOLDS[att % len(HOLDS)])\n        key = (len(failed), sum(len(p) for p in paths.values()))\n        if best is None or key < best_key:\n            best, best_key = (paths, failed, list(pp_order)), key\n            stale = 0\n        else:\n            stale += 1\n        if not failed or stale >= 2:\n            break\n        if stale == 0:\n            fs = set(failed)\n            pp_order = failed + [i for i in pp_order if i not in fs]\n        else:\n            bf = list(best[1])\n            fs = set(bf)\n            rest = [i for i in best[2] if i not in fs]\n            rng.shuffle(bf)\n            for _ in range(max(1, len(rest) // 4)):\n                if len(rest) > 1:\n                    k = rng.randrange(len(rest) - 1)\n                    rest[k], rest[k + 1] = rest[k + 1], rest[k]\n            pp_order = bf + rest\n    if best is None:\n        return\n    paths, failed, _o = best\n    for f in failed:\n        fails[f] = fails.get(f, 0) + 1\n    if not paths or max(len(p) for p in paths.values()) < 2:\n        return\n    record_guides(paths)\n    last = safe_prefix(view, paths, [(f, cfg[f]) for f in failed])\n    if last < 1:\n        return\n\n    def conf_at(t):\n        return tuple(paths[i][min(t, len(paths[i]) - 1)] if i in paths else cfg[i]\n                     for i in range(n))\n\n    prev = conf_at(0)\n    for t in range(1, last + 1):\n        cur = conf_at(t)\n        if cur != prev:\n            STATE[\"plans\"][prev] = cur\n            prev = cur\n\n\ndef generate(order, step, view):\n    n = step.n_agents\n    cfg = tuple(tuple(step.pose(i)) for i in range(n))\n    plans = STATE[\"plans\"]\n    guide = STATE[\"guide\"]\n\n    nxt = plans.get(cfg)\n    if (nxt is None and not step.constrained()\n            and STATE[\"paths\"] < PATH_LIMIT and STATE[\"replans\"] < REPLAN_LIMIT):\n        STATE[\"replans\"] += 1\n        make_plan(view, cfg)\n        nxt = plans.get(cfg)\n\n    def follow(i, depth):\n        if step.assigned(i) is not None:\n            return True\n        if nxt is None or depth > 60:\n            return False\n        tgt = tuple(nxt[i])\n        ok, bl = step.check(i, tgt)\n        if not ok:\n            return False\n        m = step.mark()\n        step.assign(i, tgt)\n        for b in bl:\n            if step.assigned(b) is None and not follow(b, depth + 1):\n                step.undo(m)\n                return False\n        return True\n\n    budget = [0]\n\n    def out_of_work():\n        return budget[0] <= 0 or step.exhausted()\n\n    def push(i, depth):\n        if depth > 0 and (depth > MAXD or out_of_work()):\n            return False\n        budget[0] -= 1\n        opts = step.options(i)\n        rk = step.rank(i, opts)\n        pos = {k: r for r, k in enumerate(rk)}\n        here_dist = step.state(i)[\"dist\"]\n        if depth == 0:\n            idx = sorted(rk, key=lambda k: (opts[k][\"dist\"], opts[k][\"blockers\"], pos[k]))\n        else:\n            idx = sorted((k for k in rk if not opts[k][\"wait\"]),\n                         key=lambda k: (opts[k][\"blockers\"] > 0, opts[k][\"dist\"],\n                                        opts[k][\"blockers\"], pos[k]))\n        for k in idx:\n            o = opts[k]\n            ok, blockers = step.check(i, o[\"pose\"])\n            if not ok:\n                if depth == 0 and o[\"dist\"] < here_dist and step.sweepers(i, o[\"pose\"]):\n                    m = step.mark()\n                    out = step.clear(i, o[\"pose\"])\n                    if out is not None and push_all(out, 0):\n                        return True\n                    step.undo(m)\n                continue\n            m = step.mark()\n            step.assign(i, o[\"pose\"])\n            if push_all(blockers, depth):\n                return True\n            step.undo(m)\n            if depth > 0 and out_of_work():\n                return False\n        return False\n\n    def push_all(agents, depth):\n        for j in agents:\n            if step.assigned(j) is None and not push(j, depth + 1):\n                return False\n        return True\n\n    def move_away(b):\n        if step.assigned(b) is not None:\n            return True\n        if nxt is not None and tuple(nxt[b]) != cfg[b] and follow(b, 1):\n            return True\n        if step.assigned(b) is not None:\n            return True\n        return push(b, 1)\n\n    def try_guide(i):\n        g = guide.get(i)\n        if not g:\n            return False\n        here = cfg[i]\n        tgt = g.get(here)\n        if tgt is None:\n            return False\n        st = step.state(i)\n        if st[\"at_goal\"]:\n            return False\n        if view.dist(i, tgt) > st[\"dist\"] + GUIDE_SLACK:\n            return False\n        ok, blockers = step.check(i, tgt)\n        if not ok:\n            return False\n        m = step.mark()\n        step.assign(i, tgt)\n        budget[0] = 60\n        if push_all(blockers, 0):\n            return True\n        step.undo(m)\n        return False\n\n    # 1) follow the cached cooperative plan where consistent\n    if nxt is not None:\n        for i in order:\n            if step.assigned(i) is None:\n                follow(i, 0)\n\n    # 2) make room for LaCAM's constrained agents (prefer plan moves)\n    for c in step.constrained():\n        bl = [b for b in step.blockers_of(c) if step.assigned(b) is None]\n        if bl:\n            budget[0] = 400\n            for b in bl:\n                if step.assigned(b) is None and not move_away(b):\n                    return\n\n    # 3) guided move, then bounded PIBT; failures wait\n    for i in order:\n        if step.assigned(i) is not None:\n            continue\n        if try_guide(i):\n            continue\n        budget[0] = 120\n        if push(i, 0):\n            continue\n        here = step.pose(i)\n        ok, blockers = step.check(i, here)\n        if not ok:\n            return\n        m = step.mark()\n        step.assign(i, here)\n        if blockers:\n            budget[0] = 120\n            if not push_all(blockers, 0):\n                step.undo(m)\n                return\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-S2-lacam-r2",
+    "key": "c198812d83cfedcc",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-S2-lacam-r2:c2ccae94": {
+   "family": "lacam",
+   "sources": {
+    "lacam.generator": "import random\n\nSTATE = {\"plans\": {}, \"guide\": {}, \"paths\": 0, \"replans\": 0, \"fails\": {}}\nPATH_LIMIT = 10000\nREPLAN_LIMIT = 550\nFIRST_ATT = 6\nMAX_ATT = 3\nHOLDS = (2, 4, 3)\nPARTIAL_MAX = 12\nFAIL_HOLD = PARTIAL_MAX + 2\nMAXD = 7\nGUIDE_SLACK = 2\n\n\ndef plan_round(view, cfg, pp_order, hold):\n    n = len(cfg)\n    paths, failed = {}, []\n    for i in pp_order:\n        if STATE[\"paths\"] >= PATH_LIMIT:\n            failed.append(i)\n            continue\n        d = view.dist(i, cfg[i])\n        if d >= view.INF:\n            failed.append(i)\n            continue\n        t = view.toolbox.new_table()\n        for j, p in paths.items():\n            t.add_path(j, p)\n        for f in failed:\n            t.hold(f, cfg[f], FAIL_HOLD)\n        fs = set(failed)\n        for j in range(n):\n            if j != i and j not in paths and j not in fs:\n                t.hold(j, cfg[j], hold)\n        STATE[\"paths\"] += 1\n        cap = int(min(9000, 2500 + 90 * d))\n        p = t.path(i, cfg[i], cap)\n        if p:\n            paths[i] = [tuple(q) for q in p]\n        else:\n            failed.append(i)\n    return paths, failed\n\n\ndef safe_prefix(view, paths, failed):\n    L = max(len(p) for p in paths.values())\n    if not failed:\n        return L - 1\n    blocked = set()\n    for f, pose in failed:\n        blocked.update(tuple(c) for c in view.cells(f, pose))\n\n    def hits(i, pose):\n        return any(tuple(c) in blocked for c in view.cells(i, pose))\n\n    last = 0\n    for t in range(1, min(L - 1, PARTIAL_MAX) + 1):\n        for i, p in paths.items():\n            a, b = p[min(t, len(p) - 1)], p[min(t - 1, len(p) - 1)]\n            if hits(i, a) or (a != b and hits(i, b)):\n                return last\n        last = t\n    return last\n\n\ndef record_guides(paths):\n    guide = STATE[\"guide\"]\n    for i, p in paths.items():\n        g = guide.get(i)\n        if g is None:\n            g = {}\n            guide[i] = g\n        for t in range(len(p) - 1):\n            if p[t + 1] != p[t]:\n                g[p[t]] = p[t + 1]\n\n\ndef make_plan(view, cfg):\n    n = len(cfg)\n    INF = view.INF\n    fails = STATE[\"fails\"]\n    base = sorted(range(n), key=lambda i: (-min(fails.get(i, 0), 3),\n                                           -min(view.dist(i, cfg[i]), INF),\n                                           -view.agents[i][\"area\"], i))\n    max_att = FIRST_ATT if STATE[\"replans\"] <= 1 else MAX_ATT\n    rng = random.Random(hash(cfg) & 0xffffffff)\n    pp_order = base\n    best, best_key = None, None\n    stale = 0\n    for att in range(max_att):\n        if STATE[\"paths\"] >= PATH_LIMIT:\n            break\n        paths, failed = plan_round(view, cfg, pp_order, HOLDS[att % len(HOLDS)])\n        key = (len(failed), sum(len(p) for p in paths.values()))\n        if best is None or key < best_key:\n            best, best_key = (paths, failed, list(pp_order)), key\n            stale = 0\n        else:\n            stale += 1\n        if not failed or stale >= 2:\n            break\n        if stale == 0:\n            fs = set(failed)\n            pp_order = failed + [i for i in pp_order if i not in fs]\n        else:\n            bf = list(best[1])\n            fs = set(bf)\n            rest = [i for i in best[2] if i not in fs]\n            rng.shuffle(bf)\n            for _ in range(max(1, len(rest) // 4)):\n                if len(rest) > 1:\n                    k = rng.randrange(len(rest) - 1)\n                    rest[k], rest[k + 1] = rest[k + 1], rest[k]\n            pp_order = bf + rest\n    if best is None:\n        return\n    paths, failed, _o = best\n    for f in failed:\n        fails[f] = fails.get(f, 0) + 1\n    if not paths or max(len(p) for p in paths.values()) < 2:\n        return\n    record_guides(paths)\n    last = safe_prefix(view, paths, [(f, cfg[f]) for f in failed])\n    if last < 1:\n        return\n\n    def conf_at(t):\n        return tuple(paths[i][min(t, len(paths[i]) - 1)] if i in paths else cfg[i]\n                     for i in range(n))\n\n    prev = conf_at(0)\n    for t in range(1, last + 1):\n        cur = conf_at(t)\n        if cur != prev:\n            STATE[\"plans\"][prev] = cur\n            prev = cur\n\n\ndef generate(order, step, view):\n    n = step.n_agents\n    cfg = tuple(tuple(step.pose(i)) for i in range(n))\n    plans = STATE[\"plans\"]\n    guide = STATE[\"guide\"]\n    cons = list(step.constrained())\n\n    nxt = plans.get(cfg)\n    if (nxt is None and not cons\n            and STATE[\"paths\"] < PATH_LIMIT and STATE[\"replans\"] < REPLAN_LIMIT):\n        STATE[\"replans\"] += 1\n        make_plan(view, cfg)\n        nxt = plans.get(cfg)\n\n    def follow(i, depth):\n        if step.assigned(i) is not None:\n            return True\n        if nxt is None or depth > 60:\n            return False\n        tgt = tuple(nxt[i])\n        ok, bl = step.check(i, tgt)\n        if not ok:\n            return False\n        m = step.mark()\n        step.assign(i, tgt)\n        for b in bl:\n            if step.assigned(b) is None and not follow(b, depth + 1):\n                step.undo(m)\n                return False\n        return True\n\n    budget = [0]\n\n    def out_of_work():\n        return budget[0] <= 0 or step.exhausted()\n\n    def push(i, depth):\n        if depth > 0 and (depth > MAXD or out_of_work()):\n            return False\n        budget[0] -= 1\n        opts = step.options(i)\n        rk = step.rank(i, opts)\n        pos = {k: r for r, k in enumerate(rk)}\n        here_dist = step.state(i)[\"dist\"]\n        if depth == 0:\n            idx = sorted(rk, key=lambda k: (opts[k][\"dist\"], opts[k][\"blockers\"], pos[k]))\n        else:\n            idx = sorted((k for k in rk if not opts[k][\"wait\"]),\n                         key=lambda k: (opts[k][\"blockers\"] > 0, opts[k][\"dist\"],\n                                        opts[k][\"blockers\"], pos[k]))\n        for k in idx:\n            o = opts[k]\n            ok, blockers = step.check(i, o[\"pose\"])\n            if not ok:\n                if depth == 0 and o[\"dist\"] < here_dist and step.sweepers(i, o[\"pose\"]):\n                    m = step.mark()\n                    out = step.clear(i, o[\"pose\"])\n                    if out is not None and push_all(out, 0):\n                        return True\n                    step.undo(m)\n                continue\n            m = step.mark()\n            step.assign(i, o[\"pose\"])\n            if push_all(blockers, depth):\n                return True\n            step.undo(m)\n            if depth > 0 and out_of_work():\n                return False\n        return False\n\n    def push_all(agents, depth):\n        for j in agents:\n            if step.assigned(j) is None and not push(j, depth + 1):\n                return False\n        return True\n\n    def move_away(b):\n        if step.assigned(b) is not None:\n            return True\n        if nxt is not None and tuple(nxt[b]) != cfg[b] and follow(b, 1):\n            return True\n        if step.assigned(b) is not None:\n            return True\n        return push(b, 1)\n\n    def try_guide(i):\n        g = guide.get(i)\n        if not g:\n            return False\n        here = cfg[i]\n        tgt = g.get(here)\n        if tgt is None:\n            return False\n        st = step.state(i)\n        if st[\"at_goal\"]:\n            return False\n        if view.dist(i, tgt) > st[\"dist\"] + GUIDE_SLACK:\n            return False\n        ok, blockers = step.check(i, tgt)\n        if not ok:\n            return False\n        m = step.mark()\n        step.assign(i, tgt)\n        budget[0] = 60\n        if push_all(blockers, 0):\n            return True\n        step.undo(m)\n        return False\n\n    # 1) make room for LaCAM's constrained agents first (plan moves preferred)\n    for c in cons:\n        bl = [b for b in step.blockers_of(c) if step.assigned(b) is None]\n        if bl:\n            budget[0] = 400\n            for b in bl:\n                if step.assigned(b) is None and not move_away(b):\n                    return\n\n    def run_rest(use_plan, pbudget):\n        # follow cached cooperative plan where consistent\n        if use_plan and nxt is not None:\n            for i in order:\n                if step.assigned(i) is None:\n                    follow(i, 0)\n        # guided move, then bounded PIBT; failures wait\n        for i in order:\n            if step.assigned(i) is not None:\n                continue\n            if use_plan and try_guide(i):\n                continue\n            budget[0] = pbudget\n            if push(i, 0):\n                continue\n            here = step.pose(i)\n            ok, blockers = step.check(i, here)\n            if not ok:\n                return False\n            m = step.mark()\n            step.assign(i, here)\n            if blockers:\n                budget[0] = pbudget\n                if not push_all(blockers, 0):\n                    step.undo(m)\n                    return False\n        return True\n\n    m1 = step.mark()\n    if run_rest(True, 120):\n        return\n    if step.exhausted():\n        return\n    step.undo(m1)\n    run_rest(False, 200)\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-S2-lacam-r2",
+    "key": "c2ccae942c045046",
+    "role": "champion",
+    "final": true
+   }
+  },
+  "ref-pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "role": "ref"
+   }
+  }
+ },
+ "groups": [
+  {
+   "sets": [
+    "val-v1-S2-lacam-r2-blocks-random-101",
+    "val-v1-S2-lacam-r2-empty-random-101",
+    "val-v1-S2-lacam-r2-maze-random-101",
+    "val-v1-S2-lacam-r2-warehouse-random-101",
+    "val-v1-S2-lacam-r2-warehouse-deep-random-101",
+    "val-v1-S2-lacam-r2-warehouse-tight-random-101",
+    "val-v1-S2-lacam-r2-warehouse-wide-random-101",
+    "val-v1-S2-lacam-r2-blocks-flow@0.5-101",
+    "val-v1-S2-lacam-r2-empty-flow@0.5-101",
+    "val-v1-S2-lacam-r2-maze-flow@0.5-101",
+    "val-v1-S2-lacam-r2-warehouse-flow@0.5-101",
+    "val-v1-S2-lacam-r2-warehouse-deep-flow@0.5-101",
+    "val-v1-S2-lacam-r2-warehouse-tight-flow@0.5-101",
+    "val-v1-S2-lacam-r2-warehouse-wide-flow@0.5-101",
+    "val-v1-S2-lacam-r2-blocks-swap@0.5-101",
+    "val-v1-S2-lacam-r2-empty-swap@0.5-101",
+    "val-v1-S2-lacam-r2-maze-swap@0.5-101",
+    "val-v1-S2-lacam-r2-warehouse-swap@0.5-101",
+    "val-v1-S2-lacam-r2-warehouse-deep-swap@0.5-101",
+    "val-v1-S2-lacam-r2-warehouse-tight-swap@0.5-101",
+    "val-v1-S2-lacam-r2-warehouse-wide-swap@0.5-101",
+    "val-v1-S2-lacam-r2-blocks-random-102",
+    "val-v1-S2-lacam-r2-empty-random-102",
+    "val-v1-S2-lacam-r2-maze-random-102",
+    "val-v1-S2-lacam-r2-warehouse-random-102",
+    "val-v1-S2-lacam-r2-warehouse-deep-random-102",
+    "val-v1-S2-lacam-r2-warehouse-tight-random-102",
+    "val-v1-S2-lacam-r2-warehouse-wide-random-102",
+    "val-v1-S2-lacam-r2-blocks-flow@0.5-102",
+    "val-v1-S2-lacam-r2-empty-flow@0.5-102",
+    "val-v1-S2-lacam-r2-maze-flow@0.5-102",
+    "val-v1-S2-lacam-r2-warehouse-flow@0.5-102",
+    "val-v1-S2-lacam-r2-warehouse-deep-flow@0.5-102",
+    "val-v1-S2-lacam-r2-warehouse-tight-flow@0.5-102",
+    "val-v1-S2-lacam-r2-warehouse-wide-flow@0.5-102",
+    "val-v1-S2-lacam-r2-blocks-swap@0.5-102",
+    "val-v1-S2-lacam-r2-empty-swap@0.5-102",
+    "val-v1-S2-lacam-r2-maze-swap@0.5-102",
+    "val-v1-S2-lacam-r2-warehouse-swap@0.5-102",
+    "val-v1-S2-lacam-r2-warehouse-deep-swap@0.5-102",
+    "val-v1-S2-lacam-r2-warehouse-tight-swap@0.5-102",
+    "val-v1-S2-lacam-r2-warehouse-wide-swap@0.5-102",
+    "sanity-v1-S2-lacam-r2-blocks-random-101",
+    "sanity-v1-S2-lacam-r2-empty-random-101",
+    "sanity-v1-S2-lacam-r2-maze-random-101",
+    "sanity-v1-S2-lacam-r2-warehouse-random-101",
+    "sanity-v1-S2-lacam-r2-warehouse-deep-random-101",
+    "sanity-v1-S2-lacam-r2-warehouse-tight-random-101",
+    "sanity-v1-S2-lacam-r2-warehouse-wide-random-101",
+    "sanity-v1-S2-lacam-r2-blocks-flow@0.5-101",
+    "sanity-v1-S2-lacam-r2-empty-flow@0.5-101",
+    "sanity-v1-S2-lacam-r2-maze-flow@0.5-101"
+   ],
+   "candidates": [
+    "v1-S2-lacam-r2:9ef5b373",
+    "v1-S2-lacam-r2:2adf35ec",
+    "v1-S2-lacam-r2:a9a94640",
+    "v1-S2-lacam-r2:1113bee6",
+    "v1-S2-lacam-r2:d1169744",
+    "v1-S2-lacam-r2:e4ef95fc",
+    "v1-S2-lacam-r2:2ab83404",
+    "v1-S2-lacam-r2:99d30bca",
+    "v1-S2-lacam-r2:5c3877cb",
+    "v1-S2-lacam-r2:c4b4753e",
+    "v1-S2-lacam-r2:c198812d",
+    "v1-S2-lacam-r2:c2ccae94",
+    "ref-pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "run": "v1-S2-lacam-r2"
+  }
+ ],
+ "runs": {
+  "v1-S2-lacam-r2": {
+   "family": "lacam",
+   "slot": "lacam.generator",
+   "params": {
+    "toolbox": true
+   },
+   "val_sets": [
+    "val-v1-S2-lacam-r2-blocks-random-101",
+    "val-v1-S2-lacam-r2-empty-random-101",
+    "val-v1-S2-lacam-r2-maze-random-101",
+    "val-v1-S2-lacam-r2-warehouse-random-101",
+    "val-v1-S2-lacam-r2-warehouse-deep-random-101",
+    "val-v1-S2-lacam-r2-warehouse-tight-random-101",
+    "val-v1-S2-lacam-r2-warehouse-wide-random-101",
+    "val-v1-S2-lacam-r2-blocks-flow@0.5-101",
+    "val-v1-S2-lacam-r2-empty-flow@0.5-101",
+    "val-v1-S2-lacam-r2-maze-flow@0.5-101",
+    "val-v1-S2-lacam-r2-warehouse-flow@0.5-101",
+    "val-v1-S2-lacam-r2-warehouse-deep-flow@0.5-101",
+    "val-v1-S2-lacam-r2-warehouse-tight-flow@0.5-101",
+    "val-v1-S2-lacam-r2-warehouse-wide-flow@0.5-101",
+    "val-v1-S2-lacam-r2-blocks-swap@0.5-101",
+    "val-v1-S2-lacam-r2-empty-swap@0.5-101",
+    "val-v1-S2-lacam-r2-maze-swap@0.5-101",
+    "val-v1-S2-lacam-r2-warehouse-swap@0.5-101",
+    "val-v1-S2-lacam-r2-warehouse-deep-swap@0.5-101",
+    "val-v1-S2-lacam-r2-warehouse-tight-swap@0.5-101",
+    "val-v1-S2-lacam-r2-warehouse-wide-swap@0.5-101",
+    "val-v1-S2-lacam-r2-blocks-random-102",
+    "val-v1-S2-lacam-r2-empty-random-102",
+    "val-v1-S2-lacam-r2-maze-random-102",
+    "val-v1-S2-lacam-r2-warehouse-random-102",
+    "val-v1-S2-lacam-r2-warehouse-deep-random-102",
+    "val-v1-S2-lacam-r2-warehouse-tight-random-102",
+    "val-v1-S2-lacam-r2-warehouse-wide-random-102",
+    "val-v1-S2-lacam-r2-blocks-flow@0.5-102",
+    "val-v1-S2-lacam-r2-empty-flow@0.5-102",
+    "val-v1-S2-lacam-r2-maze-flow@0.5-102",
+    "val-v1-S2-lacam-r2-warehouse-flow@0.5-102",
+    "val-v1-S2-lacam-r2-warehouse-deep-flow@0.5-102",
+    "val-v1-S2-lacam-r2-warehouse-tight-flow@0.5-102",
+    "val-v1-S2-lacam-r2-warehouse-wide-flow@0.5-102",
+    "val-v1-S2-lacam-r2-blocks-swap@0.5-102",
+    "val-v1-S2-lacam-r2-empty-swap@0.5-102",
+    "val-v1-S2-lacam-r2-maze-swap@0.5-102",
+    "val-v1-S2-lacam-r2-warehouse-swap@0.5-102",
+    "val-v1-S2-lacam-r2-warehouse-deep-swap@0.5-102",
+    "val-v1-S2-lacam-r2-warehouse-tight-swap@0.5-102",
+    "val-v1-S2-lacam-r2-warehouse-wide-swap@0.5-102"
+   ],
+   "test_sets": [
+    "sanity-v1-S2-lacam-r2-blocks-random-101",
+    "sanity-v1-S2-lacam-r2-empty-random-101",
+    "sanity-v1-S2-lacam-r2-maze-random-101",
+    "sanity-v1-S2-lacam-r2-warehouse-random-101",
+    "sanity-v1-S2-lacam-r2-warehouse-deep-random-101",
+    "sanity-v1-S2-lacam-r2-warehouse-tight-random-101",
+    "sanity-v1-S2-lacam-r2-warehouse-wide-random-101",
+    "sanity-v1-S2-lacam-r2-blocks-flow@0.5-101",
+    "sanity-v1-S2-lacam-r2-empty-flow@0.5-101",
+    "sanity-v1-S2-lacam-r2-maze-flow@0.5-101"
+   ],
+   "seed": "9ef5b37314661500",
+   "final": "c2ccae942c045046",
+   "refs": [
+    "ref-pp_pibt"
+   ]
+  }
+ }
+}

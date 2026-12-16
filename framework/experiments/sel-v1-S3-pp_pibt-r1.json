@@ -1,0 +1,1155 @@
+{
+ "name": "sel-v1-S3-pp_pibt-r1",
+ "code_hash": "dc0c464518",
+ "kind": "selection",
+ "recipe": "v1",
+ "sets": {
+  "val-v1-S3-pp_pibt-r1-blocks-random-101": {
+   "layout": "data/layouts/suite/blocks_101.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 38251,
+   "tag": "val-v1-S3-pp_pibt-r1-blocks-random-101",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks",
+   "map_seed": 101
+  },
+  "val-v1-S3-pp_pibt-r1-empty-random-101": {
+   "layout": "data/layouts/suite/empty_101.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 47570,
+   "tag": "val-v1-S3-pp_pibt-r1-empty-random-101",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "empty",
+   "map_seed": 101
+  },
+  "val-v1-S3-pp_pibt-r1-maze-random-101": {
+   "layout": "data/layouts/suite/maze_101.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 43537,
+   "tag": "val-v1-S3-pp_pibt-r1-maze-random-101",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze",
+   "map_seed": 101
+  },
+  "val-v1-S3-pp_pibt-r1-warehouse-random-101": {
+   "layout": "data/layouts/suite/warehouse_101.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 42171,
+   "tag": "val-v1-S3-pp_pibt-r1-warehouse-random-101",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse",
+   "map_seed": 101
+  },
+  "val-v1-S3-pp_pibt-r1-warehouse-deep-random-101": {
+   "layout": "data/layouts/suite/warehouse-deep_101.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 48122,
+   "tag": "val-v1-S3-pp_pibt-r1-warehouse-deep-random-101",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-deep",
+   "map_seed": 101
+  },
+  "val-v1-S3-pp_pibt-r1-warehouse-tight-random-101": {
+   "layout": "data/layouts/suite/warehouse-tight_101.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 34352,
+   "tag": "val-v1-S3-pp_pibt-r1-warehouse-tight-random-101",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-tight",
+   "map_seed": 101
+  },
+  "val-v1-S3-pp_pibt-r1-warehouse-wide-random-101": {
+   "layout": "data/layouts/suite/warehouse-wide_101.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 31432,
+   "tag": "val-v1-S3-pp_pibt-r1-warehouse-wide-random-101",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide",
+   "map_seed": 101
+  },
+  "val-v1-S3-pp_pibt-r1-blocks-flow@0.5-101": {
+   "layout": "data/layouts/suite/blocks_101.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 40828,
+   "tag": "val-v1-S3-pp_pibt-r1-blocks-flow@0.5-101",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S3-pp_pibt-r1-empty-flow@0.5-101": {
+   "layout": "data/layouts/suite/empty_101.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 31877,
+   "tag": "val-v1-S3-pp_pibt-r1-empty-flow@0.5-101",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "empty",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S3-pp_pibt-r1-maze-flow@0.5-101": {
+   "layout": "data/layouts/suite/maze_101.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 40960,
+   "tag": "val-v1-S3-pp_pibt-r1-maze-flow@0.5-101",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S3-pp_pibt-r1-warehouse-flow@0.5-101": {
+   "layout": "data/layouts/suite/warehouse_101.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 32827,
+   "tag": "val-v1-S3-pp_pibt-r1-warehouse-flow@0.5-101",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S3-pp_pibt-r1-warehouse-deep-flow@0.5-101": {
+   "layout": "data/layouts/suite/warehouse-deep_101.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 32175,
+   "tag": "val-v1-S3-pp_pibt-r1-warehouse-deep-flow@0.5-101",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-deep",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S3-pp_pibt-r1-warehouse-tight-flow@0.5-101": {
+   "layout": "data/layouts/suite/warehouse-tight_101.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 47794,
+   "tag": "val-v1-S3-pp_pibt-r1-warehouse-tight-flow@0.5-101",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-tight",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S3-pp_pibt-r1-warehouse-wide-flow@0.5-101": {
+   "layout": "data/layouts/suite/warehouse-wide_101.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 31927,
+   "tag": "val-v1-S3-pp_pibt-r1-warehouse-wide-flow@0.5-101",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S3-pp_pibt-r1-blocks-swap@0.5-101": {
+   "layout": "data/layouts/suite/blocks_101.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 40517,
+   "tag": "val-v1-S3-pp_pibt-r1-blocks-swap@0.5-101",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks",
+   "map_seed": 101,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S3-pp_pibt-r1-empty-swap@0.5-101": {
+   "layout": "data/layouts/suite/empty_101.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 33212,
+   "tag": "val-v1-S3-pp_pibt-r1-empty-swap@0.5-101",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "empty",
+   "map_seed": 101,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S3-pp_pibt-r1-maze-swap@0.5-101": {
+   "layout": "data/layouts/suite/maze_101.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 44889,
+   "tag": "val-v1-S3-pp_pibt-r1-maze-swap@0.5-101",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze",
+   "map_seed": 101,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S3-pp_pibt-r1-warehouse-swap@0.5-101": {
+   "layout": "data/layouts/suite/warehouse_101.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 41922,
+   "tag": "val-v1-S3-pp_pibt-r1-warehouse-swap@0.5-101",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse",
+   "map_seed": 101,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S3-pp_pibt-r1-warehouse-deep-swap@0.5-101": {
+   "layout": "data/layouts/suite/warehouse-deep_101.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 34550,
+   "tag": "val-v1-S3-pp_pibt-r1-warehouse-deep-swap@0.5-101",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-deep",
+   "map_seed": 101,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S3-pp_pibt-r1-warehouse-tight-swap@0.5-101": {
+   "layout": "data/layouts/suite/warehouse-tight_101.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 48971,
+   "tag": "val-v1-S3-pp_pibt-r1-warehouse-tight-swap@0.5-101",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-tight",
+   "map_seed": 101,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S3-pp_pibt-r1-warehouse-wide-swap@0.5-101": {
+   "layout": "data/layouts/suite/warehouse-wide_101.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 38062,
+   "tag": "val-v1-S3-pp_pibt-r1-warehouse-wide-swap@0.5-101",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide",
+   "map_seed": 101,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S3-pp_pibt-r1-blocks-random-102": {
+   "layout": "data/layouts/suite/blocks_102.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 32753,
+   "tag": "val-v1-S3-pp_pibt-r1-blocks-random-102",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks",
+   "map_seed": 102
+  },
+  "val-v1-S3-pp_pibt-r1-empty-random-102": {
+   "layout": "data/layouts/suite/empty_102.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 42920,
+   "tag": "val-v1-S3-pp_pibt-r1-empty-random-102",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "empty",
+   "map_seed": 102
+  },
+  "val-v1-S3-pp_pibt-r1-maze-random-102": {
+   "layout": "data/layouts/suite/maze_102.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 48843,
+   "tag": "val-v1-S3-pp_pibt-r1-maze-random-102",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze",
+   "map_seed": 102
+  },
+  "val-v1-S3-pp_pibt-r1-warehouse-random-102": {
+   "layout": "data/layouts/suite/warehouse_102.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 37025,
+   "tag": "val-v1-S3-pp_pibt-r1-warehouse-random-102",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse",
+   "map_seed": 102
+  },
+  "val-v1-S3-pp_pibt-r1-warehouse-deep-random-102": {
+   "layout": "data/layouts/suite/warehouse-deep_102.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 43904,
+   "tag": "val-v1-S3-pp_pibt-r1-warehouse-deep-random-102",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-deep",
+   "map_seed": 102
+  },
+  "val-v1-S3-pp_pibt-r1-warehouse-tight-random-102": {
+   "layout": "data/layouts/suite/warehouse-tight_102.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 49866,
+   "tag": "val-v1-S3-pp_pibt-r1-warehouse-tight-random-102",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-tight",
+   "map_seed": 102
+  },
+  "val-v1-S3-pp_pibt-r1-warehouse-wide-random-102": {
+   "layout": "data/layouts/suite/warehouse-wide_102.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 45650,
+   "tag": "val-v1-S3-pp_pibt-r1-warehouse-wide-random-102",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide",
+   "map_seed": 102
+  },
+  "val-v1-S3-pp_pibt-r1-blocks-flow@0.5-102": {
+   "layout": "data/layouts/suite/blocks_102.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 31814,
+   "tag": "val-v1-S3-pp_pibt-r1-blocks-flow@0.5-102",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks",
+   "map_seed": 102,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S3-pp_pibt-r1-empty-flow@0.5-102": {
+   "layout": "data/layouts/suite/empty_102.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 31071,
+   "tag": "val-v1-S3-pp_pibt-r1-empty-flow@0.5-102",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "empty",
+   "map_seed": 102,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S3-pp_pibt-r1-maze-flow@0.5-102": {
+   "layout": "data/layouts/suite/maze_102.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 41786,
+   "tag": "val-v1-S3-pp_pibt-r1-maze-flow@0.5-102",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze",
+   "map_seed": 102,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S3-pp_pibt-r1-warehouse-flow@0.5-102": {
+   "layout": "data/layouts/suite/warehouse_102.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 48257,
+   "tag": "val-v1-S3-pp_pibt-r1-warehouse-flow@0.5-102",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse",
+   "map_seed": 102,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S3-pp_pibt-r1-warehouse-deep-flow@0.5-102": {
+   "layout": "data/layouts/suite/warehouse-deep_102.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 35285,
+   "tag": "val-v1-S3-pp_pibt-r1-warehouse-deep-flow@0.5-102",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-deep",
+   "map_seed": 102,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S3-pp_pibt-r1-warehouse-tight-flow@0.5-102": {
+   "layout": "data/layouts/suite/warehouse-tight_102.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 36104,
+   "tag": "val-v1-S3-pp_pibt-r1-warehouse-tight-flow@0.5-102",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-tight",
+   "map_seed": 102,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S3-pp_pibt-r1-warehouse-wide-flow@0.5-102": {
+   "layout": "data/layouts/suite/warehouse-wide_102.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 49741,
+   "tag": "val-v1-S3-pp_pibt-r1-warehouse-wide-flow@0.5-102",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide",
+   "map_seed": 102,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S3-pp_pibt-r1-blocks-swap@0.5-102": {
+   "layout": "data/layouts/suite/blocks_102.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 45919,
+   "tag": "val-v1-S3-pp_pibt-r1-blocks-swap@0.5-102",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks",
+   "map_seed": 102,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S3-pp_pibt-r1-empty-swap@0.5-102": {
+   "layout": "data/layouts/suite/empty_102.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 46854,
+   "tag": "val-v1-S3-pp_pibt-r1-empty-swap@0.5-102",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "empty",
+   "map_seed": 102,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S3-pp_pibt-r1-maze-swap@0.5-102": {
+   "layout": "data/layouts/suite/maze_102.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 31299,
+   "tag": "val-v1-S3-pp_pibt-r1-maze-swap@0.5-102",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze",
+   "map_seed": 102,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S3-pp_pibt-r1-warehouse-swap@0.5-102": {
+   "layout": "data/layouts/suite/warehouse_102.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 42904,
+   "tag": "val-v1-S3-pp_pibt-r1-warehouse-swap@0.5-102",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse",
+   "map_seed": 102,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S3-pp_pibt-r1-warehouse-deep-swap@0.5-102": {
+   "layout": "data/layouts/suite/warehouse-deep_102.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 32140,
+   "tag": "val-v1-S3-pp_pibt-r1-warehouse-deep-swap@0.5-102",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-deep",
+   "map_seed": 102,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S3-pp_pibt-r1-warehouse-tight-swap@0.5-102": {
+   "layout": "data/layouts/suite/warehouse-tight_102.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 42801,
+   "tag": "val-v1-S3-pp_pibt-r1-warehouse-tight-swap@0.5-102",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-tight",
+   "map_seed": 102,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S3-pp_pibt-r1-warehouse-wide-swap@0.5-102": {
+   "layout": "data/layouts/suite/warehouse-wide_102.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 30260,
+   "tag": "val-v1-S3-pp_pibt-r1-warehouse-wide-swap@0.5-102",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide",
+   "map_seed": 102,
+   "structure": "swap@0.5"
+  },
+  "sanity-v1-S3-pp_pibt-r1-blocks-random-101": {
+   "layout": "data/layouts/suite/blocks_101.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 53213,
+   "tag": "sanity-v1-S3-pp_pibt-r1-blocks-random-101",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks",
+   "map_seed": 101
+  },
+  "sanity-v1-S3-pp_pibt-r1-empty-random-101": {
+   "layout": "data/layouts/suite/empty_101.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 44916,
+   "tag": "sanity-v1-S3-pp_pibt-r1-empty-random-101",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "empty",
+   "map_seed": 101
+  },
+  "sanity-v1-S3-pp_pibt-r1-maze-random-101": {
+   "layout": "data/layouts/suite/maze_101.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 41645,
+   "tag": "sanity-v1-S3-pp_pibt-r1-maze-random-101",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze",
+   "map_seed": 101
+  },
+  "sanity-v1-S3-pp_pibt-r1-warehouse-random-101": {
+   "layout": "data/layouts/suite/warehouse_101.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 53709,
+   "tag": "sanity-v1-S3-pp_pibt-r1-warehouse-random-101",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse",
+   "map_seed": 101
+  },
+  "sanity-v1-S3-pp_pibt-r1-warehouse-deep-random-101": {
+   "layout": "data/layouts/suite/warehouse-deep_101.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 46925,
+   "tag": "sanity-v1-S3-pp_pibt-r1-warehouse-deep-random-101",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-deep",
+   "map_seed": 101
+  },
+  "sanity-v1-S3-pp_pibt-r1-warehouse-tight-random-101": {
+   "layout": "data/layouts/suite/warehouse-tight_101.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 40631,
+   "tag": "sanity-v1-S3-pp_pibt-r1-warehouse-tight-random-101",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-tight",
+   "map_seed": 101
+  },
+  "sanity-v1-S3-pp_pibt-r1-warehouse-wide-random-101": {
+   "layout": "data/layouts/suite/warehouse-wide_101.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 42047,
+   "tag": "sanity-v1-S3-pp_pibt-r1-warehouse-wide-random-101",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide",
+   "map_seed": 101
+  },
+  "sanity-v1-S3-pp_pibt-r1-blocks-flow@0.5-101": {
+   "layout": "data/layouts/suite/blocks_101.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 38275,
+   "tag": "sanity-v1-S3-pp_pibt-r1-blocks-flow@0.5-101",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  },
+  "sanity-v1-S3-pp_pibt-r1-empty-flow@0.5-101": {
+   "layout": "data/layouts/suite/empty_101.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 43869,
+   "tag": "sanity-v1-S3-pp_pibt-r1-empty-flow@0.5-101",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "empty",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  },
+  "sanity-v1-S3-pp_pibt-r1-maze-flow@0.5-101": {
+   "layout": "data/layouts/suite/maze_101.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 37478,
+   "tag": "sanity-v1-S3-pp_pibt-r1-maze-flow@0.5-101",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  }
+ },
+ "candidates": {
+  "v1-S3-pp_pibt-r1:597dbe3e": {
+   "family": "pp_pibt",
+   "sources": {
+    "pp_pibt.replan": "def replan(view, state):\n    # Plan everyone at the start, whenever a planned agent is off its plan, and every `retry` steps while some\n    # agents have no plan; keep the current order (planned agents first).\n    t = state[\"time\"]\n    if t == 0 or state[\"off_plan\"] or (state[\"unplanned\"] and t - state[\"last_plan\"] >= state[\"retry\"]):\n        return {\"order\": list(state[\"order\"]), \"keep\": False}\n    return None\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-S3-pp_pibt-r1",
+    "key": "597dbe3ec4dfae90",
+    "role": "seed",
+    "final": false
+   }
+  },
+  "v1-S3-pp_pibt-r1:f73e15e9": {
+   "family": "pp_pibt",
+   "sources": {
+    "pp_pibt.replan": "import itertools\nimport random\n\nMEM = {\"seen\": {}}\n\n\ndef replan(view, state):\n    t = state[\"time\"]\n    n = view.n_agents\n    order = list(state[\"order\"])\n    unplanned = list(state[\"unplanned\"])\n    trigger = (t == 0 or bool(state[\"off_plan\"]) or\n               (bool(unplanned) and t - state[\"last_plan\"] >= state[\"retry\"]))\n    if not trigger:\n        return None\n    base = {\"order\": order, \"keep\": False}\n\n    # Cheap fallback for big instances or when time is short.\n    if state[\"time_used\"] > 0.75 or n > 40:\n        if unplanned and state[\"replans\"] % 2 == 1:\n            us = set(unplanned)\n            return {\"order\": unplanned + [a for a in order if a not in us], \"keep\": False}\n        return base\n\n    poses = [tuple(p) for p in state[\"poses\"]]\n    at_goal = list(state[\"at_goal\"])\n    tb = view.toolbox\n    key = tuple(poses)\n    cnt = MEM[\"seen\"].get(key, 0)\n    MEM[\"seen\"][key] = cnt + 1\n    rng = random.Random(t * 7919 + cnt * 104729 + n * 31 + state[\"replans\"])\n\n    dists = []\n    for i in range(n):\n        d = view.dist(i, poses[i])\n        dists.append(d if d < view.INF else 10 ** 6)\n\n    cands = []\n    seen_orders = set()\n\n    def add(o):\n        o = list(o)\n        tup = tuple(o)\n        if len(o) == n and tup not in seen_orders:\n            seen_orders.add(tup)\n            cands.append(o)\n\n    add(order)\n    if n <= 5:\n        for p in itertools.permutations(range(n)):\n            add(p)\n    else:\n        us = set(unplanned)\n        add(unplanned + [a for a in order if a not in us])\n        add([a for a in order if not at_goal[a]] + [a for a in order if at_goal[a]])\n        add(sorted(range(n), key=lambda a: (at_goal[a], -dists[a])))\n        add(sorted(range(n), key=lambda a: (-view.agents[a][\"area\"], -dists[a])))\n        add(sorted(range(n), key=lambda a: dists[a]))\n        add(list(reversed(order)))\n        budget = max(4, min(16, 160 // max(1, n)))\n        tries = 0\n        while len(cands) < budget and tries < budget * 3:\n            tries += 1\n            o = list(range(n))\n            rng.shuffle(o)\n            add(o)\n        # keep the current order first, then a random selection for repeated states\n        if cnt > 0:\n            head = cands[:1]\n            rest = cands[1:]\n            rng.shuffle(rest)\n            cands = head + rest\n\n    cap = 4000 if n <= 8 else 2500\n\n    def evaluate(o, best):\n        table = tb.new_table()\n        fails = 0\n        cost = 0\n        for i in o:\n            p = table.path(i, poses[i], cap=cap)\n            if p is None:\n                fails += 1\n                cost += 2 * min(dists[i], 1000) + 20\n            else:\n                table.add_path(i, [tuple(q) for q in p])\n                cost += len(p) - 1\n            if best is not None and (fails, cost) > best:\n                return None\n        return (fails, cost)\n\n    best = None\n    best_order = order\n    try:\n        for o in cands:\n            r = evaluate(o, best)\n            if r is not None and (best is None or r < best):\n                best = r\n                best_order = o\n                if best == (0, sum(min(d, 10 ** 6) for d in dists)):\n                    break\n    except ValueError:\n        return base\n    return {\"order\": list(best_order), \"keep\": False}\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-S3-pp_pibt-r1",
+    "key": "f73e15e98950bf28",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-S3-pp_pibt-r1:45a308c6": {
+   "family": "pp_pibt",
+   "sources": {
+    "pp_pibt.replan": "import itertools\nimport random\n\nMEM = {\"seen\": {}}\n\n\ndef replan(view, state):\n    t = state[\"time\"]\n    n = view.n_agents\n    order = list(state[\"order\"])\n    unplanned = list(state[\"unplanned\"])\n    poses = [tuple(p) for p in state[\"poses\"]]\n    at_goal = list(state[\"at_goal\"])\n\n    ikey = (n, view.width, view.height,\n            tuple(tuple(a[\"start\"]) for a in view.agents))\n    st = MEM.get(\"st\")\n    if st is None or st[\"key\"] != ikey or t < st[\"t\"]:\n        st = {\"key\": ikey, \"t\": t, \"best\": None, \"last_improve\": t,\n              \"age\": [0] * n, \"last_order\": None, \"goals\": 0}\n        MEM[\"st\"] = st\n        MEM[\"seen\"] = {}\n    st[\"t\"] = t\n\n    dists = []\n    for i in range(n):\n        d = view.dist(i, poses[i])\n        dists.append(d if d < view.INF else 1000)\n    s = sum(min(d, 1000) for d in dists)\n    ng = sum(1 for g in at_goal if g)\n    if st[\"best\"] is None or s < st[\"best\"] or ng > st[\"goals\"]:\n        if st[\"best\"] is None or s < st[\"best\"]:\n            st[\"best\"] = s\n        st[\"goals\"] = max(st[\"goals\"], ng)\n        st[\"last_improve\"] = t\n\n    stalled = (t - st[\"last_improve\"]) >= 25 and not all(at_goal)\n    base_trigger = (t == 0 or bool(state[\"off_plan\"]) or\n                    (bool(unplanned) and t - state[\"last_plan\"] >= state[\"retry\"]))\n    stall_trigger = (stalled and n <= 40 and\n                     t - state[\"last_plan\"] >= max(state[\"retry\"], 8))\n    if not (base_trigger or stall_trigger):\n        return None\n    base = {\"order\": order, \"keep\": False}\n\n    if state[\"time_used\"] > 0.75 or n > 40:\n        if not base_trigger:\n            return None\n        if unplanned and state[\"replans\"] % 2 == 1:\n            us = set(unplanned)\n            return {\"order\": unplanned + [a for a in order if a not in us], \"keep\": False}\n        return base\n\n    tb = view.toolbox\n    skey = tuple(poses)\n    cnt = MEM[\"seen\"].get(skey, 0)\n    MEM[\"seen\"][skey] = cnt + 1\n    rng = random.Random(t * 7919 + cnt * 104729 + n * 31 + state[\"replans\"] * 13)\n    age = st[\"age\"]\n\n    cands = []\n    seen_orders = set()\n\n    def add(o):\n        o = list(o)\n        tup = tuple(o)\n        if len(o) == n and tup not in seen_orders and len(set(o)) == n:\n            seen_orders.add(tup)\n            cands.append(o)\n\n    add(order)\n    if n <= 5:\n        for p in itertools.permutations(range(n)):\n            add(p)\n    else:\n        us = set(unplanned)\n        add(unplanned + [a for a in order if a not in us])\n        add(sorted(range(n), key=lambda a: (-age[a], order.index(a))))\n        add([a for a in order if not at_goal[a]] + [a for a in order if at_goal[a]])\n        add(sorted(range(n), key=lambda a: (at_goal[a], -dists[a])))\n        add(sorted(range(n), key=lambda a: (-view.agents[a][\"area\"], -dists[a])))\n        add(sorted(range(n), key=lambda a: dists[a]))\n        add(list(reversed(order)))\n        budget = max(4, min(16, 160 // max(1, n)))\n        if stalled:\n            budget += 4\n        tries = 0\n        while len(cands) < budget and tries < budget * 3:\n            tries += 1\n            o = list(range(n))\n            rng.shuffle(o)\n            add(o)\n        if cnt > 0 or stalled:\n            head = cands[:1]\n            rest = cands[1:]\n            rng.shuffle(rest)\n            cands = head + rest\n\n    tu = state[\"time_used\"]\n    if n <= 5:\n        cap = 6000 if tu < 0.3 else (4000 if tu < 0.55 else 2500)\n    elif n <= 8:\n        cap = 4000 if tu < 0.5 else 2500\n    else:\n        cap = 2500 if tu < 0.5 else 1500\n\n    pen = [2 * min(dists[i], 1000) + 20 + 12 * min(age[i], 20) for i in range(n)]\n    last_order = st[\"last_order\"]\n\n    def evaluate(o, bound):\n        table = tb.new_table()\n        fails = 0\n        cost = 0.0\n        fl = []\n        for i in o:\n            p = table.path(i, poses[i], cap=cap)\n            if p is None:\n                fails += 1\n                cost += pen[i]\n                fl.append(i)\n            else:\n                table.add_path(i, [tuple(q) for q in p])\n                cost += len(p) - 1\n            if bound is not None and (fails, cost) > bound:\n                return None\n        return fails, cost, fl\n\n    best = None\n    best_order = order\n    best_fl = []\n    ideal = sum(min(d, 1000) for d in dists)\n    try:\n        for o in cands:\n            bound = None if best is None else (best[0], best[1] + 25.0)\n            r = evaluate(o, bound)\n            if r is None:\n                continue\n            fails, cost, fl = r\n            score = cost\n            if stalled:\n                score += rng.random() * 6.0\n                if last_order is not None and tuple(o) == last_order:\n                    score += 15.0\n            sc = (fails, score)\n            if best is None or sc < best:\n                best = sc\n                best_order = o\n                best_fl = fl\n                if fails == 0 and cost <= ideal and not stalled:\n                    break\n    except ValueError:\n        return base\n\n    fs = set(best_fl)\n    for i in range(n):\n        if i in fs:\n            age[i] += 1\n        else:\n            age[i] = 0\n    st[\"last_order\"] = tuple(best_order)\n    return {\"order\": list(best_order), \"keep\": False}\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-S3-pp_pibt-r1",
+    "key": "45a308c6ede29482",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-S3-pp_pibt-r1:a3a1fd29": {
+   "family": "pp_pibt",
+   "sources": {
+    "pp_pibt.replan": "import random\n\nMEM = {}\n\n\ndef replan(view, state):\n    t = state[\"time\"]\n    n = view.n_agents\n    INF = view.INF\n    horder = list(state[\"order\"])\n    unplanned = list(state[\"unplanned\"])\n    off_plan = list(state[\"off_plan\"])\n    poses = [tuple(p) for p in state[\"poses\"]]\n    at_goal = list(state[\"at_goal\"])\n    tu = state[\"time_used\"]\n\n    ikey = (n, view.width, view.height, tuple(tuple(a[\"start\"]) for a in view.agents))\n    st = MEM.get(\"st\")\n    if st is None or st[\"key\"] != ikey or t < st[\"t\"]:\n        st = {\"key\": ikey, \"t\": t, \"order\": None, \"bd\": [None] * n,\n              \"lp\": [t] * n, \"seen\": {}, \"fails\": [0] * n}\n        MEM[\"st\"] = st\n    st[\"t\"] = t\n\n    dists = []\n    for i in range(n):\n        d = view.dist(i, poses[i])\n        dists.append(d if d < INF else 1000)\n    bd = st[\"bd\"]\n    lp = st[\"lp\"]\n    for i in range(n):\n        if at_goal[i] or bd[i] is None or dists[i] < bd[i]:\n            bd[i] = dists[i] if bd[i] is None else min(bd[i], dists[i])\n            lp[i] = t\n\n    if st[\"order\"] is None or len(st[\"order\"]) != n:\n        st[\"order\"] = sorted(range(n), key=lambda a: (-dists[a], a))\n    porder = list(st[\"order\"])\n\n    stuck = [a for a in range(n) if not at_goal[a] and t - lp[a] >= 30]\n    retry_due = bool(unplanned) and t - state[\"last_plan\"] >= state[\"retry\"]\n    stall_due = bool(stuck) and t - state[\"last_plan\"] >= max(10, state[\"retry\"])\n    if not (t == 0 or off_plan or retry_due or stall_due):\n        return None\n\n    for i in unplanned:\n        st[\"fails\"][i] += 1\n\n    def promote(o, i, target):\n        o = [a for a in o if a != i]\n        o.insert(target, i)\n        return o\n\n    # cheap regime: persistent order, promote unplanned / stuck without search\n    if tu > 0.75 or n > 40:\n        o = porder\n        for i in sorted(set(unplanned) | set(stuck), key=lambda a: -st[\"fails\"][a]):\n            pos = o.index(i)\n            o = promote(o, i, max(0, pos // 2))\n        st[\"order\"] = o\n        return {\"order\": list(o), \"keep\": False}\n\n    skey = tuple(poses)\n    cnt = st[\"seen\"].get(skey, 0)\n    st[\"seen\"][skey] = cnt + 1\n    rng = random.Random(t * 7919 + cnt * 104729 + n * 31 + state[\"replans\"] * 13)\n\n    # cycle / stagnation breaking on the persistent order\n    if stuck and (cnt >= 2 or stall_due):\n        s = sorted(stuck, key=lambda a: (lp[a], -dists[a]))\n        k = rng.randrange(len(s))\n        porder = promote(porder, s[k], 0)\n    if cnt >= 4:\n        a, b = rng.randrange(n), rng.randrange(n)\n        porder[a], porder[b] = porder[b], porder[a]\n\n    tb = view.toolbox\n    if n <= 5:\n        cap = 10000 if tu < 0.4 else 4000\n        iters = 8\n    elif n <= 12:\n        cap = 5000 if tu < 0.5 else 2500\n        iters = 6\n    else:\n        cap = 2500 if tu < 0.5 else 1200\n        iters = 4 if n <= 25 else 3\n    if tu > 0.55:\n        iters = max(2, iters // 2)\n\n    walk_cache = {}\n\n    def walk(i):\n        if i in walk_cache:\n            return walk_cache[i]\n        pose = poses[i]\n        d = view.dist(i, pose)\n        seq = [pose]\n        steps = 0\n        while 0 < d < INF and steps < 80:\n            steps += 1\n            nxt = None\n            for q in view.neighbours(i, pose):\n                q = tuple(q)\n                dq = view.dist(i, q)\n                if dq < d:\n                    nxt, d = q, dq\n                    break\n            if nxt is None:\n                break\n            pose = nxt\n            seq.append(pose)\n        walk_cache[i] = seq\n        return seq\n\n    def evaluate(o):\n        table = tb.new_table()\n        fails = 0\n        cost = 0\n        failed = []\n        for i in o:\n            p = table.path(i, poses[i], cap=cap)\n            if p is None:\n                fails += 1 + view.agents[i][\"area\"]\n                failed.append(i)\n                cost += 2 * dists[i] + 20\n            else:\n                table.add_path(i, [tuple(q) for q in p])\n                cost += len(p) - 1\n        return fails, cost, failed, table\n\n    def blockers(i, table):\n        res = set()\n        seq = walk(i)\n        for k, pose in enumerate(seq):\n            for (x, y) in view.cells(i, pose):\n                for tt in (k, k + 1):\n                    a = table.occupant(tt, x, y)\n                    if a is not None and a != i:\n                        res.add(a)\n        return res\n\n    best = None\n    best_order = porder\n    o = list(porder)\n    tried = set()\n    try:\n        for _ in range(iters):\n            tup = tuple(o)\n            if tup in tried:\n                break\n            tried.add(tup)\n            fails, cost, failed, table = evaluate(o)\n            sc = (fails, cost)\n            if best is None or sc < best:\n                best = sc\n                best_order = list(o)\n            if not failed:\n                break\n            new = list(o)\n            for i in failed:\n                pos = {a: k for k, a in enumerate(new)}\n                bl = [b for b in blockers(i, table) if pos[b] < pos[i]]\n                if bl:\n                    target = min(pos[b] for b in bl)\n                else:\n                    target = 0\n                new = promote(new, i, target)\n            o = new\n    except ValueError:\n        return {\"order\": horder, \"keep\": False}\n\n    out = list(best_order)\n    if len(out) != n or len(set(out)) != n:\n        return {\"order\": horder, \"keep\": False}\n    st[\"order\"] = out\n    return {\"order\": out, \"keep\": False}\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-S3-pp_pibt-r1",
+    "key": "a3a1fd299b26da1f",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-S3-pp_pibt-r1:8478173b": {
+   "family": "pp_pibt",
+   "sources": {
+    "pp_pibt.replan": "import itertools\nimport random\n\nMEM = {\"seen\": {}}\n\n\ndef replan(view, state):\n    n = view.n_agents\n    t = state[\"time\"]\n    if t == 0:\n        MEM.clear()\n        MEM[\"seen\"] = {}\n    tb = view.toolbox\n    poses = [tuple(p) for p in state[\"poses\"]]\n    at_goal = list(state[\"at_goal\"])\n    INF = view.INF\n    order = list(state[\"order\"])\n    unplanned = list(state[\"unplanned\"])\n    off = list(state[\"off_plan\"])\n    retry = state[\"retry\"]\n    tu = state[\"time_used\"]\n\n    dists = []\n    for i in range(n):\n        d = view.dist(i, poses[i])\n        dists.append(d if d < INF else 1000)\n    prog = sum(dists)\n\n    if \"best_prog\" not in MEM:\n        MEM[\"best_prog\"] = prog\n        MEM[\"best_t\"] = t\n    if prog < MEM[\"best_prog\"]:\n        MEM[\"best_prog\"] = prog\n        MEM[\"best_t\"] = t\n\n    stall_lim = max(15, 3 * retry)\n    stalled = (not all(at_goal)) and (t - MEM[\"best_t\"] > stall_lim)\n\n    trigger = (t == 0 or bool(off) or (bool(unplanned) and t - state[\"last_plan\"] >= retry)\n               or stalled)\n    if not trigger:\n        return None\n    if stalled:\n        MEM[\"best_t\"] = t\n        MEM[\"best_prog\"] = prog\n\n    base = {\"order\": order, \"keep\": False}\n    if tu > 0.8:\n        if unplanned and state[\"replans\"] % 2 == 1:\n            us = set(unplanned)\n            return {\"order\": unplanned + [a for a in order if a not in us], \"keep\": False}\n        return base\n\n    # cheap incremental repair for big instances\n    if n > 40 and t > 0 and not stalled and len(off) + len(unplanned) <= max(1, n // 4):\n        lst = []\n        s = set()\n        for a in off + unplanned:\n            if a not in s:\n                s.add(a)\n                lst.append(a)\n        if lst:\n            return {\"order\": lst, \"keep\": True}\n        return None\n\n    key = tuple(poses)\n    cnt = MEM[\"seen\"].get(key, 0)\n    MEM[\"seen\"][key] = cnt + 1\n    rng = random.Random(t * 7919 + cnt * 104729 + n * 31 + state[\"replans\"] * 13)\n\n    if n <= 5:\n        max_orders = 120 if n == 5 else 24\n    elif n <= 8:\n        max_orders = 12\n    elif n <= 20:\n        max_orders = 6\n    elif n <= 40:\n        max_orders = 4\n    else:\n        max_orders = 2\n    if tu > 0.4:\n        max_orders = max(2, max_orders // 3)\n    if n <= 8:\n        cap = 6000\n    elif n <= 20:\n        cap = 4000\n    else:\n        cap = 2500\n\n    cands = []\n    seen_orders = set()\n\n    def add(o):\n        o = list(o)\n        tup = tuple(o)\n        if len(o) == n and tup not in seen_orders:\n            seen_orders.add(tup)\n            cands.append(o)\n\n    perturb = stalled or cnt > 1\n    if not perturb:\n        add(order)\n        if \"best_order\" in MEM:\n            add(MEM[\"best_order\"])\n    us = set(unplanned)\n    if unplanned:\n        add(unplanned + [a for a in order if a not in us])\n    ids = list(range(n))\n    add(sorted(ids, key=lambda a: (at_goal[a], -dists[a], a)))\n    add([a for a in order if not at_goal[a]] + [a for a in order if at_goal[a]])\n    add(sorted(ids, key=lambda a: (-view.agents[a][\"area\"], -dists[a], a)))\n    add(sorted(ids, key=lambda a: (dists[a], a)))\n    add(list(reversed(order)))\n    if n <= 5:\n        for p in itertools.permutations(ids):\n            add(p)\n        if perturb:\n            rng.shuffle(cands)\n    else:\n        tries = 0\n        while len(cands) < max_orders + 4 and tries < max_orders * 4:\n            tries += 1\n            o = ids[:]\n            rng.shuffle(o)\n            add(o)\n        if perturb:\n            head = cands[:2]\n            rest = cands[2:]\n            rng.shuffle(rest)\n            cands = head + rest\n    if perturb:\n        cur_t = tuple(order)\n        cands = [c for c in cands if tuple(c) != cur_t] or cands\n    cands = cands[:max_orders]\n\n    def evaluate(o, best):\n        table = tb.new_table()\n        fails = 0\n        cost = 0\n        failed = []\n        for i in o:\n            p = table.path(i, poses[i], cap)\n            if p is None:\n                fails += 1\n                failed.append(i)\n                cost += 2 * min(dists[i], 1000) + 20\n            else:\n                table.add_path(i, [tuple(q) for q in p])\n                cost += len(p) - 1\n            if best is not None and (fails, cost) >= best:\n                return None, failed\n        return (fails, cost), failed\n\n    best = None\n    best_order = None\n    best_failed = []\n    lower = sum(dists)\n    try:\n        for o in cands:\n            r, fl = evaluate(o, best)\n            if r is not None and (best is None or r < best):\n                best, best_order, best_failed = r, o, fl\n                if best == (0, lower):\n                    break\n        # repair: move failed agents to the front\n        rep = 0\n        while best is not None and best[0] > 0 and rep < 3 and tu < 0.6:\n            rep += 1\n            fs = set(best_failed)\n            o = best_failed + [a for a in best_order if a not in fs]\n            if tuple(o) in seen_orders:\n                o2 = o[:]\n                k = len(best_failed)\n                tail = o2[k:]\n                rng.shuffle(tail)\n                o = o2[:k] + tail\n                if tuple(o) in seen_orders:\n                    break\n            seen_orders.add(tuple(o))\n            r, fl = evaluate(o, best)\n            if r is not None and r < best:\n                best, best_order, best_failed = r, o, fl\n            else:\n                break\n    except ValueError:\n        return base\n\n    if best_order is None:\n        best_order = cands[0] if cands else order\n    MEM[\"best_order\"] = list(best_order)\n    return {\"order\": list(best_order), \"keep\": False}\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-S3-pp_pibt-r1",
+    "key": "8478173b686f9117",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-S3-pp_pibt-r1:7ef53cb7": {
+   "family": "pp_pibt",
+   "sources": {
+    "pp_pibt.replan": "import itertools\nimport random\n\nMEM = {}\n\n\ndef replan(view, state):\n    t, n, INF = state[\"time\"], view.n_agents, view.INF\n    horder = list(state[\"order\"])\n    unplanned = list(state[\"unplanned\"])\n    poses = [tuple(p) for p in state[\"poses\"]]\n    at_goal = list(state[\"at_goal\"])\n    tu = state[\"time_used\"]\n\n    # ---- persistent per-run state ----\n    key = (n, view.width, view.height, tuple(tuple(a[\"start\"]) for a in view.agents))\n    st = MEM.get(\"st\")\n    if st is None or st[\"key\"] != key or t < st[\"t\"]:\n        st = {\"key\": key, \"t\": t, \"order\": None, \"bd\": [None] * n,\n              \"lp\": [t] * n, \"seen\": {}, \"fails\": [0] * n}\n        MEM[\"st\"] = st\n    st[\"t\"] = t\n\n    # ---- progress tracking: lp[i] = last time agent i got closer to its goal ----\n    dists = []\n    for i in range(n):\n        d = view.dist(i, poses[i])\n        dists.append(d if d < INF else 1000)\n    bd, lp = st[\"bd\"], st[\"lp\"]\n    for i in range(n):\n        if at_goal[i] or bd[i] is None or dists[i] < bd[i]:\n            bd[i] = dists[i] if bd[i] is None else min(bd[i], dists[i])\n            lp[i] = t\n    sumd = sum(dists)\n    if st[\"order\"] is None or len(st[\"order\"]) != n:\n        st[\"order\"] = sorted(range(n), key=lambda a: (-dists[a], a))\n    porder = list(st[\"order\"])\n\n    # ---- when to replan ----\n    stuck = [a for a in range(n) if not at_goal[a] and t - lp[a] >= 30]\n    since = t - state[\"last_plan\"]\n    retry_due = bool(unplanned) and since >= state[\"retry\"]\n    stall_due = bool(stuck) and since >= max(10, state[\"retry\"])\n    if not (t == 0 or state[\"off_plan\"] or retry_due or stall_due):\n        return None\n\n    base = {\"order\": horder, \"keep\": False}\n    for i in unplanned:\n        st[\"fails\"][i] += 1\n\n    def promote(o, i, target):\n        o = [a for a in o if a != i]\n        o.insert(target, i)\n        return o\n\n    # ---- cheap regime: just promote troubled agents halfway up ----\n    if tu > 0.75 or n > 40:\n        o = porder\n        for i in sorted(set(unplanned) | set(stuck), key=lambda a: -st[\"fails\"][a]):\n            o = promote(o, i, o.index(i) // 2)\n        st[\"order\"] = o\n        return {\"order\": list(o), \"keep\": False}\n\n    # ---- revisit detection and diversification ----\n    skey = tuple(poses)\n    cnt = st[\"seen\"].get(skey, 0)\n    st[\"seen\"][skey] = cnt + 1\n    rng = random.Random(t * 7919 + cnt * 104729 + n * 31 + state[\"replans\"] * 13 + sumd)\n    if stuck and (cnt >= 2 or stall_due):\n        s = sorted(stuck, key=lambda a: (lp[a], -dists[a]))\n        porder = promote(porder, s[rng.randrange(len(s))], 0)\n    if cnt >= 4 and n >= 2:\n        a, b = rng.randrange(n), rng.randrange(n)\n        porder[a], porder[b] = porder[b], porder[a]\n\n    # ---- candidate orders ----\n    cands, seen_orders = [], set()\n\n    def add(o):\n        o = list(o)\n        tup = tuple(o)\n        if len(o) == n and len(set(o)) == n and tup not in seen_orders:\n            seen_orders.add(tup)\n            cands.append(o)\n\n    add(porder)\n    add(horder)\n    us = set(unplanned) | set(stuck)\n    if us:\n        add([a for a in porder if a in us] + [a for a in porder if a not in us])\n    if n <= 5:\n        for p in itertools.permutations(range(n)):\n            add(p)\n    else:\n        add([a for a in porder if not at_goal[a]] + [a for a in porder if at_goal[a]])\n        add(sorted(range(n), key=lambda a: (-view.agents[a][\"area\"], -dists[a])))\n        add(sorted(range(n), key=lambda a: (at_goal[a], -dists[a])))\n        budget = max(4, min(12, 120 // max(1, n)))\n        if tu > 0.5:\n            budget = max(3, budget // 2)\n        tries = 0\n        while len(cands) < budget and tries < budget * 3:\n            tries += 1\n            o = list(range(n))\n            rng.shuffle(o)\n            add(o)\n    if cnt > 0 or stuck:\n        rest = cands[1:]\n        rng.shuffle(rest)\n        cands = cands[:1] + rest\n\n    # ---- scoring ----\n    tb = view.toolbox\n    cap1 = (6000 if tu < 0.4 else 3000) if n <= 8 else (2500 if tu < 0.4 else 1200)\n    cap2 = 20000 if n <= 8 else 8000\n    riters = 4 if n <= 12 else (3 if n <= 25 else 2)\n    if tu > 0.55:\n        riters = max(1, riters // 2)\n\n    def weight(i):\n        w = 1 + view.agents[i][\"area\"]\n        return max(1, w // 2) if at_goal[i] else w\n\n    def evaluate(o, best, cap):\n        \"\"\"Return ((failed weight, cost), failed, table) or None if worse than best.\"\"\"\n        table = tb.new_table()\n        fw = cost = 0\n        failed = []\n        for i in o:\n            p = table.path(i, poses[i], cap=cap)\n            if p is None:\n                fw += weight(i)\n                failed.append(i)\n                cost += 2 * dists[i] + 20\n            else:\n                table.add_path(i, [tuple(q) for q in p])\n                cost += len(p) - 1\n            if best is not None and (fw, cost) > best:\n                return None\n        return ((fw, cost), failed, table)\n\n    walk_cache = {}\n\n    def walk(i):\n        if i not in walk_cache:\n            pose = poses[i]\n            d = view.dist(i, pose)\n            seq, steps = [pose], 0\n            while 0 < d < INF and steps < 80:\n                steps += 1\n                nxt = None\n                for q in view.neighbours(i, pose):\n                    q = tuple(q)\n                    dq = view.dist(i, q)\n                    if dq < d:\n                        nxt, d = q, dq\n                        break\n                if nxt is None:\n                    break\n                pose = nxt\n                seq.append(pose)\n            walk_cache[i] = seq\n        return walk_cache[i]\n\n    def blockers(i, table):\n        res = set()\n        for k, pose in enumerate(walk(i)):\n            for (x, y) in view.cells(i, pose):\n                for tt in (k, k + 1):\n                    a = table.occupant(tt, x, y)\n                    if a is not None and a != i:\n                        res.add(a)\n        return res\n\n    results = {}  # order tuple -> score\n    best, best_order, best_res = None, porder, None\n    ideal = (0, sumd)\n    try:\n        for o in cands:\n            r = evaluate(o, best, cap1)\n            if r is None:\n                continue\n            results[tuple(o)] = r[0]\n            if best is None or r[0] < best:\n                best, best_order, best_res = r[0], o, r\n                if best == ideal and cnt == 0 and not stuck:\n                    break\n\n        # repair: lift each failed agent above the earliest agent blocking its route\n        if best is not None and best[0] > 0:\n            cur, r = list(best_order), best_res\n            for _ in range(riters):\n                failed, table = r[1], r[2]\n                if not failed:\n                    break\n                new = list(cur)\n                for i in failed:\n                    pos = {a: k for k, a in enumerate(new)}\n                    bl = [b for b in blockers(i, table) if pos[b] < pos[i]]\n                    new = promote(new, i, min(pos[b] for b in bl) if bl else 0)\n                tup = tuple(new)\n                if tup in results:\n                    break\n                cur = new\n                r = evaluate(cur, None, cap1)\n                results[tup] = r[0]\n                if r[0] < best:\n                    best, best_order, best_res = r[0], list(cur), r\n                if best[0] == 0:\n                    break\n\n        # escalate the search cap on the most promising orders\n        if best is not None and best[0] > 0 and tu < 0.55:\n            to_check = [list(k) for k, _ in sorted(results.items(), key=lambda kv: kv[1])[:2]]\n            if tuple(best_order) not in set(tuple(x) for x in to_check):\n                to_check.insert(0, list(best_order))\n            for o in to_check[:3]:\n                sc = evaluate(o, None, cap2)[0]\n                tup = tuple(o)\n                if tup not in results or sc < results[tup]:\n                    results[tup] = sc\n                if sc < best:\n                    best, best_order = sc, o\n                if best[0] == 0:\n                    break\n    except ValueError:\n        return base\n\n    if best is None:\n        return base\n\n    # when revisiting states or stuck, pick randomly among near-best orders\n    if (cnt >= 2 or stuck) and len(results) > 1:\n        slack = 4 + 2 * min(cnt, 10)\n        pool = [list(k) for k, v in results.items()\n                if v[0] <= best[0] and v[1] <= best[1] + slack]\n        if len(pool) <= 1 or (cnt >= 5 and rng.random() < 0.5):\n            pool = [list(k) for k, v in results.items() if v[0] <= best[0] + 2]\n        if pool:\n            pool.sort()\n            best_order = pool[rng.randrange(len(pool))]\n\n    out = list(best_order)\n    if len(out) != n or len(set(out)) != n:\n        return base\n    st[\"order\"] = out\n    return {\"order\": out, \"keep\": False}\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-S3-pp_pibt-r1",
+    "key": "7ef53cb758f4df1f",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-S3-pp_pibt-r1:0286e84c": {
+   "family": "pp_pibt",
+   "sources": {
+    "pp_pibt.replan": "import itertools\nimport random\n\nMEM = {\"seen\": {}}\n\n\ndef replan(view, state):\n    t = state[\"time\"]\n    n = view.n_agents\n    INF = view.INF\n    order = list(state[\"order\"])\n    unplanned = list(state[\"unplanned\"])\n    off_plan = list(state[\"off_plan\"])\n    poses = [tuple(p) for p in state[\"poses\"]]\n    at_goal = list(state[\"at_goal\"])\n    tu = state[\"time_used\"]\n\n    ikey = (n, view.width, view.height,\n            tuple(tuple(a[\"start\"]) for a in view.agents))\n    st = MEM.get(\"st\")\n    if st is None or st[\"key\"] != ikey or t < st[\"t\"]:\n        st = {\"key\": ikey, \"t\": t, \"best\": None, \"last_improve\": t,\n              \"age\": [0] * n, \"last_order\": None, \"goals\": 0,\n              \"last_full\": 0, \"fails\": [0] * n, \"big_stall_at\": -1000,\n              \"bd\": [None] * n, \"lp\": [t] * n, \"static\": None,\n              \"gcells\": None}\n        MEM[\"st\"] = st\n        MEM[\"seen\"] = {}\n    st[\"t\"] = t\n\n    dists = []\n    for i in range(n):\n        d = view.dist(i, poses[i])\n        dists.append(d if d < INF else 1000)\n    bd = st[\"bd\"]\n    lp = st[\"lp\"]\n    for i in range(n):\n        if at_goal[i] or bd[i] is None or dists[i] < bd[i]:\n            bd[i] = dists[i] if bd[i] is None else min(bd[i], dists[i])\n            lp[i] = t\n\n    def walk(i, pose, maxsteps):\n        cells = set()\n        d = view.dist(i, pose)\n        if d >= INF:\n            return cells, pose, False\n        for c in view.cells(i, pose):\n            cells.add(tuple(c))\n        steps = 0\n        while d > 0 and steps < maxsteps:\n            steps += 1\n            nxt = None\n            for q in view.neighbours(i, pose):\n                q = tuple(q)\n                dq = view.dist(i, q)\n                if dq < d:\n                    nxt = q\n                    d = dq\n                    break\n            if nxt is None:\n                break\n            pose = nxt\n            for c in view.cells(i, pose):\n                cells.add(tuple(c))\n        return cells, pose, d == 0\n\n    def dep_order(paths, gcs):\n        pred = [set() for _ in range(n)]\n        for i in range(n):\n            gi = gcs[i]\n            if not gi:\n                continue\n            for j in range(n):\n                if j != i and paths[j] and not gi.isdisjoint(paths[j]):\n                    pred[i].add(j)\n        remaining = set(range(n))\n        out = []\n        while remaining:\n            b = min(remaining, key=lambda a: (len(pred[a] & remaining),\n                                              at_goal[a], -dists[a], a))\n            out.append(b)\n            remaining.discard(b)\n        return out\n\n    if st[\"static\"] is None:\n        gcells = [set() for _ in range(n)]\n        spaths = [set() for _ in range(n)]\n        budget = 30000\n        for i in range(n):\n            ms = min(dists[i] + 2, 400, max(0, budget))\n            cells, endp, ok = walk(i, poses[i], ms)\n            budget -= ms\n            spaths[i] = cells if not at_goal[i] else set()\n            if at_goal[i]:\n                gcells[i] = set(tuple(c) for c in view.cells(i, poses[i]))\n            elif ok:\n                gcells[i] = set(tuple(c) for c in view.cells(i, endp))\n        st[\"gcells\"] = gcells\n        st[\"static\"] = dep_order(spaths, gcells)\n    gcells = st[\"gcells\"]\n\n    s = sum(dists)\n    ng = sum(1 for g in at_goal if g)\n    if st[\"best\"] is None or s < st[\"best\"] or ng > st[\"goals\"]:\n        if st[\"best\"] is None or s < st[\"best\"]:\n            st[\"best\"] = s\n        st[\"goals\"] = max(st[\"goals\"], ng)\n        st[\"last_improve\"] = t\n\n    for i in unplanned:\n        st[\"fails\"][i] += 1\n\n    stalled = (t - st[\"last_improve\"]) >= 25 and not all(at_goal)\n    retry_due = bool(unplanned) and t - state[\"last_plan\"] >= state[\"retry\"]\n    base_trigger = (t == 0 or bool(off_plan) or retry_due)\n    oidx = {a: k for k, a in enumerate(order)}\n    stuck = sorted([a for a in range(n) if not at_goal[a] and t - lp[a] >= 20],\n                   key=lambda a: (lp[a], -dists[a]))\n\n    # ---------- large / late regime: cheap repairs ----------\n    if tu > 0.75 or n > 40:\n        big_stall = (stalled and t - st[\"big_stall_at\"] >= 30 and tu < 0.9)\n        if not (base_trigger or big_stall):\n            return None\n        if big_stall:\n            st[\"big_stall_at\"] = t\n            st[\"last_full\"] = t\n            fl = st[\"fails\"]\n            front = sorted(stuck, key=lambda a: (-fl[a], lp[a]))\n            fs = set(front)\n            return {\"order\": front + [a for a in st[\"static\"] if a not in fs],\n                    \"keep\": False}\n        if t == 0:\n            st[\"last_full\"] = t\n            return {\"order\": list(st[\"static\"]), \"keep\": False}\n        small = len(off_plan) <= max(3, n // 8)\n        if (not unplanned) and off_plan and small and t - st[\"last_full\"] < 20:\n            us = sorted(off_plan, key=lambda a: oidx[a])\n            return {\"order\": us, \"keep\": True}\n        st[\"last_full\"] = t\n        if unplanned and state[\"replans\"] % 2 == 1:\n            fl = st[\"fails\"]\n            uo = sorted(unplanned, key=lambda a: (-fl[a], oidx[a]))\n            us = set(uo)\n            return {\"order\": uo + [a for a in order if a not in us], \"keep\": False}\n        return {\"order\": order, \"keep\": False}\n\n    stall_trigger = stalled and t - state[\"last_plan\"] >= max(state[\"retry\"], 8)\n    if not (base_trigger or stall_trigger):\n        return None\n\n    if (n > 6 and t > 0 and not unplanned and off_plan and not stall_trigger\n            and len(off_plan) <= max(2, n // 6) and t - st[\"last_full\"] < 12\n            and not stuck):\n        us = sorted(off_plan, key=lambda a: oidx[a])\n        return {\"order\": us, \"keep\": True}\n\n    base = {\"order\": order, \"keep\": False}\n    st[\"last_full\"] = t\n\n    tb = view.toolbox\n    skey = tuple(poses)\n    cnt = MEM[\"seen\"].get(skey, 0)\n    MEM[\"seen\"][skey] = cnt + 1\n    rng = random.Random(t * 7919 + cnt * 104729 + n * 31 + state[\"replans\"] * 13)\n    age = st[\"age\"]\n\n    dpaths = [set() for _ in range(n)]\n    gcs = [set() for _ in range(n)]\n    for i in range(n):\n        if at_goal[i]:\n            gcs[i] = set(tuple(c) for c in view.cells(i, poses[i]))\n        else:\n            gcs[i] = gcells[i]\n            cells, _, _ = walk(i, poses[i], min(dists[i] + 2, 300))\n            dpaths[i] = cells\n    dorder = dep_order(dpaths, gcs)\n\n    cands = []\n    seen_orders = set()\n\n    def add(o):\n        o = list(o)\n        tup = tuple(o)\n        if len(o) == n and tup not in seen_orders and len(set(o)) == n:\n            seen_orders.add(tup)\n            cands.append(o)\n            return True\n        return False\n\n    last_order = st[\"last_order\"]\n    add(order)\n    add(dorder)\n    if last_order is not None:\n        add(last_order)\n    if stuck:\n        ss = set(stuck)\n        add(stuck + [a for a in dorder if a not in ss])\n    add(st[\"static\"])\n    if n <= 4:\n        for p in itertools.permutations(range(n)):\n            add(p)\n    else:\n        us = set(unplanned)\n        add(unplanned + [a for a in dorder if a not in us])\n        add(sorted(range(n), key=lambda a: (-age[a], oidx[a])))\n        add([a for a in order if not at_goal[a]] + [a for a in order if at_goal[a]])\n        add(sorted(range(n), key=lambda a: (at_goal[a], -dists[a])))\n        add(sorted(range(n), key=lambda a: (-view.agents[a][\"area\"], -dists[a])))\n        add(sorted(range(n), key=lambda a: dists[a]))\n        add(list(reversed(order)))\n        budget = max(6, min(16, 160 // max(1, n)))\n        if n <= 5:\n            budget = 30\n        if stalled:\n            budget += 4\n        if tu > 0.5:\n            budget = max(6, budget // 2)\n        tries = 0\n        while len(cands) < budget and tries < budget * 3:\n            tries += 1\n            o = list(range(n))\n            rng.shuffle(o)\n            add(o)\n    if cnt > 0 or stalled:\n        head = cands[:2]\n        rest = cands[2:]\n        rng.shuffle(rest)\n        cands = head + rest\n\n    if n <= 5:\n        cap = 10000 if tu < 0.3 else (6000 if tu < 0.55 else 3000)\n    elif n <= 8:\n        cap = 5000 if tu < 0.5 else 2500\n    else:\n        cap = 2500 if tu < 0.5 else 1500\n\n    pen = [2 * min(dists[i], 1000) + 20 + 12 * min(age[i], 20) for i in range(n)]\n\n    def evaluate(o, bound):\n        table = tb.new_table()\n        fails = 0\n        cost = 0.0\n        fl = []\n        for i in o:\n            p = table.path(i, poses[i], cap=cap)\n            if p is None:\n                fails += 1\n                cost += pen[i]\n                fl.append(i)\n            else:\n                table.add_path(i, [tuple(q) for q in p])\n                cost += len(p) - 1\n            if bound is not None and (fails, cost) > bound:\n                return None\n        return fails, cost, fl\n\n    best = None\n    best_order = order\n    best_fl = []\n    ideal = sum(dists)\n\n    def consider(o):\n        nonlocal best, best_order, best_fl\n        bound = None if best is None else (best[0], best[1] + 25.0)\n        r = evaluate(o, bound)\n        if r is None:\n            return False\n        fails, cost, fl = r\n        score = cost\n        tup = tuple(o)\n        if stalled:\n            score += rng.random() * 6.0\n            if last_order is not None and tup == last_order:\n                score += 15.0\n        elif last_order is not None and tup == last_order:\n            score -= 3.0\n        sc = (fails, score)\n        if best is None or sc < best:\n            best = sc\n            best_order = o\n            best_fl = fl\n            return fails == 0 and cost <= ideal and not stalled\n        return False\n\n    try:\n        done = False\n        for o in cands:\n            if consider(o):\n                done = True\n                break\n        # failed-agents-first repair rounds\n        extra = 0 if done else (3 if tu < 0.5 else (1 if tu < 0.7 else 0))\n        while extra > 0 and best is not None and best[0] > 0:\n            extra -= 1\n            fset = set(best_fl)\n            no = list(best_fl) + [a for a in best_order if a not in fset]\n            if not add(no):\n                no = list(reversed(best_fl)) + [a for a in best_order if a not in fset]\n                if not add(no):\n                    break\n            if consider(no):\n                break\n    except ValueError:\n        return base\n\n    fs = set(best_fl)\n    for i in range(n):\n        if i in fs:\n            age[i] += 1\n        else:\n            age[i] = 0\n    st[\"last_order\"] = tuple(best_order)\n    return {\"order\": list(best_order), \"keep\": False}\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-S3-pp_pibt-r1",
+    "key": "0286e84c4522e83c",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-S3-pp_pibt-r1:01bbc824": {
+   "family": "pp_pibt",
+   "sources": {
+    "pp_pibt.replan": "import itertools\nimport random\n\nMEM = {}\n\n\ndef replan(view, state):\n    t = state[\"time\"]\n    n = view.n_agents\n    INF = view.INF\n    horder = list(state[\"order\"])\n    unplanned = list(state[\"unplanned\"])\n    off_plan = list(state[\"off_plan\"])\n    poses = [tuple(p) for p in state[\"poses\"]]\n    at_goal = list(state[\"at_goal\"])\n    tu = state[\"time_used\"]\n\n    ikey = (n, view.width, view.height, tuple(tuple(a[\"start\"]) for a in view.agents))\n    st = MEM.get(\"st\")\n    if st is None or st[\"key\"] != ikey or t < st[\"t\"]:\n        st = {\"key\": ikey, \"t\": t, \"order\": None, \"bd\": [None] * n,\n              \"lp\": [t] * n, \"seen\": {}, \"fails\": [0] * n}\n        MEM[\"st\"] = st\n    st[\"t\"] = t\n\n    dists = []\n    for i in range(n):\n        d = view.dist(i, poses[i])\n        dists.append(d if d < INF else 1000)\n    bd = st[\"bd\"]\n    lp = st[\"lp\"]\n    for i in range(n):\n        if at_goal[i] or bd[i] is None or dists[i] < bd[i]:\n            bd[i] = dists[i] if bd[i] is None else min(bd[i], dists[i])\n            lp[i] = t\n    sumd = sum(dists)\n\n    if st[\"order\"] is None or len(st[\"order\"]) != n:\n        st[\"order\"] = sorted(range(n), key=lambda a: (-dists[a], a))\n    porder = list(st[\"order\"])\n\n    stuck = [a for a in range(n) if not at_goal[a] and t - lp[a] >= 30]\n    retry_due = bool(unplanned) and t - state[\"last_plan\"] >= state[\"retry\"]\n    stall_due = bool(stuck) and t - state[\"last_plan\"] >= max(10, state[\"retry\"])\n    if not (t == 0 or off_plan or retry_due or stall_due):\n        return None\n\n    base = {\"order\": horder, \"keep\": False}\n    for i in unplanned:\n        st[\"fails\"][i] += 1\n\n    def promote(o, i, target):\n        o = [a for a in o if a != i]\n        o.insert(target, i)\n        return o\n\n    # cheap regime\n    if tu > 0.75 or n > 40:\n        o = porder\n        for i in sorted(set(unplanned) | set(stuck), key=lambda a: -st[\"fails\"][a]):\n            pos = o.index(i)\n            o = promote(o, i, max(0, pos // 2))\n        st[\"order\"] = o\n        return {\"order\": list(o), \"keep\": False}\n\n    skey = tuple(poses)\n    cnt = st[\"seen\"].get(skey, 0)\n    st[\"seen\"][skey] = cnt + 1\n    rng = random.Random(t * 7919 + cnt * 104729 + n * 31 + state[\"replans\"] * 13 + sumd)\n\n    if stuck and (cnt >= 2 or stall_due):\n        s = sorted(stuck, key=lambda a: (lp[a], -dists[a]))\n        porder = promote(porder, s[rng.randrange(len(s))], 0)\n    if cnt >= 4 and n >= 2:\n        a, b = rng.randrange(n), rng.randrange(n)\n        porder[a], porder[b] = porder[b], porder[a]\n\n    def weight(i):\n        w = 1 + view.agents[i][\"area\"]\n        if at_goal[i]:\n            w = max(1, w // 2)\n        return w\n\n    cands = []\n    seen_orders = set()\n\n    def add(o):\n        o = list(o)\n        tup = tuple(o)\n        if len(o) == n and len(set(o)) == n and tup not in seen_orders:\n            seen_orders.add(tup)\n            cands.append(o)\n\n    add(porder)\n    add(horder)\n    us = set(unplanned) | set(stuck)\n    if us:\n        add([a for a in porder if a in us] + [a for a in porder if a not in us])\n    if n <= 5:\n        for p in itertools.permutations(range(n)):\n            add(p)\n    else:\n        add([a for a in porder if not at_goal[a]] + [a for a in porder if at_goal[a]])\n        add(sorted(range(n), key=lambda a: (-view.agents[a][\"area\"], -dists[a])))\n        add(sorted(range(n), key=lambda a: (at_goal[a], -dists[a])))\n        budget = max(4, min(12, 120 // max(1, n)))\n        if tu > 0.5:\n            budget = max(3, budget // 2)\n        tries = 0\n        while len(cands) < budget and tries < budget * 3:\n            tries += 1\n            o = list(range(n))\n            rng.shuffle(o)\n            add(o)\n    if cnt > 0 or stuck:\n        head = cands[:1]\n        rest = cands[1:]\n        rng.shuffle(rest)\n        cands = head + rest\n\n    tb = view.toolbox\n    if n <= 8:\n        cap1 = 6000 if tu < 0.4 else 3000\n    else:\n        cap1 = 2500 if tu < 0.4 else 1200\n    cap2 = 20000 if n <= 8 else 8000\n    riters = 4 if n <= 12 else (3 if n <= 25 else 2)\n    if tu > 0.55:\n        riters = max(1, riters // 2)\n\n    def evaluate(o, best, cap):\n        table = tb.new_table()\n        fw = 0\n        cost = 0\n        failed = []\n        for i in o:\n            p = table.path(i, poses[i], cap=cap)\n            if p is None:\n                fw += weight(i)\n                failed.append(i)\n                cost += 2 * dists[i] + 20\n            else:\n                table.add_path(i, [tuple(q) for q in p])\n                cost += len(p) - 1\n            if best is not None and (fw, cost) > best:\n                return None\n        return (fw, cost, failed, table)\n\n    walk_cache = {}\n\n    def walk(i):\n        if i in walk_cache:\n            return walk_cache[i]\n        pose = poses[i]\n        d = view.dist(i, pose)\n        seq = [pose]\n        steps = 0\n        while 0 < d < INF and steps < 80:\n            steps += 1\n            nxt = None\n            for q in view.neighbours(i, pose):\n                q = tuple(q)\n                dq = view.dist(i, q)\n                if dq < d:\n                    nxt, d = q, dq\n                    break\n            if nxt is None:\n                break\n            pose = nxt\n            seq.append(pose)\n        walk_cache[i] = seq\n        return seq\n\n    def blockers(i, table):\n        res = set()\n        for k, pose in enumerate(walk(i)):\n            for (x, y) in view.cells(i, pose):\n                for tt in (k, k + 1):\n                    a = table.occupant(tt, x, y)\n                    if a is not None and a != i:\n                        res.add(a)\n        return res\n\n    results = {}\n    best = None\n    best_order = porder\n    best_res = None\n    ideal = (0, sumd)\n    try:\n        for o in cands:\n            r = evaluate(o, best, cap1)\n            if r is None:\n                continue\n            sc = (r[0], r[1])\n            results[tuple(o)] = (sc, r[2])\n            if best is None or sc < best:\n                best = sc\n                best_order = o\n                best_res = r\n                if best == ideal and cnt == 0 and not stuck:\n                    break\n\n        # blocker-guided repair (priority inheritance)\n        if best is not None and best[0] > 0 and best_res is not None:\n            cur = list(best_order)\n            r = best_res\n            for _ in range(riters):\n                failed, table = r[2], r[3]\n                if not failed:\n                    break\n                new = list(cur)\n                for i in failed:\n                    pos = {a: k for k, a in enumerate(new)}\n                    bl = [b for b in blockers(i, table) if pos[b] < pos[i]]\n                    target = min(pos[b] for b in bl) if bl else 0\n                    new = promote(new, i, target)\n                tup = tuple(new)\n                if tup in results:\n                    break\n                cur = new\n                r = evaluate(cur, None, cap1)\n                sc = (r[0], r[1])\n                results[tup] = (sc, r[2])\n                if sc < best:\n                    best = sc\n                    best_order = list(cur)\n                    best_res = r\n                if best[0] == 0:\n                    break\n\n        # escalate cap on the most promising orders\n        if best is not None and best[0] > 0 and tu < 0.55:\n            ranked = sorted(results.items(), key=lambda kv: kv[1][0])[:2]\n            to_check = [list(k) for k, _ in ranked]\n            if tuple(best_order) not in set(tuple(x) for x in to_check):\n                to_check.insert(0, list(best_order))\n            for o in to_check[:3]:\n                r = evaluate(o, None, cap2)\n                sc = (r[0], r[1])\n                tup = tuple(o)\n                old = results.get(tup)\n                if old is None or sc < old[0]:\n                    results[tup] = (sc, r[2])\n                if sc < best:\n                    best = sc\n                    best_order = o\n                if best[0] == 0:\n                    break\n    except ValueError:\n        return base\n\n    if best is None:\n        return base\n\n    if (cnt >= 2 or stuck) and len(results) > 1:\n        slack = 4 + 2 * min(cnt, 10)\n        pool = [list(k) for k, v in results.items()\n                if v[0][0] <= best[0] and v[0][1] <= best[1] + slack]\n        if len(pool) <= 1 or (cnt >= 5 and rng.random() < 0.5):\n            pool = [list(k) for k, v in results.items() if v[0][0] <= best[0] + 2]\n        if pool:\n            pool.sort()\n            best_order = pool[rng.randrange(len(pool))]\n\n    out = list(best_order)\n    if len(out) != n or len(set(out)) != n:\n        return base\n    st[\"order\"] = out\n    return {\"order\": out, \"keep\": False}\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-S3-pp_pibt-r1",
+    "key": "01bbc824a9354086",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-S3-pp_pibt-r1:ab2c0ccf": {
+   "family": "pp_pibt",
+   "sources": {
+    "pp_pibt.replan": "import itertools\nimport random\n\nMEM = {\"seen\": {}}\n\n\ndef replan(view, state):\n    t = state[\"time\"]\n    n = view.n_agents\n    INF = view.INF\n    order = list(state[\"order\"])\n    unplanned = list(state[\"unplanned\"])\n    off_plan = list(state[\"off_plan\"])\n    poses = [tuple(p) for p in state[\"poses\"]]\n    at_goal = list(state[\"at_goal\"])\n    tu = state[\"time_used\"]\n\n    ikey = (n, view.width, view.height,\n            tuple(tuple(a[\"start\"]) for a in view.agents))\n    st = MEM.get(\"st\")\n    if st is None or st[\"key\"] != ikey or t < st[\"t\"]:\n        st = {\"key\": ikey, \"t\": t, \"best\": None, \"last_improve\": t,\n              \"age\": [0] * n, \"last_order\": None, \"goals\": 0,\n              \"last_full\": 0, \"fails\": [0] * n, \"big_stall_at\": -1000,\n              \"porder\": None, \"bd\": [None] * n, \"lp\": [t] * n}\n        MEM[\"st\"] = st\n        MEM[\"seen\"] = {}\n    st[\"t\"] = t\n\n    dists = []\n    for i in range(n):\n        d = view.dist(i, poses[i])\n        dists.append(d if d < INF else 1000)\n    s = sum(dists)\n    ng = sum(1 for g in at_goal if g)\n    if st[\"best\"] is None or s < st[\"best\"] or ng > st[\"goals\"]:\n        if st[\"best\"] is None or s < st[\"best\"]:\n            st[\"best\"] = s\n        st[\"goals\"] = max(st[\"goals\"], ng)\n        st[\"last_improve\"] = t\n\n    bd = st[\"bd\"]\n    lp = st[\"lp\"]\n    for i in range(n):\n        if at_goal[i] or bd[i] is None or dists[i] < bd[i]:\n            bd[i] = dists[i] if bd[i] is None else min(bd[i], dists[i])\n            lp[i] = t\n\n    fl_cnt = st[\"fails\"]\n    us_set = set(unplanned)\n    for i in range(n):\n        if i in us_set:\n            fl_cnt[i] += 1\n        else:\n            fl_cnt[i] = 0 if fl_cnt[i] < 0 else fl_cnt[i]\n\n    stalled = (t - st[\"last_improve\"]) >= 25 and not all(at_goal)\n    stuck = [a for a in range(n) if not at_goal[a] and t - lp[a] >= 30]\n    retry_due = bool(unplanned) and t - state[\"last_plan\"] >= state[\"retry\"]\n    base_trigger = (t == 0 or bool(off_plan) or retry_due)\n\n    def promote(o, i, target):\n        o = [a for a in o if a != i]\n        o.insert(target, i)\n        return o\n\n    # ---------- large / late regime: cheap repairs ----------\n    if tu > 0.75 or n > 40:\n        big_stall = (stalled and t - st[\"big_stall_at\"] >= 30 and tu < 0.9)\n        if not (base_trigger or big_stall):\n            return None\n        if big_stall:\n            st[\"big_stall_at\"] = t\n            st[\"last_full\"] = t\n            front = sorted([a for a in range(n) if not at_goal[a]],\n                           key=lambda a: (-fl_cnt[a], -dists[a]))\n            fs = set(front)\n            return {\"order\": front + [a for a in order if a not in fs], \"keep\": False}\n        if t == 0:\n            st[\"last_full\"] = t\n            return {\"order\": order, \"keep\": False}\n        pos_in = {a: k for k, a in enumerate(order)}\n        recent = t - st[\"last_full\"] < 20\n        small_off = len(off_plan) <= max(3, n // 8)\n        if (not unplanned) and off_plan and small_off and recent:\n            us = sorted(off_plan, key=lambda a: pos_in[a])\n            return {\"order\": us, \"keep\": True}\n        # Parent 1 style incremental repair including unplanned agents\n        if (unplanned and recent and len(off_plan) + len(unplanned) <= max(3, n // 8)\n                and all(fl_cnt[a] < 40 for a in unplanned)):\n            lst = sorted(off_plan, key=lambda a: pos_in[a])\n            ls = set(lst)\n            for a in sorted(unplanned, key=lambda a: (-fl_cnt[a], pos_in[a])):\n                if a not in ls:\n                    ls.add(a)\n                    lst.append(a)\n            if lst:\n                return {\"order\": lst, \"keep\": True}\n        st[\"last_full\"] = t\n        if unplanned and state[\"replans\"] % 2 == 1:\n            uo = sorted(unplanned, key=lambda a: (-fl_cnt[a], pos_in[a]))\n            us = set(uo)\n            return {\"order\": uo + [a for a in order if a not in us], \"keep\": False}\n        return {\"order\": order, \"keep\": False}\n\n    stall_trigger = (stalled or bool(stuck)) and t - state[\"last_plan\"] >= max(state[\"retry\"], 8)\n    if not (base_trigger or stall_trigger):\n        return None\n    base = {\"order\": order, \"keep\": False}\n    st[\"last_full\"] = t\n\n    tb = view.toolbox\n    skey = tuple(poses)\n    cnt = MEM[\"seen\"].get(skey, 0)\n    MEM[\"seen\"][skey] = cnt + 1\n    rng = random.Random(t * 7919 + cnt * 104729 + n * 31 + state[\"replans\"] * 13 + s)\n    age = st[\"age\"]\n\n    porder = st[\"porder\"]\n    if porder is None or len(porder) != n:\n        porder = sorted(range(n), key=lambda a: (-dists[a], a))\n    porder = list(porder)\n    if stuck and (cnt >= 2 or stall_trigger):\n        ss = sorted(stuck, key=lambda a: (lp[a], -dists[a]))\n        porder = promote(porder, ss[rng.randrange(len(ss))], 0)\n    if cnt >= 4 and n >= 2:\n        a, b = rng.randrange(n), rng.randrange(n)\n        porder[a], porder[b] = porder[b], porder[a]\n\n    cands = []\n    seen_orders = set()\n\n    def add(o):\n        o = list(o)\n        tup = tuple(o)\n        if len(o) == n and tup not in seen_orders and len(set(o)) == n:\n            seen_orders.add(tup)\n            cands.append(o)\n\n    add(order)\n    add(porder)\n    if n <= 5:\n        for p in itertools.permutations(range(n)):\n            add(p)\n        if cnt > 1:\n            head = cands[:2]\n            rest = cands[2:]\n            rng.shuffle(rest)\n            cands = head + rest\n    else:\n        us = set(unplanned) | set(stuck)\n        add([a for a in order if a in us] + [a for a in order if a not in us])\n        add([a for a in porder if a in us] + [a for a in porder if a not in us])\n        add(sorted(range(n), key=lambda a: (-age[a], order.index(a))))\n        add([a for a in order if not at_goal[a]] + [a for a in order if at_goal[a]])\n        add(sorted(range(n), key=lambda a: (at_goal[a], -dists[a])))\n        add(sorted(range(n), key=lambda a: (-view.agents[a][\"area\"], -dists[a])))\n        add(sorted(range(n), key=lambda a: dists[a]))\n        add(list(reversed(order)))\n        budget = max(4, min(16, 160 // max(1, n)))\n        if stalled or stuck:\n            budget += 4\n        if tu > 0.5:\n            budget = max(4, budget // 2)\n        tries = 0\n        while len(cands) < budget and tries < budget * 3:\n            tries += 1\n            o = list(range(n))\n            rng.shuffle(o)\n            add(o)\n        if cnt > 0 or stalled or stuck:\n            head = cands[:2]\n            rest = cands[2:]\n            rng.shuffle(rest)\n            cands = head + rest\n\n    # Parent 1: on a repeatedly seen state, avoid replaying the current order\n    if cnt > 1:\n        cur_t = tuple(order)\n        filtered = [c for c in cands if tuple(c) != cur_t]\n        if filtered:\n            cands = filtered\n\n    if n <= 5:\n        cap = 6000 if tu < 0.3 else (4000 if tu < 0.55 else 2500)\n    elif n <= 8:\n        cap = 4000 if tu < 0.5 else 2500\n    else:\n        cap = 2500 if tu < 0.5 else 1500\n    cap2 = 20000 if n <= 8 else 8000\n    riters = 4 if n <= 12 else (3 if n <= 25 else 2)\n    if tu > 0.55:\n        riters = max(1, riters // 2)\n\n    pen = [2 * min(dists[i], 1000) + 20 + 12 * min(age[i], 20) for i in range(n)]\n    wt = []\n    for i in range(n):\n        w = 1 + view.agents[i][\"area\"]\n        if at_goal[i]:\n            w = max(1, w // 2)\n        wt.append(w)\n    last_order = st[\"last_order\"]\n\n    def evaluate(o, bound, cp):\n        table = tb.new_table()\n        fw = 0\n        cost = 0.0\n        fl = []\n        for i in o:\n            p = table.path(i, poses[i], cap=cp)\n            if p is None:\n                fw += wt[i]\n                cost += pen[i]\n                fl.append(i)\n            else:\n                table.add_path(i, [tuple(q) for q in p])\n                cost += len(p) - 1\n            if bound is not None and (fw, cost) > bound:\n                return None\n        return fw, cost, fl, table\n\n    walk_cache = {}\n\n    def walk(i):\n        if i in walk_cache:\n            return walk_cache[i]\n        pose = poses[i]\n        d = view.dist(i, pose)\n        seq = [pose]\n        steps = 0\n        while 0 < d < INF and steps < 80:\n            steps += 1\n            nxt = None\n            for q in view.neighbours(i, pose):\n                q = tuple(q)\n                dq = view.dist(i, q)\n                if dq < d:\n                    nxt, d = q, dq\n                    break\n            if nxt is None:\n                break\n            pose = nxt\n            seq.append(pose)\n        walk_cache[i] = seq\n        return seq\n\n    def blockers(i, table):\n        res = set()\n        for k, pose in enumerate(walk(i)):\n            for (x, y) in view.cells(i, pose):\n                for tt in (k, k + 1):\n                    a = table.occupant(tt, x, y)\n                    if a is not None and a != i:\n                        res.add(a)\n        return res\n\n    noisy = stalled or bool(stuck) or cnt > 1\n    results = {}\n    best = None\n    best_order = order\n    best_r = None\n    ideal = s\n    try:\n        for o in cands:\n            bound = None if best is None else (best[0], best[1] + 25.0)\n            r = evaluate(o, bound, cap)\n            if r is None:\n                continue\n            fw, cost, fl, _ = r\n            score = cost\n            if noisy:\n                score += rng.random() * 6.0\n                if last_order is not None and tuple(o) == last_order:\n                    score += 15.0\n            sc = (fw, score)\n            results[tuple(o)] = (fw, cost)\n            if best is None or sc < best:\n                best = sc\n                best_order = o\n                best_r = r\n                if fw == 0 and cost <= ideal and not noisy:\n                    break\n\n        if best is not None and best[0] > 0 and best_r is not None:\n            cur = list(best_order)\n            r = best_r\n            for _ in range(riters):\n                failed, table = r[2], r[3]\n                if not failed:\n                    break\n                new = list(cur)\n                for i in failed:\n                    pos = {a: k for k, a in enumerate(new)}\n                    bl = [b for b in blockers(i, table) if pos[b] < pos[i]]\n                    target = min(pos[b] for b in bl) if bl else 0\n                    new = promote(new, i, target)\n                tup = tuple(new)\n                if tup in results:\n                    break\n                cur = new\n                r = evaluate(cur, None, cap)\n                results[tup] = (r[0], r[1])\n                sc = (r[0], r[1])\n                if sc < best:\n                    best = sc\n                    best_order = list(cur)\n                    best_r = r\n                if best[0] == 0:\n                    break\n\n        if best is not None and best[0] > 0 and tu < 0.55:\n            ranked = sorted(results.items(), key=lambda kv: kv[1])[:2]\n            to_check = [list(best_order)]\n            for k, _ in ranked:\n                if list(k) not in to_check:\n                    to_check.append(list(k))\n            for o in to_check[:2]:\n                r = evaluate(o, None, cap2)\n                sc = (r[0], r[1])\n                if sc < best:\n                    best = sc\n                    best_order = o\n                    best_r = r\n                if best[0] == 0:\n                    break\n    except ValueError:\n        return base\n\n    if best is None:\n        return base\n\n    out = list(best_order)\n    if len(out) != n or len(set(out)) != n:\n        return base\n    fs = set(best_r[2]) if best_r is not None else set()\n    for i in range(n):\n        if i in fs:\n            age[i] += 1\n        else:\n            age[i] = 0\n    st[\"last_order\"] = tuple(out)\n    st[\"porder\"] = out\n    return {\"order\": out, \"keep\": False}\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-S3-pp_pibt-r1",
+    "key": "ab2c0ccfd42030f4",
+    "role": "champion",
+    "final": true
+   }
+  },
+  "v1-S3-pp_pibt-r1:352955bf": {
+   "family": "pp_pibt",
+   "sources": {
+    "pp_pibt.replan": "import itertools\nimport random\n\nMEM = {}\n\n\ndef replan(view, state):\n    t = state[\"time\"]\n    n = view.n_agents\n    INF = view.INF\n    horder = list(state[\"order\"])\n    unplanned = list(state[\"unplanned\"])\n    off_plan = list(state[\"off_plan\"])\n    poses = [tuple(p) for p in state[\"poses\"]]\n    at_goal = list(state[\"at_goal\"])\n    tu = state[\"time_used\"]\n    retry = state[\"retry\"]\n\n    ikey = (n, view.width, view.height, tuple(tuple(a[\"start\"]) for a in view.agents))\n    st = MEM.get(\"st\")\n    if st is None or st[\"key\"] != ikey or t < st[\"t\"]:\n        st = {\"key\": ikey, \"t\": t, \"order\": None, \"bd\": [None] * n,\n              \"lp\": [t] * n, \"seen\": {}, \"fails\": [0] * n,\n              \"best_prog\": None, \"best_t\": t}\n        MEM[\"st\"] = st\n    st[\"t\"] = t\n\n    dists = []\n    for i in range(n):\n        d = view.dist(i, poses[i])\n        dists.append(d if d < INF else 1000)\n    bd = st[\"bd\"]\n    lp = st[\"lp\"]\n    for i in range(n):\n        if at_goal[i] or bd[i] is None or dists[i] < bd[i]:\n            bd[i] = dists[i] if bd[i] is None else min(bd[i], dists[i])\n            lp[i] = t\n    sumd = sum(dists)\n\n    # global progress stall detector\n    if st[\"best_prog\"] is None or sumd < st[\"best_prog\"]:\n        st[\"best_prog\"] = sumd\n        st[\"best_t\"] = t\n    stall_lim = max(15, 3 * retry)\n    gstall = (not all(at_goal)) and (t - st[\"best_t\"] > stall_lim)\n\n    if st[\"order\"] is None or len(st[\"order\"]) != n:\n        st[\"order\"] = sorted(range(n), key=lambda a: (-dists[a], a))\n    porder = list(st[\"order\"])\n\n    stuck = [a for a in range(n) if not at_goal[a] and t - lp[a] >= 30]\n    retry_due = bool(unplanned) and t - state[\"last_plan\"] >= retry\n    stall_due = bool(stuck) and t - state[\"last_plan\"] >= max(10, retry)\n    if not (t == 0 or off_plan or retry_due or stall_due or gstall):\n        return None\n    if gstall:\n        st[\"best_t\"] = t\n        st[\"best_prog\"] = sumd\n        if not stuck:\n            stuck = sorted([a for a in range(n) if not at_goal[a]],\n                           key=lambda a: (lp[a], -dists[a]))[:max(1, n // 8)]\n\n    base = {\"order\": horder, \"keep\": False}\n    for i in unplanned:\n        st[\"fails\"][i] += 1\n\n    def promote(o, i, target):\n        o = [a for a in o if a != i]\n        o.insert(target, i)\n        return o\n\n    # cheap incremental repair for big instances with small disturbance\n    if n > 40 and t > 0 and not gstall and not stall_due and tu <= 0.75 \\\n            and len(off_plan) + len(unplanned) <= max(1, n // 4):\n        lst = []\n        s = set()\n        for a in off_plan + unplanned:\n            if a not in s and 0 <= a < n:\n                s.add(a)\n                lst.append(a)\n        if lst:\n            return {\"order\": lst, \"keep\": True}\n        return None\n\n    # cheap regime\n    if tu > 0.75 or n > 40:\n        o = porder\n        for i in sorted(set(unplanned) | set(stuck), key=lambda a: -st[\"fails\"][a]):\n            pos = o.index(i)\n            o = promote(o, i, max(0, pos // 2))\n        st[\"order\"] = o\n        return {\"order\": list(o), \"keep\": False}\n\n    skey = tuple(poses)\n    cnt = st[\"seen\"].get(skey, 0)\n    st[\"seen\"][skey] = cnt + 1\n    rng = random.Random(t * 7919 + cnt * 104729 + n * 31 + state[\"replans\"] * 13 + sumd)\n\n    if stuck and (cnt >= 2 or stall_due or gstall):\n        s = sorted(stuck, key=lambda a: (lp[a], -dists[a]))\n        porder = promote(porder, s[rng.randrange(len(s))], 0)\n    if (cnt >= 4 or gstall) and n >= 2:\n        a, b = rng.randrange(n), rng.randrange(n)\n        porder[a], porder[b] = porder[b], porder[a]\n\n    def weight(i):\n        w = 1 + view.agents[i][\"area\"]\n        if at_goal[i]:\n            w = max(1, w // 2)\n        return w\n\n    cands = []\n    seen_orders = set()\n\n    def add(o):\n        o = list(o)\n        tup = tuple(o)\n        if len(o) == n and len(set(o)) == n and tup not in seen_orders:\n            seen_orders.add(tup)\n            cands.append(o)\n\n    add(porder)\n    if not gstall:\n        add(horder)\n    us = set(unplanned) | set(stuck)\n    if us:\n        add([a for a in porder if a in us] + [a for a in porder if a not in us])\n    if n <= 5:\n        for p in itertools.permutations(range(n)):\n            add(p)\n    else:\n        add([a for a in porder if not at_goal[a]] + [a for a in porder if at_goal[a]])\n        add(sorted(range(n), key=lambda a: (-view.agents[a][\"area\"], -dists[a], a)))\n        add(sorted(range(n), key=lambda a: (at_goal[a], -dists[a], a)))\n        add(sorted(range(n), key=lambda a: (dists[a], a)))\n        budget = max(4, min(12, 120 // max(1, n)))\n        if tu > 0.5:\n            budget = max(3, budget // 2)\n        tries = 0\n        while len(cands) < budget and tries < budget * 3:\n            tries += 1\n            o = list(range(n))\n            rng.shuffle(o)\n            add(o)\n    if cnt > 0 or stuck:\n        head = cands[:1]\n        rest = cands[1:]\n        rng.shuffle(rest)\n        cands = head + rest\n        if n > 5:\n            cands = cands[:max(4, min(12, 120 // max(1, n))) + 2]\n\n    tb = view.toolbox\n    if n <= 8:\n        cap1 = 6000 if tu < 0.4 else 3000\n    else:\n        cap1 = 2500 if tu < 0.4 else 1200\n    cap2 = 20000 if n <= 8 else 8000\n    riters = 4 if n <= 12 else (3 if n <= 25 else 2)\n    if tu > 0.55:\n        riters = max(1, riters // 2)\n\n    def evaluate(o, best, cap):\n        table = tb.new_table()\n        fw = 0\n        cost = 0\n        failed = []\n        for i in o:\n            p = table.path(i, poses[i], cap=cap)\n            if p is None:\n                fw += weight(i)\n                failed.append(i)\n                cost += 2 * dists[i] + 20\n            else:\n                table.add_path(i, [tuple(q) for q in p])\n                cost += len(p) - 1\n            if best is not None and (fw, cost) > best:\n                return None\n        return (fw, cost, failed, table)\n\n    walk_cache = {}\n\n    def walk(i):\n        if i in walk_cache:\n            return walk_cache[i]\n        pose = poses[i]\n        d = view.dist(i, pose)\n        seq = [pose]\n        steps = 0\n        while 0 < d < INF and steps < 80:\n            steps += 1\n            nxt = None\n            for q in view.neighbours(i, pose):\n                q = tuple(q)\n                dq = view.dist(i, q)\n                if dq < d:\n                    nxt, d = q, dq\n                    break\n            if nxt is None:\n                break\n            pose = nxt\n            seq.append(pose)\n        walk_cache[i] = seq\n        return seq\n\n    def blockers(i, table):\n        res = set()\n        for k, pose in enumerate(walk(i)):\n            for (x, y) in view.cells(i, pose):\n                for tt in (k, k + 1):\n                    a = table.occupant(tt, x, y)\n                    if a is not None and a != i:\n                        res.add(a)\n        return res\n\n    results = {}\n    best = None\n    best_order = porder\n    best_res = None\n    ideal = (0, sumd)\n    try:\n        for o in cands:\n            r = evaluate(o, best, cap1)\n            if r is None:\n                continue\n            sc = (r[0], r[1])\n            results[tuple(o)] = (sc, r[2])\n            if best is None or sc < best:\n                best = sc\n                best_order = o\n                best_res = r\n                if best == ideal and cnt == 0 and not stuck:\n                    break\n\n        # blocker-guided repair (priority inheritance)\n        if best is not None and best[0] > 0 and best_res is not None:\n            cur = list(best_order)\n            r = best_res\n            for _ in range(riters):\n                failed, table = r[2], r[3]\n                if not failed:\n                    break\n                new = list(cur)\n                for i in failed:\n                    pos = {a: k for k, a in enumerate(new)}\n                    bl = [b for b in blockers(i, table) if b in pos and pos[b] < pos[i]]\n                    target = min(pos[b] for b in bl) if bl else 0\n                    new = promote(new, i, target)\n                tup = tuple(new)\n                if tup in results:\n                    break\n                cur = new\n                r = evaluate(cur, None, cap1)\n                sc = (r[0], r[1])\n                results[tup] = (sc, r[2])\n                if sc < best:\n                    best = sc\n                    best_order = list(cur)\n                    best_res = r\n                if best[0] == 0:\n                    break\n\n        # escalate cap on the most promising orders\n        if best is not None and best[0] > 0 and tu < 0.55:\n            ranked = sorted(results.items(), key=lambda kv: kv[1][0])[:2]\n            to_check = [list(k) for k, _ in ranked]\n            if tuple(best_order) not in set(tuple(x) for x in to_check):\n                to_check.insert(0, list(best_order))\n            for o in to_check[:3]:\n                r = evaluate(o, None, cap2)\n                sc = (r[0], r[1])\n                tup = tuple(o)\n                old = results.get(tup)\n                if old is None or sc < old[0]:\n                    results[tup] = (sc, r[2])\n                if sc < best:\n                    best = sc\n                    best_order = o\n                if best[0] == 0:\n                    break\n    except ValueError:\n        return base\n\n    if best is None:\n        return base\n\n    if (cnt >= 2 or stuck or gstall) and len(results) > 1:\n        slack = 4 + 2 * min(cnt, 10)\n        pool = [list(k) for k, v in results.items()\n                if v[0][0] <= best[0] and v[0][1] <= best[1] + slack]\n        if len(pool) <= 1 or (cnt >= 5 and rng.random() < 0.5):\n            pool = [list(k) for k, v in results.items() if v[0][0] <= best[0] + 2]\n        if pool:\n            pool.sort()\n            best_order = pool[rng.randrange(len(pool))]\n\n    out = list(best_order)\n    if len(out) != n or len(set(out)) != n:\n        return base\n    st[\"order\"] = out\n    return {\"order\": out, \"keep\": False}\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-S3-pp_pibt-r1",
+    "key": "352955bf33f337f0",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-S3-pp_pibt-r1:2b53c8e6": {
+   "family": "pp_pibt",
+   "sources": {
+    "pp_pibt.replan": "import itertools\nimport random\n\nMEM = {\"seen\": {}, \"st\": None}\n\n\ndef replan(view, state):\n    t, n = state[\"time\"], view.n_agents\n    order = list(state[\"order\"])\n    unplanned = list(state[\"unplanned\"])\n    poses = [tuple(p) for p in state[\"poses\"]]\n    at_goal = list(state[\"at_goal\"])\n\n    key = (n, view.width, view.height, tuple(tuple(a[\"start\"]) for a in view.agents))\n    st = MEM[\"st\"]\n    if st is None or st[\"key\"] != key or t < st[\"t\"]:\n        st = {\"key\": key, \"t\": t, \"best\": None, \"last_improve\": t,\n              \"age\": [0] * n, \"last_order\": None, \"goals\": 0}\n        MEM[\"st\"] = st\n        MEM[\"seen\"] = {}\n    st[\"t\"] = t\n\n    dists = []\n    for i in range(n):\n        d = view.dist(i, poses[i])\n        dists.append(d if d < view.INF else 1000)\n    total = sum(dists)\n    n_goal = sum(1 for g in at_goal if g)\n    if st[\"best\"] is None or total < st[\"best\"] or n_goal > st[\"goals\"]:\n        st[\"best\"] = total if st[\"best\"] is None else min(st[\"best\"], total)\n        st[\"goals\"] = max(st[\"goals\"], n_goal)\n        st[\"last_improve\"] = t\n\n    since = t - state[\"last_plan\"]\n    base_trigger = (t == 0 or bool(state[\"off_plan\"])\n                    or (bool(unplanned) and since >= state[\"retry\"]))\n    stalled = (t - st[\"last_improve\"] >= 30) and not all(at_goal)\n    stall_trigger = stalled and n <= 40 and since >= max(state[\"retry\"], 10)\n    if not (base_trigger or stall_trigger):\n        return None\n    base = {\"order\": order, \"keep\": False}\n\n    if state[\"time_used\"] > 0.75 or n > 40:\n        if not base_trigger:\n            return None\n        if unplanned and state[\"replans\"] % 2 == 1:\n            us = set(unplanned)\n            return {\"order\": unplanned + [a for a in order if a not in us], \"keep\": False}\n        return base\n\n    pk = tuple(poses)\n    cnt = MEM[\"seen\"].get(pk, 0)\n    MEM[\"seen\"][pk] = cnt + 1\n    rng = random.Random(t * 7919 + cnt * 104729 + n * 31 + state[\"replans\"] * 13)\n    age = st[\"age\"]\n\n    cands, seen = [], set()\n\n    def add(o):\n        o = tuple(o)\n        if len(o) == n and len(set(o)) == n and o not in seen:\n            seen.add(o)\n            cands.append(list(o))\n\n    add(order)\n    if n <= 5:\n        for p in itertools.permutations(range(n)):\n            add(p)\n        if cnt > 0 or stalled:\n            rest = cands[1:]\n            rng.shuffle(rest)\n            cands = cands[:1] + rest\n    else:\n        us = set(unplanned)\n        add(unplanned + [a for a in order if a not in us])\n        add(sorted(range(n), key=lambda a: (-age[a], order.index(a))))\n        add([a for a in order if not at_goal[a]] + [a for a in order if at_goal[a]])\n        add(sorted(range(n), key=lambda a: (at_goal[a], -dists[a])))\n        add(sorted(range(n), key=lambda a: (-view.agents[a][\"area\"], -dists[a])))\n        add(sorted(range(n), key=lambda a: dists[a]))\n        add(list(reversed(order)))\n        budget = max(4, min(16, 160 // max(1, n))) + (4 if stalled else 0)\n        for _ in range(budget * 3):\n            if len(cands) >= budget:\n                break\n            o = list(range(n))\n            rng.shuffle(o)\n            add(o)\n        if cnt > 0 or stalled:\n            rest = cands[1:]\n            rng.shuffle(rest)\n            cands = cands[:1] + rest\n\n    tu = state[\"time_used\"]\n    if n <= 5:\n        cap = 4000 if tu < 0.5 else 2500\n    elif n <= 8:\n        cap = 4000 if tu < 0.5 else 2500\n    else:\n        cap = 2500 if tu < 0.5 else 1500\n    pen = [2 * dists[i] + 20 + 6 * min(age[i], 20) for i in range(n)]\n    tb = view.toolbox\n\n    def evaluate(o, bound):\n        table = tb.new_table()\n        cost, failed = 0.0, []\n        for i in o:\n            p = table.path(i, poses[i], cap=cap)\n            if p is None:\n                failed.append(i)\n                cost += pen[i]\n            else:\n                table.add_path(i, [tuple(q) for q in p])\n                cost += len(p) - 1\n            if bound is not None and (len(failed), cost) > bound:\n                return None\n        return len(failed), cost, failed\n\n    slack = 10.0 if stalled else 0.0\n    best, best_order, best_failed = None, order, []\n    try:\n        for o in cands:\n            bound = None if best is None else (best[0], best[1] + slack)\n            r = evaluate(o, bound)\n            if r is None:\n                continue\n            fails, cost, failed = r\n            score = cost\n            if stalled:\n                score += rng.random() * 6.0\n                if st[\"last_order\"] == tuple(o):\n                    score += 15.0\n            if best is None or (fails, score) < best:\n                best, best_order, best_failed = (fails, score), o, failed\n                if fails == 0 and cost <= total and not stalled:\n                    break\n    except ValueError:\n        return base\n\n    fs = set(best_failed)\n    for i in range(n):\n        age[i] = age[i] + 1 if i in fs else 0\n    st[\"last_order\"] = tuple(best_order)\n    return {\"order\": list(best_order), \"keep\": False}\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-S3-pp_pibt-r1",
+    "key": "2b53c8e67f7e51f8",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-S3-pp_pibt-r1:75b8bc30": {
+   "family": "pp_pibt",
+   "sources": {
+    "pp_pibt.replan": "import itertools\nimport random\n\nMEM = {}\n\n\ndef replan(view, state):\n    t = state[\"time\"]\n    n = view.n_agents\n    INF = view.INF\n    order = list(state[\"order\"])\n    unplanned = list(state[\"unplanned\"])\n    off = list(state[\"off_plan\"])\n    poses = [tuple(p) for p in state[\"poses\"]]\n    at_goal = list(state[\"at_goal\"])\n    planned = dict(state[\"planned\"])\n    tu = state[\"time_used\"]\n\n    key = (n, view.width, view.height,\n           tuple(tuple(a[\"start\"]) for a in view.agents))\n    st = MEM.get(\"st\")\n    if st is None or st[\"key\"] != key or t < st[\"t\"]:\n        st = {\"key\": key, \"t\": t, \"shadow\": {}, \"last_improve\": t, \"best\": None,\n              \"goals\": 0, \"age\": [0] * n, \"stall_at\": -1000, \"seen\": {},\n              \"lp\": [t] * n, \"bd\": [None] * n, \"static\": None, \"stall_k\": 0}\n        MEM[\"st\"] = st\n    st[\"t\"] = t\n    shadow = st[\"shadow\"]\n    age = st[\"age\"]\n\n    dists = []\n    for i in range(n):\n        d = view.dist(i, poses[i])\n        dists.append(d if d < INF else 1000)\n    s = sum(dists)\n    ng = sum(1 for g in at_goal if g)\n    if st[\"best\"] is None or s < st[\"best\"] or ng > st[\"goals\"]:\n        if st[\"best\"] is None or s < st[\"best\"]:\n            st[\"best\"] = s\n        st[\"goals\"] = max(st[\"goals\"], ng)\n        st[\"last_improve\"] = t\n    bd, lp = st[\"bd\"], st[\"lp\"]\n    for i in range(n):\n        if at_goal[i] or bd[i] is None or dists[i] < bd[i]:\n            bd[i] = dists[i] if bd[i] is None else min(bd[i], dists[i])\n            lp[i] = t\n\n    oidx = {a: k for k, a in enumerate(order)}\n    retry_due = bool(unplanned) and t - state[\"last_plan\"] >= state[\"retry\"]\n    stalled = (t - st[\"last_improve\"]) >= 25 and not all(at_goal)\n    stall_due = stalled and t - st[\"stall_at\"] >= 15 and tu < 0.85\n    trigger = t == 0 or bool(off) or retry_due or stall_due\n    if not trigger:\n        return None\n    base = {\"order\": order, \"keep\": False}\n\n    if tu > 0.9:\n        if t == 0:\n            return base\n        lst = sorted(set(off) | set(unplanned), key=lambda a: oidx[a])\n        return {\"order\": lst, \"keep\": True}\n\n    tb = view.toolbox\n    skey = tuple(poses)\n    cnt = st[\"seen\"].get(skey, 0)\n    st[\"seen\"][skey] = cnt + 1\n    rng = random.Random(t * 7919 + cnt * 104729 + n * 31 + state[\"replans\"] * 13 + s)\n\n    wmax = 60 if n <= 40 else 35\n    wcache = {}\n\n    def walk(i):\n        if i in wcache:\n            return wcache[i]\n        pose = poses[i]\n        d = view.dist(i, pose)\n        seq = [pose]\n        while 0 < d < INF and len(seq) <= wmax:\n            nxt = None\n            for q in view.neighbours(i, pose):\n                q = tuple(q)\n                dq = view.dist(i, q)\n                if dq < d:\n                    nxt, d = q, dq\n                    break\n            if nxt is None:\n                break\n            pose = nxt\n            seq.append(pose)\n        wcache[i] = seq\n        return seq\n\n    wt = [1 + view.agents[i][\"area\"] for i in range(n)]\n    pen = [2 * min(dists[i], 1000) + 20 + 12 * min(age[i], 20) for i in range(n)]\n\n    if n <= 8:\n        cap = 5000 if tu < 0.5 else 2500\n    elif n <= 25:\n        cap = 2500 if tu < 0.5 else 1500\n    else:\n        cap = 1800 if tu < 0.5 else 1000\n\n    def evaluate(kept, o, bound):\n        table = tb.new_table()\n        for i, r in kept:\n            table.add_path(i, r)\n        fw = 0\n        cost = 0.0\n        fl = []\n        paths = {}\n        for i in o:\n            p = table.path(i, poses[i], cap=cap)\n            if p is None:\n                fw += wt[i]\n                cost += pen[i]\n                fl.append(i)\n            else:\n                p = [tuple(q) for q in p]\n                table.add_path(i, p)\n                paths[i] = p\n                cost += len(p) - 1\n            if bound is not None and (fw, cost) > bound:\n                return None\n        return fw, cost, fl, paths, table\n\n    def rest_of(i):\n        sh = shadow.get(i)\n        if sh is None:\n            return None\n        t0, path = sh\n        k = t - t0\n        if k < 0:\n            return None\n        rest = path[k:] if k < len(path) else [path[-1]]\n        if rest[0] != poses[i]:\n            return None\n        left = planned.get(i)\n        if left is None:\n            return None\n        if not (len(rest) - 1 == left or len(rest) == left):\n            return None\n        return rest\n\n    def blockers(i, table, excl):\n        res = []\n        for k, pose in enumerate(walk(i)):\n            for (x, y) in view.cells(i, pose):\n                for tt in (k, k + 1):\n                    a = table.occupant(tt, x, y)\n                    if a is not None and a != i and a not in excl and a not in res:\n                        res.append(a)\n        return res\n\n    def search(kept, members, front, budget):\n        cands = []\n        seen = set()\n\n        def add(o):\n            tup = tuple(o)\n            if tup not in seen and len(o) == len(members):\n                seen.add(tup)\n                cands.append(list(o))\n\n        fs = set(front)\n        rest = sorted([a for a in members if a not in fs], key=lambda a: oidx[a])\n        add(list(front) + rest)\n        if len(members) <= 4 and len(members) > 1:\n            for p in itertools.permutations(members):\n                add(p)\n                if len(cands) >= budget + 4:\n                    break\n        add(sorted(members, key=lambda a: (-age[a], oidx[a])))\n        add(sorted(members, key=lambda a: (at_goal[a], -dists[a])))\n        add(sorted(members, key=lambda a: (-view.agents[a][\"area\"], -dists[a])))\n        add(sorted(members, key=lambda a: dists[a]))\n        tries = 0\n        while len(cands) < budget and tries < budget * 3:\n            tries += 1\n            o = list(members)\n            rng.shuffle(o)\n            add(o)\n        best = None\n        for o in cands[:max(budget, 1)]:\n            bound = None if best is None else (best[0], best[1] + 20.0)\n            r = evaluate(kept, o, bound)\n            if r is None:\n                continue\n            sc = (r[0], r[1] + (rng.random() * 5.0 if stalled else 0.0))\n            if best is None or sc < best[0:2]:\n                best = (sc[0], sc[1], o, r)\n                if r[0] == 0 and not stalled:\n                    break\n        return best\n\n    def lns(seed, front, rounds):\n        nset = set(seed) | set(unplanned) | set(off)\n        limit = max(8, n // 4)\n        fr = [a for a in front if a in nset]\n        best = None\n        for _ in range(rounds):\n            kept = []\n            for i in range(n):\n                if i in nset:\n                    continue\n                r = rest_of(i)\n                if r is None:\n                    return None\n                kept.append((i, r))\n            members = list(nset)\n            bud = 6 if n <= 30 else 4\n            if tu > 0.5:\n                bud = max(2, bud // 2)\n            b = search(kept, members, fr, bud)\n            if b is None:\n                return best\n            if best is None or b[0:2] < best[0:2]:\n                best = b\n            if b[0] == 0:\n                return b\n            if len(nset) >= limit:\n                break\n            failed = b[3][2]\n            table = b[3][4]\n            added = False\n            for f in failed:\n                for a in blockers(f, table, nset):\n                    if len(nset) < limit:\n                        nset.add(a)\n                        added = True\n            fr = list(failed) + [a for a in fr if a not in failed]\n            if not added:\n                break\n        return best\n\n    def static_order():\n        if st[\"static\"] is not None:\n            return st[\"static\"]\n        cellsets = []\n        gc = []\n        for i in range(n):\n            w = walk(i)\n            cs = set()\n            for p in w:\n                for c in view.cells(i, p):\n                    cs.add(tuple(c))\n            cellsets.append(cs if not at_goal[i] else set())\n            if at_goal[i] or view.dist(i, w[-1]) == 0:\n                gc.append(set(tuple(c) for c in view.cells(i, w[-1])))\n            else:\n                gc.append(set())\n        blk = []\n        for i in range(n):\n            c = 0\n            if gc[i]:\n                for j in range(n):\n                    if j != i and not gc[i].isdisjoint(cellsets[j]):\n                        c += 1\n            blk.append(c)\n        st[\"static\"] = sorted(range(n), key=lambda a: (blk[a], -dists[a], a))\n        return st[\"static\"]\n\n    def finish_age(failed):\n        fs = set(failed)\n        for i in range(n):\n            age[i] = age[i] + 1 if i in fs else 0\n\n    try:\n        lres = None\n        if t > 0:\n            if stall_due:\n                st[\"stall_at\"] = t\n                st[\"stall_k\"] += 1\n                stuck = sorted([a for a in range(n) if not at_goal[a] and t - lp[a] >= 20],\n                               key=lambda a: (lp[a], -dists[a]))\n                if st[\"stall_k\"] % 2 == 1 and stuck:\n                    lres = lns(stuck[:3], stuck[:3], 3)\n            else:\n                front = sorted(unplanned, key=lambda a: (-age[a], oidx[a]))\n                lres = lns([], front, 3)\n            if lres is not None and lres[0] == 0:\n                o = lres[2]\n                for i, p in lres[3][3].items():\n                    shadow[i] = (t, p)\n                finish_age([])\n                return {\"order\": list(o), \"keep\": True}\n\n        # full search\n        if t == 0:\n            front = []\n        else:\n            front = sorted(unplanned, key=lambda a: (-age[a], oidx[a]))\n        if stall_due:\n            st[\"stall_at\"] = t\n            stuck = sorted([a for a in range(n) if not at_goal[a] and t - lp[a] >= 20],\n                           key=lambda a: (lp[a], -dists[a]))\n            front = stuck + [a for a in front if a not in stuck]\n        budget = max(3, min(14, 140 // max(1, n)))\n        if n <= 5:\n            budget = 24\n        if stalled:\n            budget += 3\n        if tu > 0.5:\n            budget = max(2, budget // 2)\n        if n > 40:\n            budget = 2\n        so = static_order()\n        cand_first = [list(order), list(so)]\n        best = None\n        for o in cand_first:\n            if front:\n                fs = set(front)\n                o = list(front) + [a for a in o if a not in fs]\n            r = evaluate([], o, None if best is None else (best[0], best[1] + 20.0))\n            if r is not None and (best is None or (r[0], r[1]) < best[0:2]):\n                best = (r[0], r[1], o, r)\n        if best is None or best[0] > 0 or stalled:\n            b2 = search([], list(range(n)), front, budget)\n            if b2 is not None and (best is None or b2[0:2] < best[0:2]):\n                best = b2\n        if best is None:\n            return base\n        if lres is not None and lres[0:2] < best[0:2] and t > 0:\n            for i in lres[2]:\n                shadow.pop(i, None)\n            finish_age(lres[3][2])\n            return {\"order\": list(lres[2]), \"keep\": True}\n        o = list(best[2])\n        if len(o) != n or len(set(o)) != n:\n            return base\n        shadow.clear()\n        if best[0] == 0:\n            for i, p in best[3][3].items():\n                shadow[i] = (t, p)\n        finish_age(best[3][2])\n        return {\"order\": o, \"keep\": False}\n    except ValueError:\n        shadow.clear()\n        return base\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-S3-pp_pibt-r1",
+    "key": "75b8bc309d6e836f",
+    "role": "top",
+    "final": false
+   }
+  },
+  "ref-pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "role": "ref"
+   }
+  }
+ },
+ "groups": [
+  {
+   "sets": [
+    "val-v1-S3-pp_pibt-r1-blocks-random-101",
+    "val-v1-S3-pp_pibt-r1-empty-random-101",
+    "val-v1-S3-pp_pibt-r1-maze-random-101",
+    "val-v1-S3-pp_pibt-r1-warehouse-random-101",
+    "val-v1-S3-pp_pibt-r1-warehouse-deep-random-101",
+    "val-v1-S3-pp_pibt-r1-warehouse-tight-random-101",
+    "val-v1-S3-pp_pibt-r1-warehouse-wide-random-101",
+    "val-v1-S3-pp_pibt-r1-blocks-flow@0.5-101",
+    "val-v1-S3-pp_pibt-r1-empty-flow@0.5-101",
+    "val-v1-S3-pp_pibt-r1-maze-flow@0.5-101",
+    "val-v1-S3-pp_pibt-r1-warehouse-flow@0.5-101",
+    "val-v1-S3-pp_pibt-r1-warehouse-deep-flow@0.5-101",
+    "val-v1-S3-pp_pibt-r1-warehouse-tight-flow@0.5-101",
+    "val-v1-S3-pp_pibt-r1-warehouse-wide-flow@0.5-101",
+    "val-v1-S3-pp_pibt-r1-blocks-swap@0.5-101",
+    "val-v1-S3-pp_pibt-r1-empty-swap@0.5-101",
+    "val-v1-S3-pp_pibt-r1-maze-swap@0.5-101",
+    "val-v1-S3-pp_pibt-r1-warehouse-swap@0.5-101",
+    "val-v1-S3-pp_pibt-r1-warehouse-deep-swap@0.5-101",
+    "val-v1-S3-pp_pibt-r1-warehouse-tight-swap@0.5-101",
+    "val-v1-S3-pp_pibt-r1-warehouse-wide-swap@0.5-101",
+    "val-v1-S3-pp_pibt-r1-blocks-random-102",
+    "val-v1-S3-pp_pibt-r1-empty-random-102",
+    "val-v1-S3-pp_pibt-r1-maze-random-102",
+    "val-v1-S3-pp_pibt-r1-warehouse-random-102",
+    "val-v1-S3-pp_pibt-r1-warehouse-deep-random-102",
+    "val-v1-S3-pp_pibt-r1-warehouse-tight-random-102",
+    "val-v1-S3-pp_pibt-r1-warehouse-wide-random-102",
+    "val-v1-S3-pp_pibt-r1-blocks-flow@0.5-102",
+    "val-v1-S3-pp_pibt-r1-empty-flow@0.5-102",
+    "val-v1-S3-pp_pibt-r1-maze-flow@0.5-102",
+    "val-v1-S3-pp_pibt-r1-warehouse-flow@0.5-102",
+    "val-v1-S3-pp_pibt-r1-warehouse-deep-flow@0.5-102",
+    "val-v1-S3-pp_pibt-r1-warehouse-tight-flow@0.5-102",
+    "val-v1-S3-pp_pibt-r1-warehouse-wide-flow@0.5-102",
+    "val-v1-S3-pp_pibt-r1-blocks-swap@0.5-102",
+    "val-v1-S3-pp_pibt-r1-empty-swap@0.5-102",
+    "val-v1-S3-pp_pibt-r1-maze-swap@0.5-102",
+    "val-v1-S3-pp_pibt-r1-warehouse-swap@0.5-102",
+    "val-v1-S3-pp_pibt-r1-warehouse-deep-swap@0.5-102",
+    "val-v1-S3-pp_pibt-r1-warehouse-tight-swap@0.5-102",
+    "val-v1-S3-pp_pibt-r1-warehouse-wide-swap@0.5-102",
+    "sanity-v1-S3-pp_pibt-r1-blocks-random-101",
+    "sanity-v1-S3-pp_pibt-r1-empty-random-101",
+    "sanity-v1-S3-pp_pibt-r1-maze-random-101",
+    "sanity-v1-S3-pp_pibt-r1-warehouse-random-101",
+    "sanity-v1-S3-pp_pibt-r1-warehouse-deep-random-101",
+    "sanity-v1-S3-pp_pibt-r1-warehouse-tight-random-101",
+    "sanity-v1-S3-pp_pibt-r1-warehouse-wide-random-101",
+    "sanity-v1-S3-pp_pibt-r1-blocks-flow@0.5-101",
+    "sanity-v1-S3-pp_pibt-r1-empty-flow@0.5-101",
+    "sanity-v1-S3-pp_pibt-r1-maze-flow@0.5-101"
+   ],
+   "candidates": [
+    "v1-S3-pp_pibt-r1:597dbe3e",
+    "v1-S3-pp_pibt-r1:f73e15e9",
+    "v1-S3-pp_pibt-r1:45a308c6",
+    "v1-S3-pp_pibt-r1:a3a1fd29",
+    "v1-S3-pp_pibt-r1:8478173b",
+    "v1-S3-pp_pibt-r1:7ef53cb7",
+    "v1-S3-pp_pibt-r1:0286e84c",
+    "v1-S3-pp_pibt-r1:01bbc824",
+    "v1-S3-pp_pibt-r1:ab2c0ccf",
+    "v1-S3-pp_pibt-r1:352955bf",
+    "v1-S3-pp_pibt-r1:2b53c8e6",
+    "v1-S3-pp_pibt-r1:75b8bc30",
+    "ref-pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "run": "v1-S3-pp_pibt-r1"
+  }
+ ],
+ "runs": {
+  "v1-S3-pp_pibt-r1": {
+   "family": "pp_pibt",
+   "slot": "pp_pibt.replan",
+   "params": {
+    "toolbox": true
+   },
+   "val_sets": [
+    "val-v1-S3-pp_pibt-r1-blocks-random-101",
+    "val-v1-S3-pp_pibt-r1-empty-random-101",
+    "val-v1-S3-pp_pibt-r1-maze-random-101",
+    "val-v1-S3-pp_pibt-r1-warehouse-random-101",
+    "val-v1-S3-pp_pibt-r1-warehouse-deep-random-101",
+    "val-v1-S3-pp_pibt-r1-warehouse-tight-random-101",
+    "val-v1-S3-pp_pibt-r1-warehouse-wide-random-101",
+    "val-v1-S3-pp_pibt-r1-blocks-flow@0.5-101",
+    "val-v1-S3-pp_pibt-r1-empty-flow@0.5-101",
+    "val-v1-S3-pp_pibt-r1-maze-flow@0.5-101",
+    "val-v1-S3-pp_pibt-r1-warehouse-flow@0.5-101",
+    "val-v1-S3-pp_pibt-r1-warehouse-deep-flow@0.5-101",
+    "val-v1-S3-pp_pibt-r1-warehouse-tight-flow@0.5-101",
+    "val-v1-S3-pp_pibt-r1-warehouse-wide-flow@0.5-101",
+    "val-v1-S3-pp_pibt-r1-blocks-swap@0.5-101",
+    "val-v1-S3-pp_pibt-r1-empty-swap@0.5-101",
+    "val-v1-S3-pp_pibt-r1-maze-swap@0.5-101",
+    "val-v1-S3-pp_pibt-r1-warehouse-swap@0.5-101",
+    "val-v1-S3-pp_pibt-r1-warehouse-deep-swap@0.5-101",
+    "val-v1-S3-pp_pibt-r1-warehouse-tight-swap@0.5-101",
+    "val-v1-S3-pp_pibt-r1-warehouse-wide-swap@0.5-101",
+    "val-v1-S3-pp_pibt-r1-blocks-random-102",
+    "val-v1-S3-pp_pibt-r1-empty-random-102",
+    "val-v1-S3-pp_pibt-r1-maze-random-102",
+    "val-v1-S3-pp_pibt-r1-warehouse-random-102",
+    "val-v1-S3-pp_pibt-r1-warehouse-deep-random-102",
+    "val-v1-S3-pp_pibt-r1-warehouse-tight-random-102",
+    "val-v1-S3-pp_pibt-r1-warehouse-wide-random-102",
+    "val-v1-S3-pp_pibt-r1-blocks-flow@0.5-102",
+    "val-v1-S3-pp_pibt-r1-empty-flow@0.5-102",
+    "val-v1-S3-pp_pibt-r1-maze-flow@0.5-102",
+    "val-v1-S3-pp_pibt-r1-warehouse-flow@0.5-102",
+    "val-v1-S3-pp_pibt-r1-warehouse-deep-flow@0.5-102",
+    "val-v1-S3-pp_pibt-r1-warehouse-tight-flow@0.5-102",
+    "val-v1-S3-pp_pibt-r1-warehouse-wide-flow@0.5-102",
+    "val-v1-S3-pp_pibt-r1-blocks-swap@0.5-102",
+    "val-v1-S3-pp_pibt-r1-empty-swap@0.5-102",
+    "val-v1-S3-pp_pibt-r1-maze-swap@0.5-102",
+    "val-v1-S3-pp_pibt-r1-warehouse-swap@0.5-102",
+    "val-v1-S3-pp_pibt-r1-warehouse-deep-swap@0.5-102",
+    "val-v1-S3-pp_pibt-r1-warehouse-tight-swap@0.5-102",
+    "val-v1-S3-pp_pibt-r1-warehouse-wide-swap@0.5-102"
+   ],
+   "test_sets": [
+    "sanity-v1-S3-pp_pibt-r1-blocks-random-101",
+    "sanity-v1-S3-pp_pibt-r1-empty-random-101",
+    "sanity-v1-S3-pp_pibt-r1-maze-random-101",
+    "sanity-v1-S3-pp_pibt-r1-warehouse-random-101",
+    "sanity-v1-S3-pp_pibt-r1-warehouse-deep-random-101",
+    "sanity-v1-S3-pp_pibt-r1-warehouse-tight-random-101",
+    "sanity-v1-S3-pp_pibt-r1-warehouse-wide-random-101",
+    "sanity-v1-S3-pp_pibt-r1-blocks-flow@0.5-101",
+    "sanity-v1-S3-pp_pibt-r1-empty-flow@0.5-101",
+    "sanity-v1-S3-pp_pibt-r1-maze-flow@0.5-101"
+   ],
+   "seed": "597dbe3ec4dfae90",
+   "final": "ab2c0ccfd42030f4",
+   "refs": [
+    "ref-pp_pibt"
+   ]
+  }
+ }
+}

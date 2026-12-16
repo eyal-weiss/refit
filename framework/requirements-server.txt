@@ -1,0 +1,27 @@
+# Exact versions for evaluation hosts (lab servers), from the laptop environment the test suite passed on.
+# Direct: numpy scipy ribs networkx pytest; the rest are their dependencies. Regenerate with care:
+# every machine that writes to a shared results store should run the same versions.
+array-api-compat==1.15.0
+cloudpickle==3.1.2
+iniconfig==2.3.1
+joblib==1.6.0
+llvmlite==0.50.0
+narwhals==2.27.1
+networkx==3.7
+numba==0.68.0
+numpy==2.5.4
+numpy-groupies==0.14.1
+packaging==26.3
+pandas==3.0.6
+pluggy==1.7.0
+pybind11==3.1.0
+pygments==2.21.0
+pytest==9.1.1
+python-dateutil==2.9.0.post0
+ribs==0.12.0
+scikit-learn==1.9.1
+scipy==1.18.1
+six==1.17.0
+sortedcontainers==2.4.0
+threadpoolctl==3.7.0
+typing-extensions==4.16.0

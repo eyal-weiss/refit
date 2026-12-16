@@ -1,0 +1,1187 @@
+{
+ "name": "sel-v1-R-pibt-r1",
+ "code_hash": "dc0c464518",
+ "kind": "selection",
+ "recipe": "v1",
+ "sets": {
+  "val-v1-R-pibt-r1-blocks-random-101": {
+   "layout": "data/layouts/suite/blocks_101.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 43846,
+   "tag": "val-v1-R-pibt-r1-blocks-random-101",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 101
+  },
+  "val-v1-R-pibt-r1-empty-random-101": {
+   "layout": "data/layouts/suite/empty_101.json",
+   "motion": "translate4",
+   "fleet": "46x2x2,23x3x3,91x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 37402,
+   "tag": "val-v1-R-pibt-r1-empty-random-101",
+   "setting": "R",
+   "agents": 160,
+   "map_type": "empty",
+   "map_seed": 101
+  },
+  "val-v1-R-pibt-r1-maze-random-101": {
+   "layout": "data/layouts/suite/maze_101.json",
+   "motion": "translate4",
+   "fleet": "5x2x2,2x3x3,9x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 42561,
+   "tag": "val-v1-R-pibt-r1-maze-random-101",
+   "setting": "R",
+   "agents": 16,
+   "map_type": "maze",
+   "map_seed": 101
+  },
+  "val-v1-R-pibt-r1-rooms-random-101": {
+   "layout": "data/layouts/suite/rooms_101.json",
+   "motion": "translate4",
+   "fleet": "24x2x2,12x3x3,49x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 30665,
+   "tag": "val-v1-R-pibt-r1-rooms-random-101",
+   "setting": "R",
+   "agents": 85,
+   "map_type": "rooms",
+   "map_seed": 101
+  },
+  "val-v1-R-pibt-r1-warehouse-random-101": {
+   "layout": "data/layouts/suite/warehouse_101.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 35080,
+   "tag": "val-v1-R-pibt-r1-warehouse-random-101",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse",
+   "map_seed": 101
+  },
+  "val-v1-R-pibt-r1-warehouse-deep-random-101": {
+   "layout": "data/layouts/suite/warehouse-deep_101.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 39247,
+   "tag": "val-v1-R-pibt-r1-warehouse-deep-random-101",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 101
+  },
+  "val-v1-R-pibt-r1-warehouse-wide-random-101": {
+   "layout": "data/layouts/suite/warehouse-wide_101.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 34461,
+   "tag": "val-v1-R-pibt-r1-warehouse-wide-random-101",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse-wide",
+   "map_seed": 101
+  },
+  "val-v1-R-pibt-r1-blocks-flow@0.5-101": {
+   "layout": "data/layouts/suite/blocks_101.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 33656,
+   "tag": "val-v1-R-pibt-r1-blocks-flow@0.5-101",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  },
+  "val-v1-R-pibt-r1-empty-flow@0.5-101": {
+   "layout": "data/layouts/suite/empty_101.json",
+   "motion": "translate4",
+   "fleet": "46x2x2,23x3x3,91x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 49715,
+   "tag": "val-v1-R-pibt-r1-empty-flow@0.5-101",
+   "setting": "R",
+   "agents": 160,
+   "map_type": "empty",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  },
+  "val-v1-R-pibt-r1-maze-flow@0.5-101": {
+   "layout": "data/layouts/suite/maze_101.json",
+   "motion": "translate4",
+   "fleet": "5x2x2,2x3x3,9x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 32109,
+   "tag": "val-v1-R-pibt-r1-maze-flow@0.5-101",
+   "setting": "R",
+   "agents": 16,
+   "map_type": "maze",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  },
+  "val-v1-R-pibt-r1-rooms-flow@0.5-101": {
+   "layout": "data/layouts/suite/rooms_101.json",
+   "motion": "translate4",
+   "fleet": "24x2x2,12x3x3,49x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 39287,
+   "tag": "val-v1-R-pibt-r1-rooms-flow@0.5-101",
+   "setting": "R",
+   "agents": 85,
+   "map_type": "rooms",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  },
+  "val-v1-R-pibt-r1-warehouse-flow@0.5-101": {
+   "layout": "data/layouts/suite/warehouse_101.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 39306,
+   "tag": "val-v1-R-pibt-r1-warehouse-flow@0.5-101",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  },
+  "val-v1-R-pibt-r1-warehouse-deep-flow@0.5-101": {
+   "layout": "data/layouts/suite/warehouse-deep_101.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 47886,
+   "tag": "val-v1-R-pibt-r1-warehouse-deep-flow@0.5-101",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  },
+  "val-v1-R-pibt-r1-warehouse-wide-flow@0.5-101": {
+   "layout": "data/layouts/suite/warehouse-wide_101.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 38870,
+   "tag": "val-v1-R-pibt-r1-warehouse-wide-flow@0.5-101",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse-wide",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  },
+  "val-v1-R-pibt-r1-blocks-swap@0.5-101": {
+   "layout": "data/layouts/suite/blocks_101.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 37921,
+   "tag": "val-v1-R-pibt-r1-blocks-swap@0.5-101",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 101,
+   "structure": "swap@0.5"
+  },
+  "val-v1-R-pibt-r1-empty-swap@0.5-101": {
+   "layout": "data/layouts/suite/empty_101.json",
+   "motion": "translate4",
+   "fleet": "46x2x2,23x3x3,91x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 33674,
+   "tag": "val-v1-R-pibt-r1-empty-swap@0.5-101",
+   "setting": "R",
+   "agents": 160,
+   "map_type": "empty",
+   "map_seed": 101,
+   "structure": "swap@0.5"
+  },
+  "val-v1-R-pibt-r1-maze-swap@0.5-101": {
+   "layout": "data/layouts/suite/maze_101.json",
+   "motion": "translate4",
+   "fleet": "5x2x2,2x3x3,9x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 31412,
+   "tag": "val-v1-R-pibt-r1-maze-swap@0.5-101",
+   "setting": "R",
+   "agents": 16,
+   "map_type": "maze",
+   "map_seed": 101,
+   "structure": "swap@0.5"
+  },
+  "val-v1-R-pibt-r1-rooms-swap@0.5-101": {
+   "layout": "data/layouts/suite/rooms_101.json",
+   "motion": "translate4",
+   "fleet": "24x2x2,12x3x3,49x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 38702,
+   "tag": "val-v1-R-pibt-r1-rooms-swap@0.5-101",
+   "setting": "R",
+   "agents": 85,
+   "map_type": "rooms",
+   "map_seed": 101,
+   "structure": "swap@0.5"
+  },
+  "val-v1-R-pibt-r1-warehouse-swap@0.5-101": {
+   "layout": "data/layouts/suite/warehouse_101.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 45235,
+   "tag": "val-v1-R-pibt-r1-warehouse-swap@0.5-101",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse",
+   "map_seed": 101,
+   "structure": "swap@0.5"
+  },
+  "val-v1-R-pibt-r1-warehouse-deep-swap@0.5-101": {
+   "layout": "data/layouts/suite/warehouse-deep_101.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 44183,
+   "tag": "val-v1-R-pibt-r1-warehouse-deep-swap@0.5-101",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 101,
+   "structure": "swap@0.5"
+  },
+  "val-v1-R-pibt-r1-warehouse-wide-swap@0.5-101": {
+   "layout": "data/layouts/suite/warehouse-wide_101.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 31503,
+   "tag": "val-v1-R-pibt-r1-warehouse-wide-swap@0.5-101",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse-wide",
+   "map_seed": 101,
+   "structure": "swap@0.5"
+  },
+  "val-v1-R-pibt-r1-blocks-random-102": {
+   "layout": "data/layouts/suite/blocks_102.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 42364,
+   "tag": "val-v1-R-pibt-r1-blocks-random-102",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 102
+  },
+  "val-v1-R-pibt-r1-empty-random-102": {
+   "layout": "data/layouts/suite/empty_102.json",
+   "motion": "translate4",
+   "fleet": "46x2x2,23x3x3,91x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 40672,
+   "tag": "val-v1-R-pibt-r1-empty-random-102",
+   "setting": "R",
+   "agents": 160,
+   "map_type": "empty",
+   "map_seed": 102
+  },
+  "val-v1-R-pibt-r1-maze-random-102": {
+   "layout": "data/layouts/suite/maze_102.json",
+   "motion": "translate4",
+   "fleet": "5x2x2,2x3x3,9x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 47899,
+   "tag": "val-v1-R-pibt-r1-maze-random-102",
+   "setting": "R",
+   "agents": 16,
+   "map_type": "maze",
+   "map_seed": 102
+  },
+  "val-v1-R-pibt-r1-rooms-random-102": {
+   "layout": "data/layouts/suite/rooms_102.json",
+   "motion": "translate4",
+   "fleet": "24x2x2,12x3x3,49x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 38419,
+   "tag": "val-v1-R-pibt-r1-rooms-random-102",
+   "setting": "R",
+   "agents": 85,
+   "map_type": "rooms",
+   "map_seed": 102
+  },
+  "val-v1-R-pibt-r1-warehouse-random-102": {
+   "layout": "data/layouts/suite/warehouse_102.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 41618,
+   "tag": "val-v1-R-pibt-r1-warehouse-random-102",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse",
+   "map_seed": 102
+  },
+  "val-v1-R-pibt-r1-warehouse-deep-random-102": {
+   "layout": "data/layouts/suite/warehouse-deep_102.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 30005,
+   "tag": "val-v1-R-pibt-r1-warehouse-deep-random-102",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 102
+  },
+  "val-v1-R-pibt-r1-warehouse-wide-random-102": {
+   "layout": "data/layouts/suite/warehouse-wide_102.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 44519,
+   "tag": "val-v1-R-pibt-r1-warehouse-wide-random-102",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse-wide",
+   "map_seed": 102
+  },
+  "val-v1-R-pibt-r1-blocks-flow@0.5-102": {
+   "layout": "data/layouts/suite/blocks_102.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 42050,
+   "tag": "val-v1-R-pibt-r1-blocks-flow@0.5-102",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 102,
+   "structure": "flow@0.5"
+  },
+  "val-v1-R-pibt-r1-empty-flow@0.5-102": {
+   "layout": "data/layouts/suite/empty_102.json",
+   "motion": "translate4",
+   "fleet": "46x2x2,23x3x3,91x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 35625,
+   "tag": "val-v1-R-pibt-r1-empty-flow@0.5-102",
+   "setting": "R",
+   "agents": 160,
+   "map_type": "empty",
+   "map_seed": 102,
+   "structure": "flow@0.5"
+  },
+  "val-v1-R-pibt-r1-maze-flow@0.5-102": {
+   "layout": "data/layouts/suite/maze_102.json",
+   "motion": "translate4",
+   "fleet": "5x2x2,2x3x3,9x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 44439,
+   "tag": "val-v1-R-pibt-r1-maze-flow@0.5-102",
+   "setting": "R",
+   "agents": 16,
+   "map_type": "maze",
+   "map_seed": 102,
+   "structure": "flow@0.5"
+  },
+  "val-v1-R-pibt-r1-rooms-flow@0.5-102": {
+   "layout": "data/layouts/suite/rooms_102.json",
+   "motion": "translate4",
+   "fleet": "24x2x2,12x3x3,49x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 37069,
+   "tag": "val-v1-R-pibt-r1-rooms-flow@0.5-102",
+   "setting": "R",
+   "agents": 85,
+   "map_type": "rooms",
+   "map_seed": 102,
+   "structure": "flow@0.5"
+  },
+  "val-v1-R-pibt-r1-warehouse-flow@0.5-102": {
+   "layout": "data/layouts/suite/warehouse_102.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 42320,
+   "tag": "val-v1-R-pibt-r1-warehouse-flow@0.5-102",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse",
+   "map_seed": 102,
+   "structure": "flow@0.5"
+  },
+  "val-v1-R-pibt-r1-warehouse-deep-flow@0.5-102": {
+   "layout": "data/layouts/suite/warehouse-deep_102.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 31796,
+   "tag": "val-v1-R-pibt-r1-warehouse-deep-flow@0.5-102",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 102,
+   "structure": "flow@0.5"
+  },
+  "val-v1-R-pibt-r1-warehouse-wide-flow@0.5-102": {
+   "layout": "data/layouts/suite/warehouse-wide_102.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 42444,
+   "tag": "val-v1-R-pibt-r1-warehouse-wide-flow@0.5-102",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse-wide",
+   "map_seed": 102,
+   "structure": "flow@0.5"
+  },
+  "val-v1-R-pibt-r1-blocks-swap@0.5-102": {
+   "layout": "data/layouts/suite/blocks_102.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 31867,
+   "tag": "val-v1-R-pibt-r1-blocks-swap@0.5-102",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 102,
+   "structure": "swap@0.5"
+  },
+  "val-v1-R-pibt-r1-empty-swap@0.5-102": {
+   "layout": "data/layouts/suite/empty_102.json",
+   "motion": "translate4",
+   "fleet": "46x2x2,23x3x3,91x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 45104,
+   "tag": "val-v1-R-pibt-r1-empty-swap@0.5-102",
+   "setting": "R",
+   "agents": 160,
+   "map_type": "empty",
+   "map_seed": 102,
+   "structure": "swap@0.5"
+  },
+  "val-v1-R-pibt-r1-maze-swap@0.5-102": {
+   "layout": "data/layouts/suite/maze_102.json",
+   "motion": "translate4",
+   "fleet": "5x2x2,2x3x3,9x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 38222,
+   "tag": "val-v1-R-pibt-r1-maze-swap@0.5-102",
+   "setting": "R",
+   "agents": 16,
+   "map_type": "maze",
+   "map_seed": 102,
+   "structure": "swap@0.5"
+  },
+  "val-v1-R-pibt-r1-rooms-swap@0.5-102": {
+   "layout": "data/layouts/suite/rooms_102.json",
+   "motion": "translate4",
+   "fleet": "24x2x2,12x3x3,49x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 30868,
+   "tag": "val-v1-R-pibt-r1-rooms-swap@0.5-102",
+   "setting": "R",
+   "agents": 85,
+   "map_type": "rooms",
+   "map_seed": 102,
+   "structure": "swap@0.5"
+  },
+  "val-v1-R-pibt-r1-warehouse-swap@0.5-102": {
+   "layout": "data/layouts/suite/warehouse_102.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 42729,
+   "tag": "val-v1-R-pibt-r1-warehouse-swap@0.5-102",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse",
+   "map_seed": 102,
+   "structure": "swap@0.5"
+  },
+  "val-v1-R-pibt-r1-warehouse-deep-swap@0.5-102": {
+   "layout": "data/layouts/suite/warehouse-deep_102.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 42573,
+   "tag": "val-v1-R-pibt-r1-warehouse-deep-swap@0.5-102",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 102,
+   "structure": "swap@0.5"
+  },
+  "val-v1-R-pibt-r1-warehouse-wide-swap@0.5-102": {
+   "layout": "data/layouts/suite/warehouse-wide_102.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 49461,
+   "tag": "val-v1-R-pibt-r1-warehouse-wide-swap@0.5-102",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse-wide",
+   "map_seed": 102,
+   "structure": "swap@0.5"
+  },
+  "sanity-v1-R-pibt-r1-blocks-random-101": {
+   "layout": "data/layouts/suite/blocks_101.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 53269,
+   "tag": "sanity-v1-R-pibt-r1-blocks-random-101",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 101
+  },
+  "sanity-v1-R-pibt-r1-empty-random-101": {
+   "layout": "data/layouts/suite/empty_101.json",
+   "motion": "translate4",
+   "fleet": "46x2x2,23x3x3,91x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 47201,
+   "tag": "sanity-v1-R-pibt-r1-empty-random-101",
+   "setting": "R",
+   "agents": 160,
+   "map_type": "empty",
+   "map_seed": 101
+  },
+  "sanity-v1-R-pibt-r1-maze-random-101": {
+   "layout": "data/layouts/suite/maze_101.json",
+   "motion": "translate4",
+   "fleet": "5x2x2,2x3x3,9x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 55853,
+   "tag": "sanity-v1-R-pibt-r1-maze-random-101",
+   "setting": "R",
+   "agents": 16,
+   "map_type": "maze",
+   "map_seed": 101
+  },
+  "sanity-v1-R-pibt-r1-rooms-random-101": {
+   "layout": "data/layouts/suite/rooms_101.json",
+   "motion": "translate4",
+   "fleet": "24x2x2,12x3x3,49x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 40882,
+   "tag": "sanity-v1-R-pibt-r1-rooms-random-101",
+   "setting": "R",
+   "agents": 85,
+   "map_type": "rooms",
+   "map_seed": 101
+  },
+  "sanity-v1-R-pibt-r1-warehouse-random-101": {
+   "layout": "data/layouts/suite/warehouse_101.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 43806,
+   "tag": "sanity-v1-R-pibt-r1-warehouse-random-101",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse",
+   "map_seed": 101
+  },
+  "sanity-v1-R-pibt-r1-warehouse-deep-random-101": {
+   "layout": "data/layouts/suite/warehouse-deep_101.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 41650,
+   "tag": "sanity-v1-R-pibt-r1-warehouse-deep-random-101",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 101
+  },
+  "sanity-v1-R-pibt-r1-warehouse-wide-random-101": {
+   "layout": "data/layouts/suite/warehouse-wide_101.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 45120,
+   "tag": "sanity-v1-R-pibt-r1-warehouse-wide-random-101",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse-wide",
+   "map_seed": 101
+  },
+  "sanity-v1-R-pibt-r1-blocks-flow@0.5-101": {
+   "layout": "data/layouts/suite/blocks_101.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 44020,
+   "tag": "sanity-v1-R-pibt-r1-blocks-flow@0.5-101",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  },
+  "sanity-v1-R-pibt-r1-empty-flow@0.5-101": {
+   "layout": "data/layouts/suite/empty_101.json",
+   "motion": "translate4",
+   "fleet": "46x2x2,23x3x3,91x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 47429,
+   "tag": "sanity-v1-R-pibt-r1-empty-flow@0.5-101",
+   "setting": "R",
+   "agents": 160,
+   "map_type": "empty",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  },
+  "sanity-v1-R-pibt-r1-maze-flow@0.5-101": {
+   "layout": "data/layouts/suite/maze_101.json",
+   "motion": "translate4",
+   "fleet": "5x2x2,2x3x3,9x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 39726,
+   "tag": "sanity-v1-R-pibt-r1-maze-flow@0.5-101",
+   "setting": "R",
+   "agents": 16,
+   "map_type": "maze",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  }
+ },
+ "candidates": {
+  "v1-R-pibt-r1:1b505e97": {
+   "family": "pibt",
+   "sources": {
+    "pibt.generator": "def generate(order, step, view):\n    # Large-agent PIBT: in priority order, each agent takes its best compatible move and\n    # recursively pushes every agent in the way; a failed push undoes the whole branch.\n    # A turn blocked only by agents standing in its sweep makes the agent wait and push\n    # them out of the sweep area, so it can turn next step.\n    def push(i, depth):\n        if depth > 0 and step.exhausted():\n            return False\n        opts = step.options(i)\n        here_dist = step.state(i)[\"dist\"]\n        for k in step.rank(i, opts):\n            o = opts[k]\n            if depth > 0 and o[\"wait\"]:\n                continue\n            ok, blockers = step.check(i, o[\"pose\"])\n            if not ok:\n                if depth == 0 and o[\"dist\"] < here_dist and step.sweepers(i, o[\"pose\"]):\n                    m = step.mark()\n                    out = step.clear(i, o[\"pose\"])\n                    if out is not None and push_all(out, 0):\n                        return True\n                    step.undo(m)\n                continue\n            m = step.mark()\n            step.assign(i, o[\"pose\"])\n            if push_all(blockers, depth):\n                return True\n            step.undo(m)\n        return False\n\n    def push_all(agents, depth):\n        for j in agents:\n            if step.assigned(j) is None and not push(j, depth + 1):\n                return False\n        return True\n\n    for i in step.constrained():\n        if not push_all(step.blockers_of(i), 0):\n            return\n    for i in order:\n        if step.assigned(i) is None and not push(i, 0):\n            here = step.pose(i)\n            ok, blockers = step.check(i, here)\n            if not ok or blockers:\n                return\n            step.assign(i, here)\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-R-pibt-r1",
+    "key": "1b505e974f533068",
+    "role": "seed",
+    "final": false
+   }
+  },
+  "v1-R-pibt-r1:efd3a196": {
+   "family": "pibt",
+   "sources": {
+    "pibt.generator": "STATE = {}\n\n\ndef generate(order, step, view):\n    tb = view.toolbox\n    T = step.time\n    n = step.n_agents\n    cur = [step.pose(i) for i in range(n)]\n    CAP = 6000\n\n    def planned_at(plans, t0, i, t):\n        p = plans.get(i)\n        if p is None:\n            return None\n        k = t - t0\n        if k < 0:\n            return None\n        return p[min(k, len(p) - 1)]\n\n    def replan():\n        dists = [step.state(i)[\"dist\"] for i in range(n)]\n        ordr = sorted(range(n), key=lambda i: (-view.agents[i][\"area\"], -dists[i], i))\n        best = None\n        best_failed = None\n        for attempt in range(2):\n            table = tb.new_table()\n            new = {}\n            failed = []\n            for i in ordr:\n                p = table.path(i, cur[i], CAP)\n                if p is None or len(p) == 0:\n                    failed.append(i)\n                    continue\n                table.add_path(i, p)\n                new[i] = p\n            if best is None or len(failed) < len(best_failed):\n                best = new\n                best_failed = failed\n            if not failed:\n                break\n            fs = set(failed)\n            ordr = failed + [i for i in ordr if i not in fs]\n        STATE[\"plans\"] = best\n        STATE[\"T0\"] = T\n        STATE[\"last\"] = T\n        STATE[\"unplanned\"] = len(best_failed)\n\n    plans = STATE.get(\"plans\")\n    t0 = STATE.get(\"T0\", -1)\n    need = False\n    if plans is None or T < t0:\n        need = True\n    else:\n        consistent = all(planned_at(plans, t0, i, T) == cur[i] for i in plans)\n        since = T - STATE.get(\"last\", -100)\n        if not consistent and since >= 2:\n            need = True\n        elif STATE.get(\"unplanned\", 0) > 0 and since >= 8:\n            need = True\n    if need:\n        replan()\n    plans = STATE.get(\"plans\", {})\n    t0 = STATE.get(\"T0\", T)\n\n    pref = {}\n    for i in range(n):\n        if planned_at(plans, t0, i, T) == cur[i]:\n            nxt = planned_at(plans, t0, i, T + 1)\n            if nxt is not None:\n                pref[i] = nxt\n\n    def push(i, depth):\n        if depth > 0 and step.exhausted():\n            return False\n        opts = step.options(i)\n        here_dist = step.state(i)[\"dist\"]\n        idx = list(step.rank(i, opts))\n        want = pref.get(i)\n        if want is not None:\n            for k in range(len(opts)):\n                if opts[k][\"pose\"] == want:\n                    idx = [k] + [j for j in idx if j != k]\n                    break\n        for k in idx:\n            o = opts[k]\n            if depth > 0 and o[\"wait\"]:\n                continue\n            ok, blockers = step.check(i, o[\"pose\"])\n            if not ok:\n                if depth == 0 and o[\"dist\"] < here_dist and step.sweepers(i, o[\"pose\"]):\n                    m = step.mark()\n                    out = step.clear(i, o[\"pose\"])\n                    if out is not None and push_all(out, 0):\n                        return True\n                    step.undo(m)\n                continue\n            m = step.mark()\n            step.assign(i, o[\"pose\"])\n            if push_all(blockers, depth):\n                return True\n            step.undo(m)\n        return False\n\n    def push_all(agents, depth):\n        for j in agents:\n            if step.assigned(j) is None and not push(j, depth + 1):\n                return False\n        return True\n\n    for i in step.constrained():\n        if not push_all(step.blockers_of(i), 0):\n            return\n\n    # planned agents first (in host order), then the rest\n    seq = [i for i in order if i in pref] + [i for i in order if i not in pref]\n    for i in seq:\n        if step.assigned(i) is None and not push(i, 0):\n            here = step.pose(i)\n            ok, blockers = step.check(i, here)\n            if not ok or blockers:\n                return\n            step.assign(i, here)\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-R-pibt-r1",
+    "key": "efd3a1968b4bdfef",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-R-pibt-r1:ee8b3a01": {
+   "family": "pibt",
+   "sources": {
+    "pibt.generator": "import random\n\nSTATE = {}\n\n\ndef generate(order, step, view):\n    tb = view.toolbox\n    T = step.time\n    n = step.n_agents\n    cur = [tuple(step.pose(i)) for i in range(n)]\n    CAP_INC = 4000\n    CAP_FULL = 5000\n    GAP = 4\n    ATT = 6\n    H = 5\n\n    key = (n, view.width, view.height, tuple(tuple(view.agents[i][\"start\"]) for i in range(n)))\n    if STATE.get(\"key\") != key or T < STATE.get(\"lastT\", -1):\n        STATE.clear()\n        STATE[\"key\"] = key\n        STATE[\"plans\"] = {}\n        STATE[\"lastfull\"] = -1000\n    STATE[\"lastT\"] = T\n    plans = STATE[\"plans\"]\n\n    dists = [step.state(i)[\"dist\"] for i in range(n)]\n    areas = [view.agents[i][\"area\"] for i in range(n)]\n\n    def at(i, t):\n        e = plans.get(i)\n        if e is None:\n            return None\n        s, p = e\n        k = t - s\n        if k < 0:\n            return None\n        if k < len(p):\n            return p[k]\n        return p[-1]\n\n    # drop plans of agents that are off schedule\n    for i in list(plans.keys()):\n        if at(i, T) != cur[i]:\n            del plans[i]\n\n    def plan_order(ordr):\n        table = tb.new_table()\n        new = {}\n        failed = []\n        for i in ordr:\n            p = table.path(i, cur[i], CAP_FULL)\n            if not p:\n                failed.append(i)\n                continue\n            p = [tuple(q) for q in p]\n            table.add_path(i, p)\n            new[i] = p\n        return new, failed\n\n    def full_replan(hint0):\n        rng = random.Random(T * 1000003 + n * 7 + 12345)\n        base = sorted(range(n), key=lambda i: (-areas[i], -dists[i], i))\n        hint = list(hint0)\n        best = None\n        for a in range(ATT):\n            if a == 0:\n                ordr = hint + [i for i in base if i not in hint]\n            elif a == 1:\n                ordr = list(base)\n            else:\n                h = list(hint)\n                rng.shuffle(h)\n                rest = [i for i in base if i not in h]\n                if a % 2 == 0:\n                    rng.shuffle(rest)\n                ordr = h + rest\n            new, fl = plan_order(ordr)\n            score = (len(fl), sum(len(p) for p in new.values()))\n            if best is None or score < best[2]:\n                best = (new, fl, score)\n            if not fl:\n                break\n            hint = fl + [i for i in hint if i not in fl]\n        return best\n\n    free = [i for i in range(n) if i not in plans]\n    if free:\n        table = tb.new_table()\n        for i in list(plans.keys()):\n            s, p = plans[i]\n            k = T - s\n            suf = p[k:] if k < len(p) else [p[-1]]\n            table.add_path(i, suf)\n        free.sort(key=lambda i: (-areas[i], -dists[i], i))\n        failed = []\n        for i in free:\n            p = table.path(i, cur[i], CAP_INC)\n            if p:\n                p = [tuple(q) for q in p]\n                table.add_path(i, p)\n                plans[i] = (T, p)\n            else:\n                failed.append(i)\n        if failed and T - STATE[\"lastfull\"] >= GAP:\n            STATE[\"lastfull\"] = T\n            res = full_replan(failed)\n            if res is not None and len(res[1]) < len(failed):\n                plans.clear()\n                for i, p in res[0].items():\n                    plans[i] = (T, p)\n\n    pref = {}\n    for i in range(n):\n        if at(i, T) == cur[i]:\n            nxt = at(i, T + 1)\n            if nxt is not None:\n                pref[i] = nxt\n\n    # cells planned agents will occupy in the next few steps\n    fut = {}\n    for i in pref:\n        for k in range(1, H + 1):\n            q = at(i, T + k)\n            if q is None:\n                break\n            for c in view.cells(i, q):\n                c = tuple(c)\n                v = fut.get(c)\n                if v is None or v > k:\n                    fut[c] = k\n\n    def option_order(i, opts):\n        idx = list(step.rank(i, opts))\n        want = pref.get(i)\n        if want is not None:\n            for k in range(len(opts)):\n                if tuple(opts[k][\"pose\"]) == want:\n                    return [k] + [j for j in idx if j != k]\n            return idx\n        if not fut:\n            return idx\n        pos = {k: r for r, k in enumerate(idx)}\n        sc = {}\n        for k in idx:\n            hard = 0\n            soft = 0\n            for c in view.cells(i, opts[k][\"pose\"]):\n                kk = fut.get(tuple(c))\n                if kk is not None:\n                    if kk == 1:\n                        hard += 1\n                    else:\n                        soft += H + 1 - kk\n            sc[k] = (1 if hard else 0, soft, pos[k])\n        return sorted(idx, key=lambda k: sc[k])\n\n    def push(i, depth):\n        if depth > 0 and step.exhausted():\n            return False\n        opts = step.options(i)\n        here_dist = dists[i]\n        for k in option_order(i, opts):\n            o = opts[k]\n            if depth > 0 and o[\"wait\"]:\n                continue\n            ok, blockers = step.check(i, o[\"pose\"])\n            if not ok:\n                if depth == 0 and o[\"dist\"] < here_dist and step.sweepers(i, o[\"pose\"]):\n                    m = step.mark()\n                    out = step.clear(i, o[\"pose\"])\n                    if out is not None and push_all(out, 0):\n                        return True\n                    step.undo(m)\n                continue\n            m = step.mark()\n            step.assign(i, o[\"pose\"])\n            if push_all(blockers, depth):\n                return True\n            step.undo(m)\n        return False\n\n    def push_all(agents, depth):\n        for j in agents:\n            if step.assigned(j) is None and not push(j, depth + 1):\n                return False\n        return True\n\n    for i in step.constrained():\n        if not push_all(step.blockers_of(i), 0):\n            return\n\n    seq = [i for i in order if i in pref] + [i for i in order if i not in pref]\n    for i in seq:\n        if step.assigned(i) is None and not push(i, 0):\n            here = step.pose(i)\n            ok, blockers = step.check(i, here)\n            if not ok or blockers:\n                return\n            step.assign(i, here)\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-R-pibt-r1",
+    "key": "ee8b3a0165be8a15",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-R-pibt-r1:d2dc376e": {
+   "family": "pibt",
+   "sources": {
+    "pibt.generator": "import random\n\nSTATE = {}\n\n\ndef generate(order, step, view):\n    tb = view.toolbox\n    T = step.time\n    n = step.n_agents\n    cur = [tuple(step.pose(i)) for i in range(n)]\n    CAP_INC = 4000\n    CAP_FULL = 5000\n    GAP = 4\n    ATT = 6\n    H = 5\n    W = 0.5\n\n    key = (n, view.width, view.height, tuple(tuple(view.agents[i][\"start\"]) for i in range(n)))\n    if STATE.get(\"key\") != key or T < STATE.get(\"lastT\", -1):\n        STATE.clear()\n        STATE[\"key\"] = key\n        STATE[\"plans\"] = {}\n        STATE[\"lastfull\"] = -1000\n        STATE[\"visits\"] = {}\n        STATE[\"prev\"] = [None] * n\n        STATE[\"stuck\"] = [0] * n\n        STATE[\"frozen\"] = 0\n        STATE[\"tie\"] = [random.Random(1234567 + 7919 * i).random() for i in range(n)]\n        STATE[\"seenT\"] = -1\n    STATE[\"lastT\"] = T\n    plans = STATE[\"plans\"]\n    visits = STATE[\"visits\"]\n    prev = STATE[\"prev\"]\n    stuck = STATE[\"stuck\"]\n    tie = STATE[\"tie\"]\n\n    states = [step.state(i) for i in range(n)]\n    dists = [states[i][\"dist\"] for i in range(n)]\n    areas = [view.agents[i][\"area\"] for i in range(n)]\n\n    if STATE[\"seenT\"] != T:\n        STATE[\"seenT\"] = T\n        moved = False\n        for i in range(n):\n            p = cur[i]\n            if prev[i] is not None and p == prev[i]:\n                stuck[i] += 1\n            else:\n                if prev[i] is not None:\n                    moved = True\n                stuck[i] = 0\n            prev[i] = p\n            if not states[i][\"at_goal\"]:\n                kk = (i, p)\n                visits[kk] = visits.get(kk, 0) + 1\n        all_goal = all(s[\"at_goal\"] for s in states)\n        if T > 0 and not moved and not all_goal:\n            STATE[\"frozen\"] += 1\n            r = random.Random(T * 7919 + STATE[\"frozen\"] * 31 + 5)\n            for i in range(n):\n                tie[i] = r.random()\n        else:\n            STATE[\"frozen\"] = 0\n    frozen = STATE[\"frozen\"]\n\n    def at(i, t):\n        e = plans.get(i)\n        if e is None:\n            return None\n        s, p = e\n        k = t - s\n        if k < 0:\n            return None\n        if k < len(p):\n            return p[k]\n        return p[-1]\n\n    for i in list(plans.keys()):\n        if at(i, T) != cur[i]:\n            del plans[i]\n\n    def plan_order(ordr):\n        table = tb.new_table()\n        new = {}\n        failed = []\n        for i in ordr:\n            p = table.path(i, cur[i], CAP_FULL)\n            if not p:\n                failed.append(i)\n                continue\n            p = [tuple(q) for q in p]\n            table.add_path(i, p)\n            new[i] = p\n        return new, failed\n\n    def full_replan(hint0):\n        rng = random.Random(T * 1000003 + n * 7 + 12345 + frozen * 101)\n        base = sorted(range(n), key=lambda i: (-areas[i], -dists[i], i))\n        hint = list(hint0)\n        best = None\n        for a in range(ATT):\n            if a == 0:\n                ordr = hint + [i for i in base if i not in hint]\n            elif a == 1:\n                ordr = list(base)\n            else:\n                h = list(hint)\n                rng.shuffle(h)\n                rest = [i for i in base if i not in h]\n                if a % 2 == 0:\n                    rng.shuffle(rest)\n                ordr = h + rest\n            new, fl = plan_order(ordr)\n            score = (len(fl), sum(len(p) for p in new.values()))\n            if best is None or score < best[2]:\n                best = (new, fl, score)\n            if not fl:\n                break\n            hint = fl + [i for i in hint if i not in fl]\n        return best\n\n    unplanned = [i for i in range(n) if i not in plans]\n    if unplanned:\n        table = tb.new_table()\n        for i in list(plans.keys()):\n            s, p = plans[i]\n            k = T - s\n            suf = p[k:] if k < len(p) else [p[-1]]\n            table.add_path(i, suf)\n        unplanned.sort(key=lambda i: (-areas[i], -dists[i], i))\n        failed = []\n        for i in unplanned:\n            p = table.path(i, cur[i], CAP_INC)\n            if p:\n                p = [tuple(q) for q in p]\n                table.add_path(i, p)\n                plans[i] = (T, p)\n            else:\n                failed.append(i)\n        long_stuck = any(stuck[i] >= 8 for i in failed)\n        urgent = frozen >= 2 or long_stuck\n        if failed and (T - STATE[\"lastfull\"] >= GAP or (urgent and T - STATE[\"lastfull\"] >= 2)):\n            STATE[\"lastfull\"] = T\n            res = full_replan(failed)\n            if res is not None:\n                nf = len(res[1])\n                if nf < len(failed) or (urgent and nf <= len(failed)):\n                    plans.clear()\n                    for i, p in res[0].items():\n                        plans[i] = (T, p)\n\n    pref = {}\n    for i in range(n):\n        if at(i, T) == cur[i]:\n            nxt = at(i, T + 1)\n            if nxt is not None:\n                pref[i] = nxt\n\n    fut = {}\n    for i in pref:\n        for k in range(1, H + 1):\n            q = at(i, T + k)\n            if q is None:\n                break\n            for c in view.cells(i, q):\n                c = tuple(c)\n                v = fut.get(c)\n                if v is None or v > k:\n                    fut[c] = k\n\n    rng2 = random.Random(T * 7777 + 31)\n\n    def option_order(i, opts, depth):\n        idx = list(step.rank(i, opts))\n        want = pref.get(i)\n        if want is not None:\n            for k in range(len(opts)):\n                if tuple(opts[k][\"pose\"]) == want:\n                    return [k] + [j for j in idx if j != k]\n            return idx\n        pos = {k: r for r, k in enumerate(idx)}\n        sc = {}\n        for k in idx:\n            o = opts[k]\n            pz = tuple(o[\"pose\"])\n            hard = 0\n            soft = 0\n            if fut:\n                for c in view.cells(i, pz):\n                    kk = fut.get(tuple(c))\n                    if kk is not None:\n                        if kk == 1:\n                            hard += 1\n                        else:\n                            soft += H + 1 - kk\n            d = o[\"dist\"]\n            s = float(d)\n            if d > 0:\n                s += W * visits.get((i, pz), 0)\n            s += 0.3 * soft\n            s += (1.0 if depth > 0 else 0.2) * len(o[\"blocker_ids\"])\n            s += 0.01 * rng2.random()\n            sc[k] = (1 if hard else 0, s, pos[k])\n        return sorted(idx, key=lambda k: sc[k])\n\n    def push(i, depth):\n        if depth > 0 and (step.exhausted() or depth > 12):\n            return False\n        opts = step.options(i)\n        here_dist = dists[i]\n        for k in option_order(i, opts, depth):\n            o = opts[k]\n            if depth > 0 and o[\"wait\"]:\n                continue\n            ok, blockers = step.check(i, o[\"pose\"])\n            if not ok:\n                if depth == 0 and o[\"dist\"] < here_dist and step.sweepers(i, o[\"pose\"]):\n                    m = step.mark()\n                    out = step.clear(i, o[\"pose\"])\n                    if out is not None and push_all(out, 0):\n                        return True\n                    step.undo(m)\n                continue\n            m = step.mark()\n            step.assign(i, o[\"pose\"])\n            if push_all(blockers, depth):\n                return True\n            step.undo(m)\n        return False\n\n    def push_all(agents, depth):\n        for j in agents:\n            if step.assigned(j) is None and not push(j, depth + 1):\n                return False\n        return True\n\n    for i in step.constrained():\n        if not push_all(step.blockers_of(i), 0):\n            return\n\n    rankpos = {a: r for r, a in enumerate(order)}\n    planned_seq = [i for i in order if i in pref]\n    rest = [i for i in order if i not in pref]\n    rest.sort(key=lambda i: (1 if states[i][\"at_goal\"] else 0, -states[i][\"elapsed\"], tie[i], rankpos[i]))\n    seq = planned_seq + rest\n    for i in seq:\n        if step.assigned(i) is None and not push(i, 0):\n            here = step.pose(i)\n            ok, blockers = step.check(i, here)\n            if not ok or blockers:\n                return\n            step.assign(i, here)\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-R-pibt-r1",
+    "key": "d2dc376ef79a46c6",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-R-pibt-r1:3320b164": {
+   "family": "pibt",
+   "sources": {
+    "pibt.generator": "import random\n\nSTATE = {}\n\n\ndef generate(order, step, view):\n    tb = view.toolbox\n    T = step.time\n    n = step.n_agents\n    cur = [step.pose(i) for i in range(n)]\n    CAP = 8000\n\n    sig = (view.width, view.height, n,\n           tuple((tuple(a[\"start\"]), tuple(a[\"goal\"])) for a in view.agents))\n    if STATE.get(\"sig\") != sig:\n        STATE.clear()\n        STATE[\"sig\"] = sig\n\n    def planned_at(plans, t0, i, t):\n        p = plans.get(i)\n        if p is None:\n            return None\n        k = t - t0\n        if k < 0:\n            return None\n        return p[min(k, len(p) - 1)]\n\n    def plan_order(ordr):\n        table = tb.new_table()\n        new = {}\n        failed = []\n        cost = 0\n        for i in ordr:\n            p = table.path(i, cur[i], CAP)\n            if not p:\n                failed.append(i)\n                continue\n            table.add_path(i, p)\n            new[i] = list(p)\n            cost += len(p)\n        return table, new, failed, cost\n\n    def replan(attempts):\n        rng = random.Random(T * 7919 + n * 31 + 17)\n        base = STATE.get(\"prio\")\n        if base is None or len(base) != n:\n            dists = [step.state(i)[\"dist\"] for i in range(n)]\n            base = sorted(range(n), key=lambda i: (-view.agents[i][\"area\"], -dists[i], i))\n        ordr = list(base)\n        best = None\n        for a in range(attempts):\n            table, new, failed, cost = plan_order(ordr)\n            key = (len(failed), cost)\n            if best is None or key < best[0]:\n                best = (key, table, new, failed, list(ordr))\n            if not failed:\n                break\n            fs = set(failed)\n            if a == 0:\n                ordr = failed + [i for i in ordr if i not in fs]\n            else:\n                rest = [i for i in base if i not in fs]\n                rng.shuffle(rest)\n                rest.sort(key=lambda i: -view.agents[i][\"area\"] if rng.random() < 0.5 else 0)\n                f2 = list(failed)\n                rng.shuffle(f2)\n                ordr = f2 + rest\n        key, table, new, failed, used = best\n        fs = set(failed)\n        STATE[\"plans\"] = new\n        STATE[\"table\"] = table\n        STATE[\"T0\"] = T\n        STATE[\"last\"] = T\n        STATE[\"unplanned\"] = len(failed)\n        STATE[\"prio\"] = failed + [i for i in used if i not in fs]\n\n    plans = STATE.get(\"plans\")\n    t0 = STATE.get(\"T0\", -1)\n    need = False\n    attempts = 4\n    if plans is None or T < t0:\n        need = True\n    else:\n        since = T - STATE.get(\"last\", -100)\n        consistent = all(planned_at(plans, t0, i, T) == cur[i] for i in plans)\n        if not consistent and since >= 1:\n            need = True\n            if since < 3:\n                attempts = 2\n        elif STATE.get(\"unplanned\", 0) > 0 and since >= 5:\n            need = True\n    if need:\n        replan(attempts)\n    plans = STATE.get(\"plans\", {})\n    t0 = STATE.get(\"T0\", T)\n    table = STATE.get(\"table\")\n    prio = STATE.get(\"prio\") or list(range(n))\n    prio_pos = {a: r for r, a in enumerate(prio)}\n\n    pref = {}\n    for i in range(n):\n        if planned_at(plans, t0, i, T) == cur[i]:\n            nxt = planned_at(plans, t0, i, T + 1)\n            if nxt is not None:\n                pref[i] = nxt\n\n    kk = T + 1 - t0\n\n    def penalty(i, pose):\n        if table is None or kk < 0:\n            return 0\n        s = 0\n        for (x, y) in view.cells(i, pose):\n            for t in (kk, kk + 1):\n                o = table.occupant(t, x, y)\n                if o is not None and o != i:\n                    s += 1\n        return s\n\n    def push(i, depth):\n        if depth > 0 and step.exhausted():\n            return False\n        opts = step.options(i)\n        if not opts:\n            return False\n        here_dist = step.state(i)[\"dist\"]\n        idx = list(step.rank(i, opts))\n        want = pref.get(i)\n        if want is not None:\n            for k in range(len(opts)):\n                if opts[k][\"pose\"] == want:\n                    idx = [k] + [j for j in idx if j != k]\n                    break\n        elif i not in plans and table is not None:\n            pos = {k: r for r, k in enumerate(idx)}\n            pen = {k: penalty(i, opts[k][\"pose\"]) for k in idx}\n            idx.sort(key=lambda k: (pen[k], pos[k]))\n        for k in idx:\n            o = opts[k]\n            if depth > 0 and o[\"wait\"]:\n                continue\n            ok, blockers = step.check(i, o[\"pose\"])\n            if not ok:\n                if depth == 0 and o[\"dist\"] < here_dist and step.sweepers(i, o[\"pose\"]):\n                    m = step.mark()\n                    out = step.clear(i, o[\"pose\"])\n                    if out is not None and push_all(out, 0):\n                        return True\n                    step.undo(m)\n                continue\n            m = step.mark()\n            step.assign(i, o[\"pose\"])\n            if push_all(blockers, depth):\n                return True\n            step.undo(m)\n        return False\n\n    def push_all(agents, depth):\n        for j in agents:\n            if step.assigned(j) is None and not push(j, depth + 1):\n                return False\n        return True\n\n    for i in step.constrained():\n        if not push_all(step.blockers_of(i), 0):\n            return\n\n    planned_seq = sorted([i for i in range(n) if i in pref],\n                         key=lambda i: (prio_pos.get(i, n), i))\n    rest = [i for i in order if i not in pref]\n    for i in planned_seq + rest:\n        if step.assigned(i) is not None:\n            continue\n        if not push(i, 0):\n            here = step.pose(i)\n            ok, blockers = step.check(i, here)\n            if ok and not blockers:\n                step.assign(i, here)\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-R-pibt-r1",
+    "key": "3320b164c64cd42a",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-R-pibt-r1:0d8000d6": {
+   "family": "pibt",
+   "sources": {
+    "pibt.generator": "import random\nimport heapq\n\nSTATE = {}\n\n\ndef generate(order, step, view):\n    tb = view.toolbox\n    T = step.time\n    n = step.n_agents\n    INF = view.INF\n    cur = [tuple(step.pose(i)) for i in range(n)]\n    CAP = 4000\n    CAP_BIG = 10000\n    HOLD = 10\n    GAP = 4\n    RETRY = 3\n    ATT = 4\n    H = 5\n    STAG = 25\n\n    key = (n, view.width, view.height, tuple(tuple(view.agents[i][\"start\"]) for i in range(n)))\n    if STATE.get(\"key\") != key or T < STATE.get(\"lastT\", -1):\n        STATE.clear()\n        STATE[\"key\"] = key\n        STATE[\"plans\"] = {}\n        STATE[\"failed\"] = []\n        STATE[\"lastfull\"] = -1000\n        STATE[\"lastretry\"] = -1000\n        STATE[\"prev\"] = [None] * n\n        STATE[\"frozen\"] = 0\n        STATE[\"seenT\"] = -1\n        STATE[\"pcache\"] = {}\n        STATE[\"visits\"] = {}\n        STATE[\"rank\"] = {}\n        STATE[\"bestprog\"] = None\n        STATE[\"lastprog\"] = T\n        STATE[\"nfull\"] = 0\n        STATE[\"tie\"] = [random.Random(99991 + 7919 * i).random() for i in range(n)]\n        gc = []\n        for i in range(n):\n            a = view.agents[i]\n            g = a[\"goal\"]\n            h = g[2] if g[2] is not None else a[\"start\"][2]\n            gc.append(set(tuple(c) for c in view.cells(i, (g[0], g[1], h))))\n        STATE[\"gcells\"] = gc\n    STATE[\"lastT\"] = T\n    plans = STATE[\"plans\"]\n    pcache = STATE[\"pcache\"]\n    visits = STATE[\"visits\"]\n    gcells = STATE[\"gcells\"]\n    tie = STATE[\"tie\"]\n\n    states = [step.state(i) for i in range(n)]\n    dists = [states[i][\"dist\"] for i in range(n)]\n    areas = [view.agents[i][\"area\"] for i in range(n)]\n\n    if STATE[\"seenT\"] != T:\n        STATE[\"seenT\"] = T\n        prev = STATE[\"prev\"]\n        moved = False\n        for i in range(n):\n            if prev[i] is not None and prev[i] != cur[i]:\n                moved = True\n            prev[i] = cur[i]\n            if not states[i][\"at_goal\"]:\n                kk = (i, cur[i])\n                visits[kk] = visits.get(kk, 0) + 1\n        if T > 0 and not moved and not all(s[\"at_goal\"] for s in states):\n            STATE[\"frozen\"] += 1\n            r = random.Random(T * 7919 + STATE[\"frozen\"] * 31 + 3)\n            for i in range(n):\n                tie[i] = r.random()\n        else:\n            STATE[\"frozen\"] = 0\n        ng = sum(1 for s in states if s[\"at_goal\"])\n        sd = sum(d for d in dists if d < INF)\n        prog = (ng, -sd)\n        bp = STATE[\"bestprog\"]\n        if bp is None or prog > bp:\n            STATE[\"bestprog\"] = prog\n            STATE[\"lastprog\"] = T\n    frozen = STATE[\"frozen\"]\n    stagnant = T - STATE[\"lastprog\"]\n    stuck = stagnant >= STAG\n\n    def spath(i):\n        p = cur[i]\n        k = (i, p)\n        s = pcache.get(k)\n        if s is not None:\n            return s\n        cells = set()\n        d = view.dist(i, p)\n        steps = 0\n        while 0 < d < INF and steps < 3000:\n            steps += 1\n            for c in view.cells(i, p):\n                cells.add(tuple(c))\n            best = None\n            bd = d\n            for q in view.neighbours(i, p):\n                q = tuple(q)\n                if q == p or not view.fits(i, q):\n                    continue\n                dq = view.dist(i, q)\n                if dq < bd:\n                    bd = dq\n                    best = q\n            if best is None:\n                break\n            p = best\n            d = bd\n        for c in view.cells(i, p):\n            cells.add(tuple(c))\n        pcache[k] = cells\n        return cells\n\n    def topo(boost, ties):\n        pc = [spath(i) for i in range(n)]\n        succ = [[] for _ in range(n)]\n        indeg = [0] * n\n        for i in range(n):\n            ci = pc[i]\n            for j in range(n):\n                if j != i and not gcells[j].isdisjoint(ci):\n                    succ[i].append(j)\n                    indeg[j] += 1\n\n        def kf(i):\n            return (0 if i in boost else 1, -areas[i], -dists[i], ties[i], i)\n\n        heap = [(kf(i), i) for i in range(n) if indeg[i] == 0]\n        heapq.heapify(heap)\n        done = [False] * n\n        out = []\n        while len(out) < n:\n            if not heap:\n                rem = [i for i in range(n) if not done[i]]\n                c = min(rem, key=lambda i: (indeg[i], kf(i)))\n                indeg[c] = 0\n                heapq.heappush(heap, (kf(c), c))\n            _, i = heapq.heappop(heap)\n            if done[i]:\n                continue\n            done[i] = True\n            out.append(i)\n            for j in succ[i]:\n                if not done[j]:\n                    indeg[j] -= 1\n                    if indeg[j] == 0:\n                        heapq.heappush(heap, (kf(j), j))\n        return out\n\n    def at(i, t):\n        e = plans.get(i)\n        if e is None:\n            return None\n        s, p = e\n        k = t - s\n        if k < 0:\n            return None\n        return p[k] if k < len(p) else p[-1]\n\n    def plan_order(ordr, bigset):\n        table = tb.new_table()\n        new = {}\n        failed = []\n        for i in ordr:\n            cap = CAP_BIG if i in bigset else CAP\n            p = table.path(i, cur[i], cap)\n            if not p:\n                failed.append(i)\n                table.hold(i, cur[i], HOLD)\n                continue\n            p = [tuple(q) for q in p]\n            table.add_path(i, p)\n            new[i] = p\n        return new, failed\n\n    def full_replan(prev_failed):\n        STATE[\"nfull\"] += 1\n        rng = random.Random(T * 1000003 + 7 * n + 17 + frozen * 101 + STATE[\"nfull\"] * 13)\n        fs = set(prev_failed)\n        bigset = set(prev_failed) if stuck else set()\n        att = ATT + (4 if stuck else 0)\n        best = None\n        for a in range(att):\n            if a == 0:\n                ordr = topo(set(), tie)\n            elif a == 1:\n                ordr = topo(fs, tie)\n            elif stuck and a % 2 == 0:\n                ordr = list(range(n))\n                rng.shuffle(ordr)\n                f2 = sorted(fs, key=lambda i: (-areas[i], rng.random()))\n                ordr = f2 + [i for i in ordr if i not in fs]\n            else:\n                rt = [rng.random() for _ in range(n)]\n                f2 = list(fs)\n                rng.shuffle(f2)\n                ordr = f2 + [i for i in topo(set(), rt) if i not in fs]\n            new, fl = plan_order(ordr, bigset)\n            score = (len(fl), sum(len(p) for p in new.values()))\n            if best is None or score < best[2]:\n                best = (new, fl, score, ordr)\n            if not fl:\n                break\n            fs = set(fl) | fs\n        return best\n\n    for i in list(plans.keys()):\n        if at(i, T) != cur[i]:\n            del plans[i]\n\n    prev_failed = [i for i in STATE[\"failed\"] if i not in plans]\n    unplanned = [i for i in range(n) if i not in plans]\n    rank = STATE[\"rank\"]\n    if not rank:\n        rank.update({a: r for r, a in enumerate(topo(set(), tie))})\n\n    if unplanned:\n        retry = T - STATE[\"lastretry\"] >= RETRY or frozen >= 1\n        pfs = set(prev_failed)\n        to_plan = [i for i in unplanned if i not in pfs]\n        if retry:\n            to_plan = list(unplanned)\n            STATE[\"lastretry\"] = T\n        failed = []\n        if to_plan:\n            table = tb.new_table()\n            for i in list(plans.keys()):\n                s, p = plans[i]\n                k = T - s\n                table.add_path(i, p[k:] if k < len(p) else [p[-1]])\n            for i in unplanned:\n                if i not in to_plan:\n                    table.hold(i, cur[i], HOLD)\n                    failed.append(i)\n            to_plan.sort(key=lambda i: (rank.get(i, n), i))\n            for i in to_plan:\n                cap = CAP_BIG if (stuck and i in pfs) else CAP\n                p = table.path(i, cur[i], cap)\n                if p:\n                    p = [tuple(q) for q in p]\n                    table.add_path(i, p)\n                    plans[i] = (T, p)\n                else:\n                    failed.append(i)\n                    table.hold(i, cur[i], HOLD)\n        else:\n            failed = list(unplanned)\n        urgent = frozen >= 2 or stuck\n        gap = GAP if not stuck else GAP + 1\n        if failed and (T - STATE[\"lastfull\"] >= gap or (frozen >= 2 and T - STATE[\"lastfull\"] >= 2)):\n            STATE[\"lastfull\"] = T\n            res = full_replan(failed)\n            if res is not None:\n                nf = len(res[1])\n                if nf < len(failed) or (urgent and nf <= len(failed)):\n                    plans.clear()\n                    for i, p in res[0].items():\n                        plans[i] = (T, p)\n                    failed = list(res[1])\n                    rank.clear()\n                    rank.update({a: r for r, a in enumerate(res[3])})\n                    if stuck:\n                        r = random.Random(T * 4421 + 77 + STATE[\"nfull\"])\n                        for i in range(n):\n                            tie[i] = r.random()\n        STATE[\"failed\"] = failed\n    else:\n        STATE[\"failed\"] = []\n\n    pref = {}\n    for i in range(n):\n        if at(i, T) == cur[i]:\n            nx = at(i, T + 1)\n            if nx is not None:\n                pref[i] = nx\n\n    fut = {}\n    for i in pref:\n        for k in range(1, H + 1):\n            q = at(i, T + k)\n            if q is None:\n                break\n            for c in view.cells(i, q):\n                c = tuple(c)\n                v = fut.get(c)\n                if v is None or v > k:\n                    fut[c] = k\n\n    rng2 = random.Random(T * 7777 + 31)\n    vw = 0.5 if not stuck else 1.0\n\n    def option_order(i, opts, depth):\n        idx = list(step.rank(i, opts))\n        want = pref.get(i)\n        if want is not None:\n            for k in range(len(opts)):\n                if tuple(opts[k][\"pose\"]) == want:\n                    return [k] + [j for j in idx if j != k]\n            return idx\n        pos = {k: r for r, k in enumerate(idx)}\n        sc = {}\n        for k in idx:\n            o = opts[k]\n            pz = tuple(o[\"pose\"])\n            hard = 0\n            soft = 0\n            if fut:\n                for c in view.cells(i, pz):\n                    v = fut.get(tuple(c))\n                    if v is not None:\n                        if v == 1:\n                            hard += 1\n                        else:\n                            soft += H + 1 - v\n            d = o[\"dist\"]\n            s = float(d)\n            if d > 0:\n                s += vw * visits.get((i, pz), 0)\n            s += 0.3 * soft\n            s += (1.0 if depth > 0 else 0.2) * len(o[\"blocker_ids\"])\n            s += 0.01 * rng2.random()\n            sc[k] = (1 if hard else 0, s, pos[k])\n        return sorted(idx, key=lambda k: sc[k])\n\n    def push(i, depth):\n        if depth > 0 and (step.exhausted() or depth > 12):\n            return False\n        opts = step.options(i)\n        if not opts:\n            return False\n        here_dist = dists[i]\n        for k in option_order(i, opts, depth):\n            o = opts[k]\n            if depth > 0 and o[\"wait\"]:\n                continue\n            ok, blockers = step.check(i, o[\"pose\"])\n            if not ok:\n                if depth == 0 and o[\"dist\"] < here_dist and step.sweepers(i, o[\"pose\"]):\n                    m = step.mark()\n                    out = step.clear(i, o[\"pose\"])\n                    if out is not None and push_all(out, 0):\n                        return True\n                    step.undo(m)\n                continue\n            m = step.mark()\n            step.assign(i, o[\"pose\"])\n            if push_all(blockers, depth):\n                return True\n            step.undo(m)\n        return False\n\n    def push_all(agents, depth):\n        for j in agents:\n            if step.assigned(j) is None and not push(j, depth + 1):\n                return False\n        return True\n\n    for i in step.constrained():\n        if not push_all(step.blockers_of(i), 0):\n            return\n\n    rankpos = {a: r for r, a in enumerate(order)}\n    planned_seq = sorted([i for i in range(n) if i in pref],\n                         key=lambda i: (rank.get(i, n), rankpos.get(i, n)))\n    rest = [i for i in order if i not in pref]\n    rest.sort(key=lambda i: (1 if states[i][\"at_goal\"] else 0, -states[i][\"elapsed\"],\n                             tie[i], rankpos[i]))\n    for i in planned_seq + rest:\n        if step.assigned(i) is None and not push(i, 0):\n            here = step.pose(i)\n            ok, blockers = step.check(i, here)\n            if not ok or blockers:\n                return\n            step.assign(i, here)\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-R-pibt-r1",
+    "key": "0d8000d6de2d9afb",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-R-pibt-r1:428ff4e8": {
+   "family": "pibt",
+   "sources": {
+    "pibt.generator": "import random\n\nSTATE = {}\n\n\ndef generate(order, step, view):\n    tb = view.toolbox\n    T = step.time\n    n = step.n_agents\n    cur = [step.pose(i) for i in range(n)]\n\n    sig = (view.width, view.height, n,\n           tuple((tuple(a[\"start\"]), tuple(a[\"goal\"])) for a in view.agents))\n    if STATE.get(\"sig\") != sig:\n        STATE.clear()\n        STATE[\"sig\"] = sig\n        STATE[\"calls\"] = 0\n        STATE[\"tried\"] = {}\n        STATE[\"last_full\"] = -1000\n\n    tried = STATE[\"tried\"]\n\n    def cap():\n        c = STATE[\"calls\"]\n        if c < 1500:\n            return 6000\n        if c < 4000:\n            return 3000\n        if c < 8000:\n            return 1500\n        return 800\n\n    def find(table, i):\n        STATE[\"calls\"] += 1\n        return table.path(i, cur[i], cap())\n\n    def planned_at(plans, t0, i, t):\n        p = plans.get(i)\n        if p is None:\n            return None\n        k = t - t0\n        if k < 0:\n            return None\n        return p[min(k, len(p) - 1)]\n\n    def base_prio():\n        base = STATE.get(\"prio\")\n        if base is None or len(base) != n:\n            dists = [step.state(i)[\"dist\"] for i in range(n)]\n            base = sorted(range(n), key=lambda i: (-view.agents[i][\"area\"], -dists[i], i))\n        return base\n\n    def plan_order(ordr):\n        table = tb.new_table()\n        new = {}\n        failed = []\n        cost = 0\n        for i in ordr:\n            p = find(table, i)\n            if not p:\n                failed.append(i)\n                continue\n            table.add_path(i, p)\n            new[i] = list(p)\n            cost += len(p)\n        return table, new, failed, cost\n\n    def full(attempts, first):\n        rng = random.Random(T * 7919 + n * 31 + 17)\n        base = base_prio()\n        fs0 = set(first)\n        ordr = list(first) + [i for i in base if i not in fs0]\n        best = None\n        for a in range(attempts):\n            table, new, failed, cost = plan_order(ordr)\n            key = (len(failed), cost)\n            if best is None or key < best[0]:\n                best = (key, table, new, failed, list(ordr))\n            if not failed:\n                break\n            fs = set(failed)\n            if a == 0:\n                ordr = failed + [i for i in ordr if i not in fs]\n            else:\n                rest = [i for i in base if i not in fs]\n                rng.shuffle(rest)\n                rest.sort(key=lambda i: -view.agents[i][\"area\"] if rng.random() < 0.5 else 0)\n                f2 = list(failed)\n                rng.shuffle(f2)\n                ordr = f2 + rest\n        return best\n\n    def store(table, new, failed, used):\n        fs = set(failed)\n        STATE[\"plans\"] = new\n        STATE[\"table\"] = table\n        STATE[\"T0\"] = T\n        STATE[\"last\"] = T\n        STATE[\"unplanned\"] = len(failed)\n        STATE[\"prio\"] = list(failed) + [i for i in used if i not in fs]\n        for i in failed:\n            tried[i] = T\n\n    def repair(keep, bad, plans, t0):\n        table = tb.new_table()\n        new = {}\n        prio = base_prio()\n        pp = {a: r for r, a in enumerate(prio)}\n        for i in sorted(keep, key=lambda a: (pp.get(a, n), a)):\n            p = plans[i]\n            k = min(max(T - t0, 0), len(p) - 1)\n            suf = list(p[k:])\n            if not suf:\n                suf = [cur[i]]\n            table.add_path(i, suf)\n            new[i] = suf\n        failed = []\n        cost = 0\n        for i in sorted(bad, key=lambda a: (pp.get(a, n), a)):\n            p = find(table, i)\n            tried[i] = T\n            if p:\n                table.add_path(i, p)\n                new[i] = list(p)\n                cost += len(p)\n            else:\n                failed.append(i)\n        return table, new, failed\n\n    plans = STATE.get(\"plans\")\n    t0 = STATE.get(\"T0\", -1)\n    if plans is None or T < t0:\n        best = full(4, [])\n        key, table, new, failed, used = best\n        STATE[\"last_full\"] = T\n        store(table, new, failed, used)\n    elif STATE.get(\"last\") != T:\n        deviated = [i for i in plans if planned_at(plans, t0, i, T) != cur[i]]\n        unplanned = [i for i in range(n) if i not in plans]\n        retry = [i for i in unplanned if T - tried.get(i, -100) >= 4]\n        if deviated or retry:\n            dset = set(deviated)\n            keep = [i for i in plans if i not in dset]\n            table, new, failed = repair(keep, deviated + retry, plans, t0)\n            unpl_total = [i for i in range(n) if i not in new]\n            prio = base_prio()\n            used = [i for i in prio]\n            if unpl_total and T - STATE[\"last_full\"] >= 10 and STATE[\"calls\"] < 12000:\n                STATE[\"last_full\"] = T\n                best = full(2, unpl_total)\n                key, t2, n2, f2, u2 = best\n                if len(f2) < len(unpl_total):\n                    table, new, failed, used = t2, n2, f2, u2\n                    unpl_total = list(f2)\n            store(table, new, unpl_total, used)\n\n    plans = STATE.get(\"plans\", {})\n    t0 = STATE.get(\"T0\", T)\n    table = STATE.get(\"table\")\n    prio = STATE.get(\"prio\") or list(range(n))\n    prio_pos = {a: r for r, a in enumerate(prio)}\n\n    pref = {}\n    for i in range(n):\n        if planned_at(plans, t0, i, T) == cur[i]:\n            nxt = planned_at(plans, t0, i, T + 1)\n            if nxt is not None:\n                pref[i] = nxt\n\n    kk = T + 1 - t0\n\n    def penalty(i, pose):\n        if table is None or kk < 0:\n            return 0\n        s = 0\n        for (x, y) in view.cells(i, pose):\n            for t in (kk, kk + 1):\n                o = table.occupant(t, x, y)\n                if o is not None and o != i:\n                    s += 1\n        return s\n\n    def push(i, depth):\n        if depth > 0 and step.exhausted():\n            return False\n        opts = step.options(i)\n        if not opts:\n            return False\n        here_dist = step.state(i)[\"dist\"]\n        idx = list(step.rank(i, opts))\n        want = pref.get(i)\n        if want is not None:\n            for k in range(len(opts)):\n                if opts[k][\"pose\"] == want:\n                    idx = [k] + [j for j in idx if j != k]\n                    break\n        elif i not in plans and table is not None:\n            pos = {k: r for r, k in enumerate(idx)}\n            pen = {k: penalty(i, opts[k][\"pose\"]) for k in idx}\n            idx.sort(key=lambda k: (pen[k], pos[k]))\n        for k in idx:\n            o = opts[k]\n            if depth > 0 and o[\"wait\"]:\n                continue\n            ok, blockers = step.check(i, o[\"pose\"])\n            if not ok:\n                if depth == 0 and o[\"dist\"] < here_dist and step.sweepers(i, o[\"pose\"]):\n                    m = step.mark()\n                    out = step.clear(i, o[\"pose\"])\n                    if out is not None and push_all(out, 0):\n                        return True\n                    step.undo(m)\n                continue\n            m = step.mark()\n            step.assign(i, o[\"pose\"])\n            if push_all(blockers, depth):\n                return True\n            step.undo(m)\n        return False\n\n    def push_all(agents, depth):\n        for j in agents:\n            if step.assigned(j) is None and not push(j, depth + 1):\n                return False\n        return True\n\n    for i in step.constrained():\n        if not push_all(step.blockers_of(i), 0):\n            return\n\n    planned_seq = sorted([i for i in range(n) if i in pref],\n                         key=lambda i: (prio_pos.get(i, n), i))\n    rest = [i for i in order if i not in pref]\n    for i in planned_seq + rest:\n        if step.assigned(i) is not None:\n            continue\n        if not push(i, 0):\n            here = step.pose(i)\n            ok, blockers = step.check(i, here)\n            if ok and not blockers:\n                step.assign(i, here)\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-R-pibt-r1",
+    "key": "428ff4e8b69af0e5",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-R-pibt-r1:c20199bb": {
+   "family": "pibt",
+   "sources": {
+    "pibt.generator": "import random\nimport heapq\n\nSTATE = {}\n\n\ndef generate(order, step, view):\n    tb = view.toolbox\n    T = step.time\n    n = step.n_agents\n    INF = view.INF\n    cur = [tuple(step.pose(i)) for i in range(n)]\n    CAP = 4000\n    CAP_FULL = 5000\n    CAP_BIG = 10000\n    HOLD = 10\n    GAP = 4\n    RETRY = 3\n    ATT = 4\n    H = 5\n    STAG = 25\n\n    key = (n, view.width, view.height, tuple(tuple(view.agents[i][\"start\"]) for i in range(n)))\n    if STATE.get(\"key\") != key or T < STATE.get(\"lastT\", -1):\n        STATE.clear()\n        STATE[\"key\"] = key\n        STATE[\"plans\"] = {}\n        STATE[\"failed\"] = []\n        STATE[\"lastfull\"] = -1000\n        STATE[\"lastretry\"] = -1000\n        STATE[\"prev\"] = [None] * n\n        STATE[\"frozen\"] = 0\n        STATE[\"seenT\"] = -1\n        STATE[\"pcache\"] = {}\n        STATE[\"visits\"] = {}\n        STATE[\"rank\"] = {}\n        STATE[\"bestprog\"] = None\n        STATE[\"lastprog\"] = T\n        STATE[\"nfull\"] = 0\n        STATE[\"tie\"] = [random.Random(99991 + 7919 * i).random() for i in range(n)]\n        gc = []\n        for i in range(n):\n            a = view.agents[i]\n            g = a[\"goal\"]\n            h = g[2] if g[2] is not None else a[\"start\"][2]\n            gc.append(set(tuple(c) for c in view.cells(i, (g[0], g[1], h))))\n        STATE[\"gcells\"] = gc\n    STATE[\"lastT\"] = T\n    plans = STATE[\"plans\"]\n    pcache = STATE[\"pcache\"]\n    visits = STATE[\"visits\"]\n    gcells = STATE[\"gcells\"]\n    tie = STATE[\"tie\"]\n\n    states = [step.state(i) for i in range(n)]\n    dists = [states[i][\"dist\"] for i in range(n)]\n    areas = [view.agents[i][\"area\"] for i in range(n)]\n\n    if STATE[\"seenT\"] != T:\n        STATE[\"seenT\"] = T\n        prev = STATE[\"prev\"]\n        moved = False\n        for i in range(n):\n            if prev[i] is not None and prev[i] != cur[i]:\n                moved = True\n            prev[i] = cur[i]\n            if not states[i][\"at_goal\"]:\n                kk = (i, cur[i])\n                visits[kk] = visits.get(kk, 0) + 1\n        if T > 0 and not moved and not all(s[\"at_goal\"] for s in states):\n            STATE[\"frozen\"] += 1\n            r = random.Random(T * 7919 + STATE[\"frozen\"] * 31 + 3)\n            for i in range(n):\n                tie[i] = r.random()\n        else:\n            STATE[\"frozen\"] = 0\n        ng = sum(1 for s in states if s[\"at_goal\"])\n        sd = sum(d for d in dists if d < INF)\n        prog = (ng, -sd)\n        bp = STATE[\"bestprog\"]\n        if bp is None or prog > bp:\n            STATE[\"bestprog\"] = prog\n            STATE[\"lastprog\"] = T\n    frozen = STATE[\"frozen\"]\n    stagnant = T - STATE[\"lastprog\"]\n    stuck = stagnant >= STAG\n\n    def spath(i):\n        p = cur[i]\n        k = (i, p)\n        s = pcache.get(k)\n        if s is not None:\n            return s\n        cells = set()\n        d = view.dist(i, p)\n        steps = 0\n        while 0 < d < INF and steps < 3000:\n            steps += 1\n            for c in view.cells(i, p):\n                cells.add(tuple(c))\n            best = None\n            bd = d\n            for q in view.neighbours(i, p):\n                q = tuple(q)\n                if q == p or not view.fits(i, q):\n                    continue\n                dq = view.dist(i, q)\n                if dq < bd:\n                    bd = dq\n                    best = q\n            if best is None:\n                break\n            p = best\n            d = bd\n        for c in view.cells(i, p):\n            cells.add(tuple(c))\n        pcache[k] = cells\n        return cells\n\n    def topo(boost, ties):\n        pc = [spath(i) for i in range(n)]\n        succ = [[] for _ in range(n)]\n        indeg = [0] * n\n        for i in range(n):\n            ci = pc[i]\n            for j in range(n):\n                if j != i and not gcells[j].isdisjoint(ci):\n                    succ[i].append(j)\n                    indeg[j] += 1\n\n        def kf(i):\n            return (0 if i in boost else 1, -areas[i], -dists[i], ties[i], i)\n\n        heap = [(kf(i), i) for i in range(n) if indeg[i] == 0]\n        heapq.heapify(heap)\n        done = [False] * n\n        out = []\n        while len(out) < n:\n            if not heap:\n                rem = [i for i in range(n) if not done[i]]\n                c = min(rem, key=lambda i: (indeg[i], kf(i)))\n                indeg[c] = 0\n                heapq.heappush(heap, (kf(c), c))\n            _, i = heapq.heappop(heap)\n            if done[i]:\n                continue\n            done[i] = True\n            out.append(i)\n            for j in succ[i]:\n                if not done[j]:\n                    indeg[j] -= 1\n                    if indeg[j] == 0:\n                        heapq.heappush(heap, (kf(j), j))\n        return out\n\n    def at(i, t):\n        e = plans.get(i)\n        if e is None:\n            return None\n        s, p = e\n        k = t - s\n        if k < 0:\n            return None\n        return p[k] if k < len(p) else p[-1]\n\n    def plan_order(ordr, bigset):\n        table = tb.new_table()\n        new = {}\n        failed = []\n        base_cap = CAP_FULL if stuck else CAP\n        for i in ordr:\n            cap = CAP_BIG if i in bigset else base_cap\n            p = table.path(i, cur[i], cap)\n            if not p:\n                failed.append(i)\n                table.hold(i, cur[i], HOLD)\n                continue\n            p = [tuple(q) for q in p]\n            table.add_path(i, p)\n            new[i] = p\n        return new, failed\n\n    def full_replan(prev_failed):\n        STATE[\"nfull\"] += 1\n        rng = random.Random(T * 1000003 + 7 * n + 17 + frozen * 101 + STATE[\"nfull\"] * 13)\n        fs = set(prev_failed)\n        bigset = set(prev_failed) if stuck else set()\n        att = ATT + (4 if stuck else 0)\n        best = None\n        for a in range(att):\n            if a == 0:\n                ordr = topo(set(), tie)\n            elif a == 1:\n                ordr = topo(fs, tie)\n            elif stuck and a == 2:\n                base = sorted(range(n), key=lambda i: (-areas[i], -dists[i], i))\n                h = sorted(fs, key=lambda i: (-areas[i], -dists[i], i))\n                ordr = h + [i for i in base if i not in fs]\n            elif stuck and a % 2 == 0:\n                ordr = list(range(n))\n                rng.shuffle(ordr)\n                f2 = sorted(fs, key=lambda i: (-areas[i], rng.random()))\n                ordr = f2 + [i for i in ordr if i not in fs]\n            else:\n                rt = [rng.random() for _ in range(n)]\n                f2 = list(fs)\n                rng.shuffle(f2)\n                ordr = f2 + [i for i in topo(set(), rt) if i not in fs]\n            new, fl = plan_order(ordr, bigset)\n            score = (len(fl), sum(len(p) for p in new.values()))\n            if best is None or score < best[2]:\n                best = (new, fl, score, ordr)\n            if not fl:\n                break\n            fs = set(fl) | fs\n        return best\n\n    for i in list(plans.keys()):\n        if at(i, T) != cur[i]:\n            del plans[i]\n\n    prev_failed = [i for i in STATE[\"failed\"] if i not in plans]\n    unplanned = [i for i in range(n) if i not in plans]\n    rank = STATE[\"rank\"]\n    if not rank:\n        rank.update({a: r for r, a in enumerate(topo(set(), tie))})\n\n    if unplanned:\n        retry = T - STATE[\"lastretry\"] >= RETRY or frozen >= 1\n        pfs = set(prev_failed)\n        to_plan = [i for i in unplanned if i not in pfs]\n        if retry:\n            to_plan = list(unplanned)\n            STATE[\"lastretry\"] = T\n        failed = []\n        if to_plan:\n            table = tb.new_table()\n            for i in list(plans.keys()):\n                s, p = plans[i]\n                k = T - s\n                table.add_path(i, p[k:] if k < len(p) else [p[-1]])\n            tps = set(to_plan)\n            for i in unplanned:\n                if i not in tps:\n                    table.hold(i, cur[i], HOLD)\n                    failed.append(i)\n            to_plan.sort(key=lambda i: (rank.get(i, n), i))\n            for i in to_plan:\n                cap = CAP_BIG if (stuck and i in pfs) else CAP\n                p = table.path(i, cur[i], cap)\n                if p:\n                    p = [tuple(q) for q in p]\n                    table.add_path(i, p)\n                    plans[i] = (T, p)\n                else:\n                    failed.append(i)\n                    table.hold(i, cur[i], HOLD)\n        else:\n            failed = list(unplanned)\n        urgent = frozen >= 2 or stuck\n        gap = GAP if not stuck else GAP + 1\n        if failed and (T - STATE[\"lastfull\"] >= gap or (frozen >= 2 and T - STATE[\"lastfull\"] >= 2)):\n            STATE[\"lastfull\"] = T\n            res = full_replan(failed)\n            if res is not None:\n                nf = len(res[1])\n                if nf < len(failed) or (urgent and nf <= len(failed)):\n                    plans.clear()\n                    for i, p in res[0].items():\n                        plans[i] = (T, p)\n                    failed = list(res[1])\n                    rank.clear()\n                    rank.update({a: r for r, a in enumerate(res[3])})\n                    if stuck:\n                        r = random.Random(T * 4421 + 77 + STATE[\"nfull\"])\n                        for i in range(n):\n                            tie[i] = r.random()\n        STATE[\"failed\"] = failed\n    else:\n        STATE[\"failed\"] = []\n\n    pref = {}\n    for i in range(n):\n        if at(i, T) == cur[i]:\n            nx = at(i, T + 1)\n            if nx is not None:\n                pref[i] = nx\n\n    fut = {}\n    for i in pref:\n        for k in range(1, H + 1):\n            q = at(i, T + k)\n            if q is None:\n                break\n            for c in view.cells(i, q):\n                c = tuple(c)\n                v = fut.get(c)\n                if v is None or v > k:\n                    fut[c] = k\n\n    rng2 = random.Random(T * 7777 + 31)\n    vw = 0.5 if not stuck else 1.0\n\n    def option_order(i, opts, depth):\n        idx = list(step.rank(i, opts))\n        want = pref.get(i)\n        if want is not None:\n            for k in range(len(opts)):\n                if tuple(opts[k][\"pose\"]) == want:\n                    return [k] + [j for j in idx if j != k]\n            return idx\n        pos = {k: r for r, k in enumerate(idx)}\n        sc = {}\n        for k in idx:\n            o = opts[k]\n            pz = tuple(o[\"pose\"])\n            hard = 0\n            soft = 0\n            if fut:\n                for c in view.cells(i, pz):\n                    v = fut.get(tuple(c))\n                    if v is not None:\n                        if v == 1:\n                            hard += 1\n                        else:\n                            soft += H + 1 - v\n            d = o[\"dist\"]\n            s = float(d)\n            if d > 0:\n                s += vw * visits.get((i, pz), 0)\n            s += 0.3 * soft\n            s += (1.0 if depth > 0 else 0.2) * len(o[\"blocker_ids\"])\n            s += 0.01 * rng2.random()\n            sc[k] = (1 if hard else 0, s, pos[k])\n        return sorted(idx, key=lambda k: sc[k])\n\n    def push(i, depth):\n        if depth > 0 and (step.exhausted() or depth > 12):\n            return False\n        opts = step.options(i)\n        if not opts:\n            return False\n        here_dist = dists[i]\n        for k in option_order(i, opts, depth):\n            o = opts[k]\n            if depth > 0 and o[\"wait\"]:\n                continue\n            ok, blockers = step.check(i, o[\"pose\"])\n            if not ok:\n                if depth == 0 and o[\"dist\"] < here_dist and step.sweepers(i, o[\"pose\"]):\n                    m = step.mark()\n                    out = step.clear(i, o[\"pose\"])\n                    if out is not None and push_all(out, 0):\n                        return True\n                    step.undo(m)\n                continue\n            m = step.mark()\n            step.assign(i, o[\"pose\"])\n            if push_all(blockers, depth):\n                return True\n            step.undo(m)\n        return False\n\n    def push_all(agents, depth):\n        for j in agents:\n            if step.assigned(j) is None and not push(j, depth + 1):\n                return False\n        return True\n\n    for i in step.constrained():\n        if not push_all(step.blockers_of(i), 0):\n            return\n\n    rankpos = {a: r for r, a in enumerate(order)}\n    planned_seq = sorted([i for i in range(n) if i in pref],\n                         key=lambda i: (rank.get(i, n), rankpos.get(i, n)))\n    rest = [i for i in order if i not in pref]\n    rest.sort(key=lambda i: (1 if states[i][\"at_goal\"] else 0, -states[i][\"elapsed\"],\n                             tie[i], rankpos[i]))\n    for i in planned_seq + rest:\n        if step.assigned(i) is None and not push(i, 0):\n            here = step.pose(i)\n            ok, blockers = step.check(i, here)\n            if not ok or blockers:\n                return\n            step.assign(i, here)\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-R-pibt-r1",
+    "key": "c20199bb7b2dfec5",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-R-pibt-r1:bb59ec9e": {
+   "family": "pibt",
+   "sources": {
+    "pibt.generator": "import random\nimport heapq\n\nSTATE = {}\n\n\ndef generate(order, step, view):\n    tb = view.toolbox\n    T = step.time\n    n = step.n_agents\n    INF = view.INF\n    cur = [tuple(step.pose(i)) for i in range(n)]\n    CAP = 4000\n    CAP_FULL_STUCK = 5000\n    CAP_BIG = 10000\n    HOLD = 10\n    GAP = 4\n    RETRY = 3\n    ATT = 4\n    H = 5\n    STAG = 25\n\n    key = (n, view.width, view.height, tuple(tuple(view.agents[i][\"start\"]) for i in range(n)))\n    if STATE.get(\"key\") != key or T < STATE.get(\"lastT\", -1):\n        STATE.clear()\n        STATE[\"key\"] = key\n        STATE[\"plans\"] = {}\n        STATE[\"failed\"] = []\n        STATE[\"lastfull\"] = -1000\n        STATE[\"lastretry\"] = -1000\n        STATE[\"prev\"] = [None] * n\n        STATE[\"frozen\"] = 0\n        STATE[\"seenT\"] = -1\n        STATE[\"pcache\"] = {}\n        STATE[\"visits\"] = {}\n        STATE[\"rank\"] = {}\n        STATE[\"bestprog\"] = None\n        STATE[\"lastprog\"] = T\n        STATE[\"nfull\"] = 0\n        STATE[\"tie\"] = [random.Random(99991 + 7919 * i).random() for i in range(n)]\n        gc = []\n        for i in range(n):\n            a = view.agents[i]\n            g = a[\"goal\"]\n            h = g[2] if g[2] is not None else a[\"start\"][2]\n            gc.append(set(tuple(c) for c in view.cells(i, (g[0], g[1], h))))\n        STATE[\"gcells\"] = gc\n    STATE[\"lastT\"] = T\n    plans = STATE[\"plans\"]\n    pcache = STATE[\"pcache\"]\n    visits = STATE[\"visits\"]\n    gcells = STATE[\"gcells\"]\n    tie = STATE[\"tie\"]\n\n    states = [step.state(i) for i in range(n)]\n    dists = [states[i][\"dist\"] for i in range(n)]\n    areas = [view.agents[i][\"area\"] for i in range(n)]\n\n    if STATE[\"seenT\"] != T:\n        STATE[\"seenT\"] = T\n        prev = STATE[\"prev\"]\n        moved = False\n        for i in range(n):\n            if prev[i] is not None and prev[i] != cur[i]:\n                moved = True\n            prev[i] = cur[i]\n            if not states[i][\"at_goal\"]:\n                kk = (i, cur[i])\n                visits[kk] = visits.get(kk, 0) + 1\n        if T > 0 and not moved and not all(s[\"at_goal\"] for s in states):\n            STATE[\"frozen\"] += 1\n            r = random.Random(T * 7919 + STATE[\"frozen\"] * 31 + 3)\n            for i in range(n):\n                tie[i] = r.random()\n        else:\n            STATE[\"frozen\"] = 0\n        ng = sum(1 for s in states if s[\"at_goal\"])\n        sd = sum(d for d in dists if d < INF)\n        prog = (ng, -sd)\n        bp = STATE[\"bestprog\"]\n        if bp is None or prog > bp:\n            STATE[\"bestprog\"] = prog\n            STATE[\"lastprog\"] = T\n    frozen = STATE[\"frozen\"]\n    stagnant = T - STATE[\"lastprog\"]\n    stuck = stagnant >= STAG\n\n    def spath(i):\n        p = cur[i]\n        k = (i, p)\n        s = pcache.get(k)\n        if s is not None:\n            return s\n        cells = set()\n        d = view.dist(i, p)\n        steps = 0\n        while 0 < d < INF and steps < 3000:\n            steps += 1\n            for c in view.cells(i, p):\n                cells.add(tuple(c))\n            best = None\n            bd = d\n            for q in view.neighbours(i, p):\n                q = tuple(q)\n                if q == p or not view.fits(i, q):\n                    continue\n                dq = view.dist(i, q)\n                if dq < bd:\n                    bd = dq\n                    best = q\n            if best is None:\n                break\n            p = best\n            d = bd\n        for c in view.cells(i, p):\n            cells.add(tuple(c))\n        pcache[k] = cells\n        return cells\n\n    def topo(boost, ties):\n        pc = [spath(i) for i in range(n)]\n        succ = [[] for _ in range(n)]\n        indeg = [0] * n\n        for i in range(n):\n            ci = pc[i]\n            for j in range(n):\n                if j != i and not gcells[j].isdisjoint(ci):\n                    succ[i].append(j)\n                    indeg[j] += 1\n\n        def kf(i):\n            return (0 if i in boost else 1, -areas[i], -dists[i], ties[i], i)\n\n        heap = [(kf(i), i) for i in range(n) if indeg[i] == 0]\n        heapq.heapify(heap)\n        done = [False] * n\n        out = []\n        while len(out) < n:\n            if not heap:\n                rem = [i for i in range(n) if not done[i]]\n                c = min(rem, key=lambda i: (indeg[i], kf(i)))\n                indeg[c] = 0\n                heapq.heappush(heap, (kf(c), c))\n            _, i = heapq.heappop(heap)\n            if done[i]:\n                continue\n            done[i] = True\n            out.append(i)\n            for j in succ[i]:\n                if not done[j]:\n                    indeg[j] -= 1\n                    if indeg[j] == 0:\n                        heapq.heappush(heap, (kf(j), j))\n        return out\n\n    def at(i, t):\n        e = plans.get(i)\n        if e is None:\n            return None\n        s, p = e\n        k = t - s\n        if k < 0:\n            return None\n        return p[k] if k < len(p) else p[-1]\n\n    def plan_order(ordr, bigset):\n        table = tb.new_table()\n        new = {}\n        failed = []\n        base_cap = CAP_FULL_STUCK if stuck else CAP\n        for i in ordr:\n            cap = CAP_BIG if i in bigset else base_cap\n            p = table.path(i, cur[i], cap)\n            if not p:\n                failed.append(i)\n                table.hold(i, cur[i], HOLD)\n                continue\n            p = [tuple(q) for q in p]\n            table.add_path(i, p)\n            new[i] = p\n        return new, failed\n\n    def full_replan(prev_failed):\n        STATE[\"nfull\"] += 1\n        rng = random.Random(T * 1000003 + 7 * n + 17 + frozen * 101 + STATE[\"nfull\"] * 13)\n        fs = set(prev_failed)\n        bigset = set(prev_failed) if stuck else set()\n        att = ATT + (5 if stuck else 0)\n        best = None\n        for a in range(att):\n            if a == 0:\n                ordr = topo(set(), tie)\n            elif a == 1:\n                ordr = topo(fs, tie)\n            elif stuck and a == 2:\n                base = sorted(range(n), key=lambda i: (-areas[i], -dists[i], i))\n                h = sorted(fs, key=lambda i: (-areas[i], -dists[i], i))\n                ordr = h + [i for i in base if i not in fs]\n            elif stuck and a % 2 == 0:\n                ordr = list(range(n))\n                rng.shuffle(ordr)\n                f2 = sorted(fs, key=lambda i: (-areas[i], rng.random()))\n                ordr = f2 + [i for i in ordr if i not in fs]\n            else:\n                rt = [rng.random() for _ in range(n)]\n                f2 = list(fs)\n                rng.shuffle(f2)\n                ordr = f2 + [i for i in topo(set(), rt) if i not in fs]\n            new, fl = plan_order(ordr, bigset)\n            score = (len(fl), sum(len(p) for p in new.values()))\n            if best is None or score < best[2]:\n                best = (new, fl, score, ordr)\n            if not fl:\n                break\n            fs = set(fl) | fs\n        return best\n\n    for i in list(plans.keys()):\n        if at(i, T) != cur[i]:\n            del plans[i]\n\n    prev_failed = [i for i in STATE[\"failed\"] if i not in plans]\n    unplanned = [i for i in range(n) if i not in plans]\n    rank = STATE[\"rank\"]\n    if not rank:\n        rank.update({a: r for r, a in enumerate(topo(set(), tie))})\n\n    if unplanned:\n        retry = T - STATE[\"lastretry\"] >= RETRY or frozen >= 1\n        pfs = set(prev_failed)\n        to_plan = [i for i in unplanned if i not in pfs]\n        if retry:\n            to_plan = list(unplanned)\n            STATE[\"lastretry\"] = T\n        failed = []\n        if to_plan:\n            table = tb.new_table()\n            for i in list(plans.keys()):\n                s, p = plans[i]\n                k = T - s\n                table.add_path(i, p[k:] if k < len(p) else [p[-1]])\n            tps = set(to_plan)\n            for i in unplanned:\n                if i not in tps:\n                    table.hold(i, cur[i], HOLD)\n                    failed.append(i)\n            to_plan.sort(key=lambda i: (rank.get(i, n), i))\n            for i in to_plan:\n                cap = CAP_BIG if (stuck and i in pfs) else CAP\n                p = table.path(i, cur[i], cap)\n                if p:\n                    p = [tuple(q) for q in p]\n                    table.add_path(i, p)\n                    plans[i] = (T, p)\n                else:\n                    failed.append(i)\n                    table.hold(i, cur[i], HOLD)\n        else:\n            failed = list(unplanned)\n        urgent = frozen >= 2 or stuck\n        gap = GAP if not stuck else GAP + 1\n        if failed and (T - STATE[\"lastfull\"] >= gap or (frozen >= 2 and T - STATE[\"lastfull\"] >= 2)):\n            STATE[\"lastfull\"] = T\n            res = full_replan(failed)\n            if res is not None:\n                nf = len(res[1])\n                if nf < len(failed) or (urgent and nf <= len(failed)):\n                    plans.clear()\n                    for i, p in res[0].items():\n                        plans[i] = (T, p)\n                    failed = list(res[1])\n                    rank.clear()\n                    rank.update({a: r for r, a in enumerate(res[3])})\n                    if stuck:\n                        r = random.Random(T * 4421 + 77 + STATE[\"nfull\"])\n                        for i in range(n):\n                            tie[i] = r.random()\n        STATE[\"failed\"] = failed\n    else:\n        STATE[\"failed\"] = []\n\n    pref = {}\n    for i in range(n):\n        if at(i, T) == cur[i]:\n            nx = at(i, T + 1)\n            if nx is not None:\n                pref[i] = nx\n\n    fut = {}\n    for i in pref:\n        for k in range(1, H + 1):\n            q = at(i, T + k)\n            if q is None:\n                break\n            for c in view.cells(i, q):\n                c = tuple(c)\n                v = fut.get(c)\n                if v is None or v > k:\n                    fut[c] = k\n\n    rng2 = random.Random(T * 7777 + 31)\n    vw = 0.5 if not stuck else 1.0\n\n    def option_order(i, opts, depth):\n        idx = list(step.rank(i, opts))\n        want = pref.get(i)\n        if want is not None:\n            for k in range(len(opts)):\n                if tuple(opts[k][\"pose\"]) == want:\n                    return [k] + [j for j in idx if j != k]\n            return idx\n        pos = {k: r for r, k in enumerate(idx)}\n        sc = {}\n        for k in idx:\n            o = opts[k]\n            pz = tuple(o[\"pose\"])\n            hard = 0\n            soft = 0\n            if fut:\n                for c in view.cells(i, pz):\n                    v = fut.get(tuple(c))\n                    if v is not None:\n                        if v == 1:\n                            hard += 1\n                        else:\n                            soft += H + 1 - v\n            d = o[\"dist\"]\n            s = float(d)\n            if d > 0:\n                s += vw * visits.get((i, pz), 0)\n            s += 0.3 * soft\n            s += (1.0 if depth > 0 else 0.2) * len(o[\"blocker_ids\"])\n            s += 0.01 * rng2.random()\n            sc[k] = (1 if hard else 0, s, pos[k])\n        return sorted(idx, key=lambda k: sc[k])\n\n    def push(i, depth):\n        if depth > 0 and (step.exhausted() or depth > 12):\n            return False\n        opts = step.options(i)\n        if not opts:\n            return False\n        here_dist = dists[i]\n        for k in option_order(i, opts, depth):\n            o = opts[k]\n            if depth > 0 and o[\"wait\"]:\n                continue\n            ok, blockers = step.check(i, o[\"pose\"])\n            if not ok:\n                if depth == 0 and o[\"dist\"] < here_dist and step.sweepers(i, o[\"pose\"]):\n                    m = step.mark()\n                    out = step.clear(i, o[\"pose\"])\n                    if out is not None and push_all(out, 0):\n                        return True\n                    step.undo(m)\n                continue\n            m = step.mark()\n            step.assign(i, o[\"pose\"])\n            if push_all(blockers, depth):\n                return True\n            step.undo(m)\n        return False\n\n    def push_all(agents, depth):\n        for j in agents:\n            if step.assigned(j) is None and not push(j, depth + 1):\n                return False\n        return True\n\n    for i in step.constrained():\n        if not push_all(step.blockers_of(i), 0):\n            return\n\n    rankpos = {a: r for r, a in enumerate(order)}\n    planned_seq = sorted([i for i in range(n) if i in pref],\n                         key=lambda i: (rank.get(i, n), rankpos.get(i, n)))\n    rest = [i for i in order if i not in pref]\n    rest.sort(key=lambda i: (1 if states[i][\"at_goal\"] else 0, -states[i][\"elapsed\"],\n                             tie[i], rankpos[i]))\n    for i in planned_seq + rest:\n        if step.assigned(i) is None and not push(i, 0):\n            here = step.pose(i)\n            ok, blockers = step.check(i, here)\n            if not ok or blockers:\n                return\n            step.assign(i, here)\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-R-pibt-r1",
+    "key": "bb59ec9e2518ee25",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-R-pibt-r1:faf3e6ad": {
+   "family": "pibt",
+   "sources": {
+    "pibt.generator": "import random\nimport heapq\n\nSTATE = {}\n\n\ndef generate(order, step, view):\n    tb = view.toolbox\n    T = step.time\n    n = step.n_agents\n    INF = view.INF\n    cur = [tuple(step.pose(i)) for i in range(n)]\n    CAP = 4000\n    CAP_FULL_STUCK = 5000\n    CAP_BIG = 10000\n    CAP_TOP = 20000\n    HOLD = 10\n    GAP = 4\n    RETRY = 3\n    ATT = 4\n    H = 5\n    STAG = 25\n\n    key = (n, view.width, view.height, tuple(tuple(view.agents[i][\"start\"]) for i in range(n)))\n    if STATE.get(\"key\") != key or T < STATE.get(\"lastT\", -1):\n        STATE.clear()\n        STATE[\"key\"] = key\n        STATE[\"plans\"] = {}\n        STATE[\"failed\"] = []\n        STATE[\"lastfull\"] = -1000\n        STATE[\"lastretry\"] = -1000\n        STATE[\"prev\"] = [None] * n\n        STATE[\"frozen\"] = 0\n        STATE[\"seenT\"] = -1\n        STATE[\"pcache\"] = {}\n        STATE[\"visits\"] = {}\n        STATE[\"rank\"] = {}\n        STATE[\"bestprog\"] = None\n        STATE[\"lastprog\"] = T\n        STATE[\"nfull\"] = 0\n        STATE[\"starve\"] = [0] * n\n        STATE[\"tie\"] = [random.Random(99991 + 7919 * i).random() for i in range(n)]\n        gc = []\n        for i in range(n):\n            a = view.agents[i]\n            g = a[\"goal\"]\n            h = g[2] if g[2] is not None else a[\"start\"][2]\n            gc.append(set(tuple(c) for c in view.cells(i, (g[0], g[1], h))))\n        STATE[\"gcells\"] = gc\n    STATE[\"lastT\"] = T\n    plans = STATE[\"plans\"]\n    pcache = STATE[\"pcache\"]\n    visits = STATE[\"visits\"]\n    gcells = STATE[\"gcells\"]\n    tie = STATE[\"tie\"]\n    starve = STATE[\"starve\"]\n\n    states = [step.state(i) for i in range(n)]\n    dists = [states[i][\"dist\"] for i in range(n)]\n    areas = [view.agents[i][\"area\"] for i in range(n)]\n\n    if STATE[\"seenT\"] != T:\n        STATE[\"seenT\"] = T\n        prev = STATE[\"prev\"]\n        moved = False\n        for i in range(n):\n            if prev[i] is not None and prev[i] != cur[i]:\n                moved = True\n            prev[i] = cur[i]\n            if not states[i][\"at_goal\"]:\n                kk = (i, cur[i])\n                visits[kk] = visits.get(kk, 0) + 1\n        fset = set(STATE[\"failed\"])\n        for i in range(n):\n            if i in fset:\n                starve[i] += 1\n            else:\n                starve[i] = 0\n        if T > 0 and not moved and not all(s[\"at_goal\"] for s in states):\n            STATE[\"frozen\"] += 1\n            r = random.Random(T * 7919 + STATE[\"frozen\"] * 31 + 3)\n            for i in range(n):\n                tie[i] = r.random()\n        else:\n            STATE[\"frozen\"] = 0\n        ng = sum(1 for s in states if s[\"at_goal\"])\n        sd = sum(d for d in dists if d < INF)\n        prog = (ng, -sd)\n        bp = STATE[\"bestprog\"]\n        if bp is None or prog > bp:\n            STATE[\"bestprog\"] = prog\n            STATE[\"lastprog\"] = T\n    frozen = STATE[\"frozen\"]\n    stagnant = T - STATE[\"lastprog\"]\n    stuck = stagnant >= STAG\n\n    def wsum(fl):\n        return sum(1 + starve[i] for i in fl)\n\n    def spath(i):\n        p = cur[i]\n        k = (i, p)\n        s = pcache.get(k)\n        if s is not None:\n            return s\n        cells = set()\n        d = view.dist(i, p)\n        steps = 0\n        while 0 < d < INF and steps < 3000:\n            steps += 1\n            for c in view.cells(i, p):\n                cells.add(tuple(c))\n            best = None\n            bd = d\n            for q in view.neighbours(i, p):\n                q = tuple(q)\n                if q == p or not view.fits(i, q):\n                    continue\n                dq = view.dist(i, q)\n                if dq < bd:\n                    bd = dq\n                    best = q\n            if best is None:\n                break\n            p = best\n            d = bd\n        for c in view.cells(i, p):\n            cells.add(tuple(c))\n        pcache[k] = cells\n        return cells\n\n    def topo(boost, ties):\n        pc = [spath(i) for i in range(n)]\n        succ = [[] for _ in range(n)]\n        indeg = [0] * n\n        for i in range(n):\n            ci = pc[i]\n            for j in range(n):\n                if j != i and not gcells[j].isdisjoint(ci):\n                    succ[i].append(j)\n                    indeg[j] += 1\n\n        def kf(i):\n            return (0 if i in boost else 1, -areas[i], -dists[i], ties[i], i)\n\n        heap = [(kf(i), i) for i in range(n) if indeg[i] == 0]\n        heapq.heapify(heap)\n        done = [False] * n\n        out = []\n        while len(out) < n:\n            if not heap:\n                rem = [i for i in range(n) if not done[i]]\n                c = min(rem, key=lambda i: (indeg[i], kf(i)))\n                indeg[c] = 0\n                heapq.heappush(heap, (kf(c), c))\n            _, i = heapq.heappop(heap)\n            if done[i]:\n                continue\n            done[i] = True\n            out.append(i)\n            for j in succ[i]:\n                if not done[j]:\n                    indeg[j] -= 1\n                    if indeg[j] == 0:\n                        heapq.heappush(heap, (kf(j), j))\n        return out\n\n    def at(i, t):\n        e = plans.get(i)\n        if e is None:\n            return None\n        s, p = e\n        k = t - s\n        if k < 0:\n            return None\n        return p[k] if k < len(p) else p[-1]\n\n    def plan_order(ordr, bigset, top=None):\n        table = tb.new_table()\n        new = {}\n        failed = []\n        base_cap = CAP_FULL_STUCK if stuck else CAP\n        for i in ordr:\n            cap = CAP_BIG if i in bigset else base_cap\n            if top is not None and i == top:\n                cap = CAP_TOP\n            p = table.path(i, cur[i], cap)\n            if not p:\n                failed.append(i)\n                table.hold(i, cur[i], HOLD)\n                continue\n            p = [tuple(q) for q in p]\n            table.add_path(i, p)\n            new[i] = p\n        return new, failed\n\n    def full_replan(prev_failed):\n        STATE[\"nfull\"] += 1\n        rng = random.Random(T * 1000003 + 7 * n + 17 + frozen * 101 + STATE[\"nfull\"] * 13)\n        fs = set(prev_failed)\n        bigset = set(prev_failed) if stuck else set()\n        att = ATT + (5 if stuck else 0)\n        best = None\n        for a in range(att):\n            top = None\n            if a == 0:\n                ordr = topo(set(), tie)\n            elif a == 1:\n                ordr = topo(fs, tie)\n            elif stuck and a == 2:\n                base = sorted(range(n), key=lambda i: (-areas[i], -dists[i], i))\n                h = sorted(fs, key=lambda i: (-starve[i], -areas[i], -dists[i], i))\n                ordr = h + [i for i in base if i not in fs]\n                if h and starve[h[0]] > 0:\n                    top = h[0]\n            elif stuck and a == 3 and prev_failed:\n                s0 = max(prev_failed, key=lambda i: (starve[i], areas[i], -i))\n                ordr = [s0] + [i for i in topo(fs, tie) if i != s0]\n                top = s0\n            elif stuck and a % 2 == 0:\n                ordr = list(range(n))\n                rng.shuffle(ordr)\n                f2 = sorted(fs, key=lambda i: (-starve[i], -areas[i], rng.random()))\n                ordr = f2 + [i for i in ordr if i not in fs]\n            else:\n                rt = [rng.random() for _ in range(n)]\n                f2 = list(fs)\n                rng.shuffle(f2)\n                ordr = f2 + [i for i in topo(set(), rt) if i not in fs]\n            new, fl = plan_order(ordr, bigset, top)\n            tot = sum(len(p) for p in new.values())\n            if stuck:\n                score = (wsum(fl), len(fl), tot)\n            else:\n                score = (len(fl), tot)\n            if best is None or score < best[2]:\n                best = (new, fl, score, ordr)\n            if not fl:\n                break\n            fs = set(fl) | fs\n        return best\n\n    for i in list(plans.keys()):\n        if at(i, T) != cur[i]:\n            del plans[i]\n\n    prev_failed = [i for i in STATE[\"failed\"] if i not in plans]\n    unplanned = [i for i in range(n) if i not in plans]\n    rank = STATE[\"rank\"]\n    if not rank:\n        rank.update({a: r for r, a in enumerate(topo(set(), tie))})\n\n    if unplanned:\n        retry = T - STATE[\"lastretry\"] >= RETRY or frozen >= 1\n        pfs = set(prev_failed)\n        to_plan = [i for i in unplanned if i not in pfs]\n        if retry:\n            to_plan = list(unplanned)\n            STATE[\"lastretry\"] = T\n        failed = []\n        if to_plan:\n            table = tb.new_table()\n            for i in list(plans.keys()):\n                s, p = plans[i]\n                k = T - s\n                table.add_path(i, p[k:] if k < len(p) else [p[-1]])\n            tps = set(to_plan)\n            for i in unplanned:\n                if i not in tps:\n                    table.hold(i, cur[i], HOLD)\n                    failed.append(i)\n            to_plan.sort(key=lambda i: (rank.get(i, n), i))\n            for i in to_plan:\n                cap = CAP_BIG if (stuck and i in pfs) else CAP\n                p = table.path(i, cur[i], cap)\n                if p:\n                    p = [tuple(q) for q in p]\n                    table.add_path(i, p)\n                    plans[i] = (T, p)\n                else:\n                    failed.append(i)\n                    table.hold(i, cur[i], HOLD)\n        else:\n            failed = list(unplanned)\n        urgent = frozen >= 2 or stuck\n        gap = GAP if not stuck else GAP + 1\n        if failed and (T - STATE[\"lastfull\"] >= gap or (frozen >= 2 and T - STATE[\"lastfull\"] >= 2)):\n            STATE[\"lastfull\"] = T\n            res = full_replan(failed)\n            if res is not None:\n                nf = len(res[1])\n                if stuck:\n                    nw = wsum(res[1])\n                    cw = wsum(failed)\n                    acc = nw < cw or (nw == cw and nf <= len(failed))\n                else:\n                    acc = nf < len(failed) or (urgent and nf <= len(failed))\n                if acc:\n                    plans.clear()\n                    for i, p in res[0].items():\n                        plans[i] = (T, p)\n                    failed = list(res[1])\n                    rank.clear()\n                    rank.update({a: r for r, a in enumerate(res[3])})\n                    if stuck:\n                        r = random.Random(T * 4421 + 77 + STATE[\"nfull\"])\n                        for i in range(n):\n                            tie[i] = r.random()\n        STATE[\"failed\"] = failed\n    else:\n        STATE[\"failed\"] = []\n\n    pref = {}\n    for i in range(n):\n        if at(i, T) == cur[i]:\n            nx = at(i, T + 1)\n            if nx is not None:\n                pref[i] = nx\n\n    fut = {}\n    for i in pref:\n        for k in range(1, H + 1):\n            q = at(i, T + k)\n            if q is None:\n                break\n            for c in view.cells(i, q):\n                c = tuple(c)\n                v = fut.get(c)\n                if v is None or v > k:\n                    fut[c] = k\n\n    rng2 = random.Random(T * 7777 + 31)\n    vw = 0.5 if not stuck else 1.0\n\n    def option_order(i, opts, depth):\n        idx = list(step.rank(i, opts))\n        want = pref.get(i)\n        if want is not None:\n            for k in range(len(opts)):\n                if tuple(opts[k][\"pose\"]) == want:\n                    return [k] + [j for j in idx if j != k]\n            return idx\n        pos = {k: r for r, k in enumerate(idx)}\n        sc = {}\n        for k in idx:\n            o = opts[k]\n            pz = tuple(o[\"pose\"])\n            hard = 0\n            soft = 0\n            if fut:\n                for c in view.cells(i, pz):\n                    v = fut.get(tuple(c))\n                    if v is not None:\n                        if v == 1:\n                            hard += 1\n                        else:\n                            soft += H + 1 - v\n            d = o[\"dist\"]\n            s = float(d)\n            if d > 0:\n                s += vw * visits.get((i, pz), 0)\n            s += 0.3 * soft\n            s += (1.0 if depth > 0 else 0.2) * len(o[\"blocker_ids\"])\n            s += 0.01 * rng2.random()\n            sc[k] = (1 if hard else 0, s, pos[k])\n        return sorted(idx, key=lambda k: sc[k])\n\n    def push(i, depth):\n        if depth > 0 and (step.exhausted() or depth > 12):\n            return False\n        opts = step.options(i)\n        if not opts:\n            return False\n        here_dist = dists[i]\n        for k in option_order(i, opts, depth):\n            o = opts[k]\n            if depth > 0 and o[\"wait\"]:\n                continue\n            ok, blockers = step.check(i, o[\"pose\"])\n            if not ok:\n                if depth == 0 and o[\"dist\"] < here_dist and step.sweepers(i, o[\"pose\"]):\n                    m = step.mark()\n                    out = step.clear(i, o[\"pose\"])\n                    if out is not None and push_all(out, 0):\n                        return True\n                    step.undo(m)\n                continue\n            m = step.mark()\n            step.assign(i, o[\"pose\"])\n            if push_all(blockers, depth):\n                return True\n            step.undo(m)\n        return False\n\n    def push_all(agents, depth):\n        for j in agents:\n            if step.assigned(j) is None and not push(j, depth + 1):\n                return False\n        return True\n\n    for i in step.constrained():\n        if not push_all(step.blockers_of(i), 0):\n            return\n\n    rankpos = {a: r for r, a in enumerate(order)}\n    planned_seq = sorted([i for i in range(n) if i in pref],\n                         key=lambda i: (rank.get(i, n), rankpos.get(i, n)))\n    rest = [i for i in order if i not in pref]\n    rest.sort(key=lambda i: (1 if states[i][\"at_goal\"] else 0, -states[i][\"elapsed\"],\n                             tie[i], rankpos[i]))\n    for i in planned_seq + rest:\n        if step.assigned(i) is None and not push(i, 0):\n            here = step.pose(i)\n            ok, blockers = step.check(i, here)\n            if not ok or blockers:\n                return\n            step.assign(i, here)\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-R-pibt-r1",
+    "key": "faf3e6ad2675f43f",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-R-pibt-r1:675f3d60": {
+   "family": "pibt",
+   "sources": {
+    "pibt.generator": "import random\nimport heapq\n\nSTATE = {}\n\n\ndef generate(order, step, view):\n    tb = view.toolbox\n    T = step.time\n    n = step.n_agents\n    INF = view.INF\n    cur = [tuple(step.pose(i)) for i in range(n)]\n    CAP = 4000\n    CAP_BIG = 8000\n    HOLD = 10\n    GAP = 4\n    RETRY = 3\n    ATT = 4\n    H = 5\n    STAG = 25\n    EV_D = 10\n    EV_W = 12\n    EV_LIM = 1200\n    PC_LEN = 60\n\n    key = (n, view.width, view.height, tuple(tuple(view.agents[i][\"start\"]) for i in range(n)))\n    if STATE.get(\"key\") != key or T < STATE.get(\"lastT\", -1):\n        STATE.clear()\n        STATE[\"key\"] = key\n        STATE[\"plans\"] = {}\n        STATE[\"evac\"] = set()\n        STATE[\"failed\"] = []\n        STATE[\"lastfull\"] = -1000\n        STATE[\"lastretry\"] = -1000\n        STATE[\"prev\"] = [None] * n\n        STATE[\"frozen\"] = 0\n        STATE[\"seenT\"] = -1\n        STATE[\"pcache\"] = {}\n        STATE[\"visits\"] = {}\n        STATE[\"rank\"] = {}\n        STATE[\"bestprog\"] = None\n        STATE[\"lastprog\"] = T\n        STATE[\"nfull\"] = 0\n        STATE[\"tie\"] = [random.Random(99991 + 7919 * i).random() for i in range(n)]\n        gc = []\n        for i in range(n):\n            a = view.agents[i]\n            g = a[\"goal\"]\n            h = g[2] if g[2] is not None else a[\"start\"][2]\n            gc.append(set(tuple(c) for c in view.cells(i, (g[0], g[1], h))))\n        STATE[\"gcells\"] = gc\n    STATE[\"lastT\"] = T\n    plans = STATE[\"plans\"]\n    evac = STATE[\"evac\"]\n    pcache = STATE[\"pcache\"]\n    visits = STATE[\"visits\"]\n    gcells = STATE[\"gcells\"]\n    tie = STATE[\"tie\"]\n\n    states = [step.state(i) for i in range(n)]\n    dists = [states[i][\"dist\"] for i in range(n)]\n    areas = [view.agents[i][\"area\"] for i in range(n)]\n\n    if STATE[\"seenT\"] != T:\n        STATE[\"seenT\"] = T\n        prev = STATE[\"prev\"]\n        moved = False\n        for i in range(n):\n            if prev[i] is not None and prev[i] != cur[i]:\n                moved = True\n            prev[i] = cur[i]\n            if not states[i][\"at_goal\"]:\n                kk = (i, cur[i])\n                visits[kk] = visits.get(kk, 0) + 1\n        if T > 0 and not moved and not all(s[\"at_goal\"] for s in states):\n            STATE[\"frozen\"] += 1\n            r = random.Random(T * 7919 + STATE[\"frozen\"] * 31 + 3)\n            for i in range(n):\n                tie[i] = r.random()\n        else:\n            STATE[\"frozen\"] = 0\n        ng = sum(1 for s in states if s[\"at_goal\"])\n        sd = sum(d for d in dists if d < INF)\n        prog = (ng, -sd)\n        bp = STATE[\"bestprog\"]\n        if bp is None or prog > bp:\n            STATE[\"bestprog\"] = prog\n            STATE[\"lastprog\"] = T\n    frozen = STATE[\"frozen\"]\n    stagnant = T - STATE[\"lastprog\"]\n    stuck = stagnant >= STAG\n\n    goalforbid_all = {}\n    for i in range(n):\n        if not states[i][\"at_goal\"]:\n            for c in gcells[i]:\n                goalforbid_all.setdefault(c, set()).add(i)\n\n    def spath(i):\n        p = cur[i]\n        k = (i, p)\n        s = pcache.get(k)\n        if s is not None:\n            return s\n        cells = set()\n        d = view.dist(i, p)\n        steps = 0\n        while 0 < d < INF and steps < 3000:\n            steps += 1\n            for c in view.cells(i, p):\n                cells.add(tuple(c))\n            best = None\n            bd = d\n            for q in view.neighbours(i, p):\n                q = tuple(q)\n                if q == p or not view.fits(i, q):\n                    continue\n                dq = view.dist(i, q)\n                if dq < bd:\n                    bd = dq\n                    best = q\n            if best is None:\n                break\n            p = best\n            d = bd\n        for c in view.cells(i, p):\n            cells.add(tuple(c))\n        pcache[k] = cells\n        return cells\n\n    def topo(boost, ties):\n        pc = [spath(i) for i in range(n)]\n        succ = [[] for _ in range(n)]\n        indeg = [0] * n\n        for i in range(n):\n            ci = pc[i]\n            for j in range(n):\n                if j != i and not gcells[j].isdisjoint(ci):\n                    succ[i].append(j)\n                    indeg[j] += 1\n\n        def kf(i):\n            return (0 if i in boost else 1, -areas[i], -dists[i], ties[i], i)\n\n        heap = [(kf(i), i) for i in range(n) if indeg[i] == 0]\n        heapq.heapify(heap)\n        done = [False] * n\n        out = []\n        while len(out) < n:\n            if not heap:\n                rem = [i for i in range(n) if not done[i]]\n                c = min(rem, key=lambda i: (indeg[i], kf(i)))\n                indeg[c] = 0\n                heapq.heappush(heap, (kf(c), c))\n            _, i = heapq.heappop(heap)\n            if done[i]:\n                continue\n            done[i] = True\n            out.append(i)\n            for j in succ[i]:\n                if not done[j]:\n                    indeg[j] -= 1\n                    if indeg[j] == 0:\n                        heapq.heappush(heap, (kf(j), j))\n        return out\n\n    def at(i, t):\n        e = plans.get(i)\n        if e is None:\n            return None\n        s, p = e\n        k = t - s\n        if k < 0:\n            return None\n        return p[k] if k < len(p) else p[-1]\n\n    def add_cells(pathcells, i, p):\n        for q in p[:PC_LEN]:\n            for c in view.cells(i, q):\n                pathcells.add(tuple(c))\n\n    def forbidden(i, c, pathcells):\n        if c in pathcells:\n            return True\n        s = goalforbid_all.get(c)\n        if s is not None and (len(s) > 1 or i not in s):\n            return True\n        return False\n\n    def evacuate(i, table, pathcells):\n        start = cur[i]\n\n        def clean(q):\n            for c in view.cells(i, q):\n                if forbidden(i, tuple(c), pathcells):\n                    return False\n            return True\n\n        def safe(q, t):\n            for k in range(EV_W):\n                if not table.step_ok(i, q, q, t + k):\n                    return False\n            return True\n\n        if clean(start) and safe(start, 0):\n            return [start]\n        par = {}\n        frontier = [start]\n        count = 0\n        for t in range(EV_D):\n            nxt = []\n            seen = set()\n            for p in frontier:\n                for q in view.neighbours(i, p):\n                    q = tuple(q)\n                    if q in seen:\n                        continue\n                    if q != p and not view.fits(i, q):\n                        continue\n                    count += 1\n                    if count > EV_LIM:\n                        break\n                    if not table.step_ok(i, p, q, t):\n                        continue\n                    seen.add(q)\n                    par[(q, t + 1)] = p\n                    nxt.append(q)\n                if count > EV_LIM:\n                    break\n            if not nxt:\n                return None\n            cands = [q for q in nxt if clean(q)]\n            cands.sort(key=lambda q: (view.dist(i, q), q))\n            for q in cands[:6]:\n                if safe(q, t + 1):\n                    path = [q]\n                    tt = t + 1\n                    while tt > 0:\n                        path.append(par[(path[-1], tt)])\n                        tt -= 1\n                    path.reverse()\n                    return path\n            if count > EV_LIM:\n                return None\n            frontier = nxt\n        return None\n\n    def plan_order(ordr, bigset):\n        table = tb.new_table()\n        pathcells = set()\n        new = {}\n        failed = []\n        ev = set()\n        for i in ordr:\n            cap = CAP_BIG if i in bigset else CAP\n            p = table.path(i, cur[i], cap)\n            if p:\n                p = [tuple(q) for q in p]\n                table.add_path(i, p)\n                add_cells(pathcells, i, p)\n                new[i] = p\n                continue\n            failed.append(i)\n            e = evacuate(i, table, pathcells)\n            if e:\n                table.add_path(i, e)\n                add_cells(pathcells, i, e)\n                new[i] = e\n                ev.add(i)\n            else:\n                table.hold(i, cur[i], HOLD)\n        return new, failed, ev\n\n    def full_replan(prev_failed):\n        STATE[\"nfull\"] += 1\n        rng = random.Random(T * 1000003 + 7 * n + 17 + frozen * 101 + STATE[\"nfull\"] * 13)\n        fs = set(prev_failed)\n        bigset = set(prev_failed) if stuck else set()\n        att = ATT + (3 if stuck else 0)\n        best = None\n        for a in range(att):\n            if a == 0:\n                ordr = topo(set(), tie)\n            elif a == 1:\n                ordr = topo(fs, tie)\n            elif stuck and a % 2 == 0:\n                ordr = list(range(n))\n                rng.shuffle(ordr)\n                f2 = sorted(fs, key=lambda i: (-areas[i], rng.random()))\n                ordr = f2 + [i for i in ordr if i not in fs]\n            else:\n                rt = [rng.random() for _ in range(n)]\n                f2 = list(fs)\n                rng.shuffle(f2)\n                ordr = f2 + [i for i in topo(set(), rt) if i not in fs]\n            new, fl, ev = plan_order(ordr, bigset)\n            held = len(fl) - len(ev)\n            score = (len(fl), held, sum(len(new[i]) for i in new if i not in ev))\n            if best is None or score < best[3]:\n                best = (new, fl, ev, score, ordr)\n            if not fl:\n                break\n            fs = set(fl) | fs\n        return best\n\n    for i in list(plans.keys()):\n        if at(i, T) != cur[i]:\n            del plans[i]\n            evac.discard(i)\n    for i in list(evac):\n        if i not in plans:\n            evac.discard(i)\n\n    prev_failed = [i for i in STATE[\"failed\"] if i not in plans]\n    pfs = set(prev_failed)\n    rank = STATE[\"rank\"]\n    if not rank:\n        rank.update({a: r for r, a in enumerate(topo(set(), tie))})\n\n    retry = T - STATE[\"lastretry\"] >= RETRY or frozen >= 1\n    unplanned = [i for i in range(n) if i not in plans]\n    if retry:\n        STATE[\"lastretry\"] = T\n        to_plan = unplanned + sorted(evac)\n        for i in evac:\n            plans.pop(i, None)\n        evac.clear()\n        skipped = []\n    else:\n        to_plan = [i for i in unplanned if i not in pfs]\n        skipped = [i for i in unplanned if i in pfs]\n\n    failed = list(skipped)\n    if to_plan or skipped:\n        if to_plan:\n            table = tb.new_table()\n            pathcells = set()\n            for i in list(plans.keys()):\n                s, p = plans[i]\n                k = T - s\n                rem = p[k:] if k < len(p) else [p[-1]]\n                table.add_path(i, rem)\n                add_cells(pathcells, i, rem)\n            for i in skipped:\n                table.hold(i, cur[i], HOLD)\n            to_plan.sort(key=lambda i: (rank.get(i, n), i))\n            for i in to_plan:\n                cap = CAP_BIG if (stuck and i in pfs) else CAP\n                p = table.path(i, cur[i], cap)\n                if p:\n                    p = [tuple(q) for q in p]\n                    table.add_path(i, p)\n                    add_cells(pathcells, i, p)\n                    plans[i] = (T, p)\n                    continue\n                failed.append(i)\n                e = evacuate(i, table, pathcells)\n                if e:\n                    table.add_path(i, e)\n                    add_cells(pathcells, i, e)\n                    plans[i] = (T, e)\n                    evac.add(i)\n                else:\n                    table.hold(i, cur[i], HOLD)\n    allfail = list(dict.fromkeys(failed + sorted(evac)))\n    if allfail:\n        urgent = frozen >= 2 or stuck\n        gap = GAP if not stuck else GAP + 1\n        if T - STATE[\"lastfull\"] >= gap or (frozen >= 2 and T - STATE[\"lastfull\"] >= 2):\n            STATE[\"lastfull\"] = T\n            res = full_replan(allfail)\n            if res is not None:\n                nf = len(res[1])\n                if nf < len(allfail) or (urgent and nf <= len(allfail)):\n                    plans.clear()\n                    evac.clear()\n                    for i, p in res[0].items():\n                        plans[i] = (T, p)\n                    for i in res[2]:\n                        evac.add(i)\n                    allfail = list(res[1])\n                    rank.clear()\n                    rank.update({a: r for r, a in enumerate(res[4])})\n                    if stuck:\n                        r = random.Random(T * 4421 + 77 + STATE[\"nfull\"])\n                        for i in range(n):\n                            tie[i] = r.random()\n    STATE[\"failed\"] = [i for i in allfail if i not in plans]\n\n    pref = {}\n    for i in range(n):\n        if at(i, T) == cur[i]:\n            nx = at(i, T + 1)\n            if nx is not None:\n                pref[i] = nx\n\n    fut = {}\n    for i in pref:\n        for k in range(1, H + 1):\n            q = at(i, T + k)\n            if q is None:\n                break\n            for c in view.cells(i, q):\n                c = tuple(c)\n                v = fut.get(c)\n                if v is None or v > k:\n                    fut[c] = k\n\n    rng2 = random.Random(T * 7777 + 31)\n    vw = 0.5 if not stuck else 1.0\n\n    def option_order(i, opts, depth):\n        idx = list(step.rank(i, opts))\n        want = pref.get(i)\n        if want is not None:\n            for k in range(len(opts)):\n                if tuple(opts[k][\"pose\"]) == want:\n                    return [k] + [j for j in idx if j != k]\n            return idx\n        pos = {k: r for r, k in enumerate(idx)}\n        sc = {}\n        for k in idx:\n            o = opts[k]\n            pz = tuple(o[\"pose\"])\n            hard = 0\n            soft = 0\n            if fut:\n                for c in view.cells(i, pz):\n                    v = fut.get(tuple(c))\n                    if v is not None:\n                        if v == 1:\n                            hard += 1\n                        else:\n                            soft += H + 1 - v\n            d = o[\"dist\"]\n            s = float(d)\n            if d > 0:\n                s += vw * visits.get((i, pz), 0)\n            s += 0.3 * soft\n            s += (1.0 if depth > 0 else 0.2) * len(o[\"blocker_ids\"])\n            s += 0.01 * rng2.random()\n            sc[k] = (1 if hard else 0, s, pos[k])\n        return sorted(idx, key=lambda k: sc[k])\n\n    def push(i, depth):\n        if depth > 0 and (step.exhausted() or depth > 12):\n            return False\n        opts = step.options(i)\n        if not opts:\n            return False\n        here_dist = dists[i]\n        for k in option_order(i, opts, depth):\n            o = opts[k]\n            if depth > 0 and o[\"wait\"]:\n                continue\n            ok, blockers = step.check(i, o[\"pose\"])\n            if not ok:\n                if depth == 0 and o[\"dist\"] < here_dist and step.sweepers(i, o[\"pose\"]):\n                    m = step.mark()\n                    out = step.clear(i, o[\"pose\"])\n                    if out is not None and push_all(out, 0):\n                        return True\n                    step.undo(m)\n                continue\n            m = step.mark()\n            step.assign(i, o[\"pose\"])\n            if push_all(blockers, depth):\n                return True\n            step.undo(m)\n        return False\n\n    def push_all(agents, depth):\n        for j in agents:\n            if step.assigned(j) is None and not push(j, depth + 1):\n                return False\n        return True\n\n    for i in step.constrained():\n        if not push_all(step.blockers_of(i), 0):\n            return\n\n    rankpos = {a: r for r, a in enumerate(order)}\n    planned_seq = sorted([i for i in range(n) if i in pref],\n                         key=lambda i: (1 if i in evac else 0, rank.get(i, n), rankpos.get(i, n)))\n    rest = [i for i in order if i not in pref]\n    rest.sort(key=lambda i: (1 if states[i][\"at_goal\"] else 0, -states[i][\"elapsed\"],\n                             tie[i], rankpos[i]))\n    for i in planned_seq + rest:\n        if step.assigned(i) is None and not push(i, 0):\n            here = step.pose(i)\n            ok, blockers = step.check(i, here)\n            if not ok or blockers:\n                return\n            step.assign(i, here)\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-R-pibt-r1",
+    "key": "675f3d60ae40ad16",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-R-pibt-r1:1ff6d028": {
+   "family": "pibt",
+   "sources": {
+    "pibt.generator": "import random\nimport heapq\n\nSTATE = {}\n\nCAP, CAP_FULL, CAP_BIG = 4000, 5000, 10000\nHOLD, GAP, RETRY, ATT, H, STAG = 10, 4, 3, 4, 5, 25\n\n\ndef generate(order, step, view):\n    tb = view.toolbox\n    T = step.time\n    n = step.n_agents\n    INF = view.INF\n    cur = [tuple(step.pose(i)) for i in range(n)]\n    S = STATE\n\n    f = 48.0 / max(1, n)\n    if f < 1.0:\n        f = 1.0\n    if f > 3.0:\n        f = 3.0\n    cap = int(CAP * f)\n    cap_full = int(CAP_FULL * f)\n    cap_big = int(CAP_BIG * f)\n    att_base = ATT + int(4 * (f - 1.0))\n\n    # ---------- per-run state ----------\n    key = (n, view.width, view.height, tuple(tuple(view.agents[i][\"start\"]) for i in range(n)))\n    if S.get(\"key\") != key or T < S.get(\"lastT\", -1):\n        S.clear()\n        gc = []\n        for i in range(n):\n            a = view.agents[i]\n            g = a[\"goal\"]\n            h = g[2] if g[2] is not None else a[\"start\"][2]\n            gc.append(set(tuple(c) for c in view.cells(i, (g[0], g[1], h))))\n        S.update(key=key, plans={}, failed=[], lastfull=-1000, lastretry=-1000,\n                 prev=[None] * n, frozen=0, seenT=-1, pcache={}, visits={}, rank={},\n                 bestprog=None, lastprog=T, nfull=0, gcells=gc,\n                 tie=[random.Random(99991 + 7919 * i).random() for i in range(n)])\n    S[\"lastT\"] = T\n    plans, pcache, visits = S[\"plans\"], S[\"pcache\"], S[\"visits\"]\n    gcells, tie, rank = S[\"gcells\"], S[\"tie\"], S[\"rank\"]\n\n    states = [step.state(i) for i in range(n)]\n    dists = [s[\"dist\"] for s in states]\n    areas = [view.agents[i][\"area\"] for i in range(n)]\n\n    # ---------- once per timestep: freeze / progress / visits ----------\n    if S[\"seenT\"] != T:\n        S[\"seenT\"] = T\n        prev = S[\"prev\"]\n        moved = False\n        for i in range(n):\n            if prev[i] is not None and prev[i] != cur[i]:\n                moved = True\n            prev[i] = cur[i]\n            if not states[i][\"at_goal\"]:\n                visits[(i, cur[i])] = visits.get((i, cur[i]), 0) + 1\n        if T > 0 and not moved and not all(s[\"at_goal\"] for s in states):\n            S[\"frozen\"] += 1\n            r = random.Random(T * 7919 + S[\"frozen\"] * 31 + 3)\n            for i in range(n):\n                tie[i] = r.random()\n        else:\n            S[\"frozen\"] = 0\n        prog = (sum(1 for s in states if s[\"at_goal\"]), -sum(d for d in dists if d < INF))\n        if S[\"bestprog\"] is None or prog > S[\"bestprog\"]:\n            S[\"bestprog\"] = prog\n            S[\"lastprog\"] = T\n    frozen = S[\"frozen\"]\n    stuck = T - S[\"lastprog\"] >= STAG\n\n    # ---------- priority ordering helpers ----------\n    def spath(i):\n        p = cur[i]\n        k = (i, p)\n        if k in pcache:\n            return pcache[k]\n        cells = set()\n        d = view.dist(i, p)\n        steps = 0\n        while 0 < d < INF and steps < 3000:\n            steps += 1\n            cells.update(tuple(c) for c in view.cells(i, p))\n            best, bd = None, d\n            for q in view.neighbours(i, p):\n                q = tuple(q)\n                if q == p or not view.fits(i, q):\n                    continue\n                dq = view.dist(i, q)\n                if dq < bd:\n                    bd, best = dq, q\n            if best is None:\n                break\n            p, d = best, bd\n        cells.update(tuple(c) for c in view.cells(i, p))\n        pcache[k] = cells\n        return cells\n\n    def topo(boost, ties, subset=None):\n        members = list(range(n)) if subset is None else list(subset)\n        mset = set(members)\n        pc = {i: spath(i) for i in members}\n        succ = {i: [] for i in members}\n        indeg = {i: 0 for i in members}\n        for i in members:\n            for j in members:\n                if j != i and not gcells[j].isdisjoint(pc[i]):\n                    succ[i].append(j)\n                    indeg[j] += 1\n\n        def kf(i):\n            return (0 if i in boost else 1, -areas[i], -dists[i], ties[i], i)\n\n        heap = [(kf(i), i) for i in members if indeg[i] == 0]\n        heapq.heapify(heap)\n        done = set()\n        out = []\n        while len(out) < len(members):\n            if not heap:\n                c = min((i for i in members if i not in done), key=lambda i: (indeg[i], kf(i)))\n                indeg[c] = 0\n                heapq.heappush(heap, (kf(c), c))\n            _, i = heapq.heappop(heap)\n            if i in done:\n                continue\n            done.add(i)\n            out.append(i)\n            for j in succ[i]:\n                if j not in done and j in mset:\n                    indeg[j] -= 1\n                    if indeg[j] == 0:\n                        heapq.heappush(heap, (kf(j), j))\n        return out\n\n    def at(i, t):\n        e = plans.get(i)\n        if e is None or t < e[0]:\n            return None\n        p = e[1]\n        return p[min(t - e[0], len(p) - 1)]\n\n    # ---------- space-time planning ----------\n    def plan_order(ordr, bigset):\n        table = tb.new_table()\n        new, failed = {}, []\n        base_cap = cap_full if stuck else cap\n        for i in ordr:\n            p = table.path(i, cur[i], cap_big if i in bigset else base_cap)\n            if not p:\n                failed.append(i)\n                table.hold(i, cur[i], HOLD)\n                continue\n            p = [tuple(q) for q in p]\n            table.add_path(i, p)\n            new[i] = p\n        return new, failed\n\n    def full_replan(prev_failed):\n        S[\"nfull\"] += 1\n        rng = random.Random(T * 1000003 + 7 * n + 17 + frozen * 101 + S[\"nfull\"] * 13)\n        fs = set(prev_failed)\n        bigset = set(prev_failed) if stuck else set()\n        best = None\n        mover_idx = 3 if stuck else 2\n        for a in range(att_base + (4 if stuck else 0)):\n            if a == 0:\n                ordr = topo(set(), tie)\n            elif a == 1:\n                ordr = topo(fs, tie)\n            elif stuck and a == 2:\n                kk = lambda i: (-areas[i], -dists[i], i)\n                ordr = sorted(fs, key=kk) + [i for i in sorted(range(n), key=kk) if i not in fs]\n            elif a == mover_idx:\n                f2 = sorted(fs, key=lambda i: (-areas[i], -dists[i], i))\n                movers = [i for i in range(n) if i not in fs and not states[i][\"at_goal\"]]\n                parked = [i for i in range(n) if i not in fs and states[i][\"at_goal\"]]\n                ordr = f2 + (topo(set(), tie, movers) if movers else []) + \\\n                    (topo(set(), tie, parked) if parked else [])\n            elif stuck and a % 2 == 0:\n                ordr = list(range(n))\n                rng.shuffle(ordr)\n                f2 = sorted(fs, key=lambda i: (-areas[i], rng.random()))\n                ordr = f2 + [i for i in ordr if i not in fs]\n            else:\n                rt = [rng.random() for _ in range(n)]\n                f2 = list(fs)\n                rng.shuffle(f2)\n                ordr = f2 + [i for i in topo(set(), rt) if i not in fs]\n            new, fl = plan_order(ordr, bigset)\n            score = (len(fl), sum(len(p) for p in new.values()))\n            if best is None or score < best[2]:\n                best = (new, fl, score, ordr)\n            if not fl:\n                break\n            fs |= set(fl)\n        return best\n\n    for i in list(plans):\n        if at(i, T) != cur[i]:\n            del plans[i]\n\n    prev_failed = [i for i in S[\"failed\"] if i not in plans]\n    unplanned = [i for i in range(n) if i not in plans]\n    if not rank:\n        rank.update({a: r for r, a in enumerate(topo(set(), tie))})\n\n    if unplanned:\n        pfs = set(prev_failed)\n        if T - S[\"lastretry\"] >= RETRY or frozen >= 1:\n            to_plan = list(unplanned)\n            S[\"lastretry\"] = T\n        else:\n            to_plan = [i for i in unplanned if i not in pfs]\n        failed = []\n        if to_plan:\n            table = tb.new_table()\n            for i, (s, p) in plans.items():\n                k = T - s\n                table.add_path(i, p[k:] if k < len(p) else [p[-1]])\n            tps = set(to_plan)\n            for i in unplanned:\n                if i not in tps:\n                    table.hold(i, cur[i], HOLD)\n                    failed.append(i)\n            to_plan.sort(key=lambda i: (rank.get(i, n), i))\n            for i in to_plan:\n                p = table.path(i, cur[i], cap_big if (stuck and i in pfs) else cap)\n                if p:\n                    p = [tuple(q) for q in p]\n                    table.add_path(i, p)\n                    plans[i] = (T, p)\n                else:\n                    failed.append(i)\n                    table.hold(i, cur[i], HOLD)\n        else:\n            failed = list(unplanned)\n        gap = GAP + 1 if stuck else GAP\n        if failed and (T - S[\"lastfull\"] >= gap or (frozen >= 2 and T - S[\"lastfull\"] >= 2)):\n            S[\"lastfull\"] = T\n            res = full_replan(failed)\n            if res is not None:\n                nf = len(res[1])\n                if nf < len(failed) or ((frozen >= 2 or stuck) and nf <= len(failed)):\n                    plans.clear()\n                    for i, p in res[0].items():\n                        plans[i] = (T, p)\n                    failed = list(res[1])\n                    rank.clear()\n                    rank.update({a: r for r, a in enumerate(res[3])})\n                    if stuck:\n                        r = random.Random(T * 4421 + 77 + S[\"nfull\"])\n                        for i in range(n):\n                            tie[i] = r.random()\n        S[\"failed\"] = failed\n    else:\n        S[\"failed\"] = []\n\n    # ---------- planned next poses and near-future occupancy ----------\n    pref = {}\n    for i in range(n):\n        if at(i, T) == cur[i]:\n            nx = at(i, T + 1)\n            if nx is not None:\n                pref[i] = nx\n\n    fut = {}\n    for i in pref:\n        for k in range(1, H + 1):\n            q = at(i, T + k)\n            if q is None:\n                break\n            for c in view.cells(i, q):\n                c = tuple(c)\n                if fut.get(c, k + 1) > k:\n                    fut[c] = k\n\n    # ---------- PIBT ----------\n    rng2 = random.Random(T * 7777 + 31)\n    vw = 1.0 if stuck else 0.5\n\n    def option_order(i, opts, depth):\n        idx = list(step.rank(i, opts))\n        want = pref.get(i)\n        if want is not None:\n            for k in range(len(opts)):\n                if tuple(opts[k][\"pose\"]) == want:\n                    return [k] + [j for j in idx if j != k]\n            return idx\n        pos = {k: r for r, k in enumerate(idx)}\n        sc = {}\n        for k in idx:\n            o = opts[k]\n            pz = tuple(o[\"pose\"])\n            hard = soft = 0\n            if fut:\n                for c in view.cells(i, pz):\n                    v = fut.get(tuple(c))\n                    if v is not None:\n                        if v == 1:\n                            hard += 1\n                        else:\n                            soft += H + 1 - v\n            d = o[\"dist\"]\n            s = float(d)\n            if d > 0:\n                s += vw * visits.get((i, pz), 0)\n            s += 0.3 * soft\n            s += (1.0 if depth > 0 else 0.2) * len(o[\"blocker_ids\"])\n            s += 0.01 * rng2.random()\n            sc[k] = (1 if hard else 0, s, pos[k])\n        return sorted(idx, key=lambda k: sc[k])\n\n    def push(i, depth):\n        if depth > 0 and (step.exhausted() or depth > 12):\n            return False\n        opts = step.options(i)\n        if not opts:\n            return False\n        for k in option_order(i, opts, depth):\n            o = opts[k]\n            if depth > 0 and o[\"wait\"]:\n                continue\n            ok, blockers = step.check(i, o[\"pose\"])\n            if not ok:\n                if depth == 0 and o[\"dist\"] < dists[i] and step.sweepers(i, o[\"pose\"]):\n                    m = step.mark()\n                    out = step.clear(i, o[\"pose\"])\n                    if out is not None and push_all(out, 0):\n                        return True\n                    step.undo(m)\n                continue\n            m = step.mark()\n            step.assign(i, o[\"pose\"])\n            if push_all(blockers, depth):\n                return True\n            step.undo(m)\n        return False\n\n    def push_all(agents, depth):\n        for j in agents:\n            if step.assigned(j) is None and not push(j, depth + 1):\n                return False\n        return True\n\n    for i in step.constrained():\n        if not push_all(step.blockers_of(i), 0):\n            return\n\n    rankpos = {a: r for r, a in enumerate(order)}\n    planned_seq = sorted((i for i in range(n) if i in pref),\n                         key=lambda i: (rank.get(i, n), rankpos.get(i, n)))\n    rest = sorted((i for i in order if i not in pref),\n                  key=lambda i: (1 if states[i][\"at_goal\"] else 0, -states[i][\"elapsed\"],\n                                 tie[i], rankpos[i]))\n    for i in planned_seq + rest:\n        if step.assigned(i) is None and not push(i, 0):\n            ok, blockers = step.check(i, step.pose(i))\n            if not ok or blockers:\n                return\n            step.assign(i, step.pose(i))\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-R-pibt-r1",
+    "key": "1ff6d0285ed10214",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-R-pibt-r1:c67aabbe": {
+   "family": "pibt",
+   "sources": {
+    "pibt.generator": "import random\nimport heapq\n\nSTATE = {}\n\n\ndef generate(order, step, view):\n    tb = view.toolbox\n    T = step.time\n    n = step.n_agents\n    INF = view.INF\n    cur = [tuple(step.pose(i)) for i in range(n)]\n    CAP = 5000\n    CAP_BIG = 12000\n    HOLD = 10\n    GAP = 4\n    RETRY = 3\n    ATT = 4\n    H = 5\n    STAG = 25\n    EV_W2 = 48\n    LATE_LEN = 200\n\n    key = (n, view.width, view.height, tuple(tuple(view.agents[i][\"start\"]) for i in range(n)))\n    if STATE.get(\"key\") != key or T < STATE.get(\"lastT\", -1):\n        STATE.clear()\n        STATE[\"key\"] = key\n        STATE[\"plans\"] = {}\n        STATE[\"evac\"] = set()\n        STATE[\"failed\"] = []\n        STATE[\"lastfull\"] = -1000\n        STATE[\"lastretry\"] = -1000\n        STATE[\"prev\"] = [None] * n\n        STATE[\"frozen\"] = 0\n        STATE[\"seenT\"] = -1\n        STATE[\"pcache\"] = {}\n        STATE[\"visits\"] = {}\n        STATE[\"rank\"] = {}\n        STATE[\"bestprog\"] = None\n        STATE[\"lastprog\"] = T\n        STATE[\"nfull\"] = 0\n        STATE[\"tie\"] = [random.Random(99991 + 7919 * i).random() for i in range(n)]\n        gc = []\n        for i in range(n):\n            a = view.agents[i]\n            g = a[\"goal\"]\n            h = g[2] if g[2] is not None else a[\"start\"][2]\n            gc.append(set(tuple(c) for c in view.cells(i, (g[0], g[1], h))))\n        STATE[\"gcells\"] = gc\n    STATE[\"lastT\"] = T\n    plans = STATE[\"plans\"]\n    evac = STATE[\"evac\"]\n    pcache = STATE[\"pcache\"]\n    visits = STATE[\"visits\"]\n    gcells = STATE[\"gcells\"]\n    tie = STATE[\"tie\"]\n\n    states = [step.state(i) for i in range(n)]\n    dists = [states[i][\"dist\"] for i in range(n)]\n    areas = [view.agents[i][\"area\"] for i in range(n)]\n\n    if STATE[\"seenT\"] != T:\n        STATE[\"seenT\"] = T\n        prev = STATE[\"prev\"]\n        moved = False\n        for i in range(n):\n            if prev[i] is not None and prev[i] != cur[i]:\n                moved = True\n            prev[i] = cur[i]\n            if not states[i][\"at_goal\"]:\n                kk = (i, cur[i])\n                visits[kk] = visits.get(kk, 0) + 1\n        if T > 0 and not moved and not all(s[\"at_goal\"] for s in states):\n            STATE[\"frozen\"] += 1\n            r = random.Random(T * 7919 + STATE[\"frozen\"] * 31 + 3)\n            for i in range(n):\n                tie[i] = r.random()\n        else:\n            STATE[\"frozen\"] = 0\n        ng = sum(1 for s in states if s[\"at_goal\"])\n        sd = sum(d for d in dists if d < INF)\n        prog = (ng, -sd)\n        bp = STATE[\"bestprog\"]\n        if bp is None or prog > bp:\n            STATE[\"bestprog\"] = prog\n            STATE[\"lastprog\"] = T\n    frozen = STATE[\"frozen\"]\n    stagnant = T - STATE[\"lastprog\"]\n    stuck = stagnant >= STAG\n    EV_D = 18 if stuck else 12\n    EV_LIM = 3000 if stuck else 1500\n\n    goalforbid_all = {}\n    for i in range(n):\n        if not states[i][\"at_goal\"]:\n            for c in gcells[i]:\n                goalforbid_all.setdefault(c, set()).add(i)\n\n    def spath(i):\n        p = cur[i]\n        k = (i, p)\n        s = pcache.get(k)\n        if s is not None:\n            return s\n        cells = set()\n        d = view.dist(i, p)\n        steps = 0\n        while 0 < d < INF and steps < 3000:\n            steps += 1\n            for c in view.cells(i, p):\n                cells.add(tuple(c))\n            best = None\n            bd = d\n            for q in view.neighbours(i, p):\n                q = tuple(q)\n                if q == p or not view.fits(i, q):\n                    continue\n                dq = view.dist(i, q)\n                if dq < bd:\n                    bd = dq\n                    best = q\n            if best is None:\n                break\n            p = best\n            d = bd\n        for c in view.cells(i, p):\n            cells.add(tuple(c))\n        pcache[k] = cells\n        return cells\n\n    def topo(boost, ties, reverse_area=False):\n        pc = [spath(i) for i in range(n)]\n        succ = [[] for _ in range(n)]\n        indeg = [0] * n\n        for i in range(n):\n            ci = pc[i]\n            for j in range(n):\n                if j != i and not gcells[j].isdisjoint(ci):\n                    succ[i].append(j)\n                    indeg[j] += 1\n\n        sgn = 1 if reverse_area else -1\n\n        def kf(i):\n            return (0 if i in boost else 1, sgn * areas[i], -dists[i], ties[i], i)\n\n        heap = [(kf(i), i) for i in range(n) if indeg[i] == 0]\n        heapq.heapify(heap)\n        done = [False] * n\n        out = []\n        while len(out) < n:\n            if not heap:\n                rem = [i for i in range(n) if not done[i]]\n                c = min(rem, key=lambda i: (indeg[i], kf(i)))\n                indeg[c] = 0\n                heapq.heappush(heap, (kf(c), c))\n            _, i = heapq.heappop(heap)\n            if done[i]:\n                continue\n            done[i] = True\n            out.append(i)\n            for j in succ[i]:\n                if not done[j]:\n                    indeg[j] -= 1\n                    if indeg[j] == 0:\n                        heapq.heappush(heap, (kf(j), j))\n        return out\n\n    def at(i, t):\n        e = plans.get(i)\n        if e is None:\n            return None\n        s, p = e\n        k = t - s\n        if k < 0:\n            return None\n        return p[k] if k < len(p) else p[-1]\n\n    def add_cells(latecells, i, p):\n        for q in p[EV_W2:EV_W2 + LATE_LEN]:\n            for c in view.cells(i, q):\n                latecells.add(tuple(c))\n\n    def forbidden(i, c, latecells):\n        if c in latecells:\n            return True\n        s = goalforbid_all.get(c)\n        if s is not None and (len(s) > 1 or i not in s):\n            return True\n        return False\n\n    def evacuate(i, table, latecells):\n        start = cur[i]\n\n        def clean(q):\n            for c in view.cells(i, q):\n                if forbidden(i, tuple(c), latecells):\n                    return False\n            return True\n\n        def safe(q, t):\n            for k in range(0, EV_W2, 6):\n                if not table.step_ok(i, q, q, t + k):\n                    return False\n            for k in range(EV_W2):\n                if k % 6 == 0:\n                    continue\n                if not table.step_ok(i, q, q, t + k):\n                    return False\n            return True\n\n        if clean(start) and safe(start, 0):\n            return [start]\n        par = {}\n        frontier = [start]\n        count = 0\n        for t in range(EV_D):\n            nxt = []\n            seen = set()\n            for p in frontier:\n                for q in view.neighbours(i, p):\n                    q = tuple(q)\n                    if q in seen:\n                        continue\n                    if q != p and not view.fits(i, q):\n                        continue\n                    count += 1\n                    if count > EV_LIM:\n                        break\n                    if not table.step_ok(i, p, q, t):\n                        continue\n                    seen.add(q)\n                    par[(q, t + 1)] = p\n                    nxt.append(q)\n                if count > EV_LIM:\n                    break\n            if not nxt:\n                return None\n            cands = [q for q in nxt if clean(q)]\n            cands.sort(key=lambda q: (view.dist(i, q), q))\n            for q in cands[:6]:\n                if safe(q, t + 1):\n                    path = [q]\n                    tt = t + 1\n                    while tt > 0:\n                        path.append(par[(path[-1], tt)])\n                        tt -= 1\n                    path.reverse()\n                    return path\n            if count > EV_LIM:\n                return None\n            frontier = nxt\n        return None\n\n    def plan_order(ordr, bigset):\n        table = tb.new_table()\n        latecells = set()\n        new = {}\n        failed = []\n        ev = set()\n        for i in ordr:\n            cap = CAP_BIG if i in bigset else CAP\n            p = table.path(i, cur[i], cap)\n            if p:\n                p = [tuple(q) for q in p]\n                table.add_path(i, p)\n                add_cells(latecells, i, p)\n                new[i] = p\n                continue\n            failed.append(i)\n            e = evacuate(i, table, latecells)\n            if e:\n                table.add_path(i, e)\n                add_cells(latecells, i, e)\n                new[i] = e\n                ev.add(i)\n            else:\n                table.hold(i, cur[i], HOLD)\n        return new, failed, ev\n\n    def full_replan(prev_failed):\n        STATE[\"nfull\"] += 1\n        rng = random.Random(T * 1000003 + 7 * n + 17 + frozen * 101 + STATE[\"nfull\"] * 13)\n        fs = set(prev_failed)\n        bigset = set(prev_failed) if stuck else set()\n        att = ATT + (4 if stuck else 0)\n        best = None\n        for a in range(att):\n            if a == 0:\n                ordr = topo(set(), tie)\n            elif a == 1:\n                ordr = topo(fs, tie)\n            elif stuck and a == 2:\n                ordr = topo(fs, tie, True)\n            elif stuck and a % 2 == 1:\n                ordr = list(range(n))\n                rng.shuffle(ordr)\n                f2 = sorted(fs, key=lambda i: (-areas[i], rng.random()))\n                ordr = f2 + [i for i in ordr if i not in fs]\n            else:\n                rt = [rng.random() for _ in range(n)]\n                f2 = list(fs)\n                rng.shuffle(f2)\n                ordr = f2 + [i for i in topo(set(), rt) if i not in fs]\n            new, fl, ev = plan_order(ordr, bigset)\n            held = len(fl) - len(ev)\n            score = (len(fl), held, sum(len(new[i]) for i in new if i not in ev))\n            if best is None or score < best[3]:\n                best = (new, fl, ev, score, ordr)\n            if not fl:\n                break\n            fs = set(fl) | fs\n        return best\n\n    for i in list(plans.keys()):\n        if at(i, T) != cur[i]:\n            del plans[i]\n            evac.discard(i)\n    for i in list(evac):\n        if i not in plans:\n            evac.discard(i)\n\n    prev_failed = [i for i in STATE[\"failed\"] if i not in plans]\n    pfs = set(prev_failed)\n    rank = STATE[\"rank\"]\n    if not rank:\n        rank.update({a: r for r, a in enumerate(topo(set(), tie))})\n\n    retry = T - STATE[\"lastretry\"] >= RETRY or frozen >= 1\n    unplanned = [i for i in range(n) if i not in plans]\n    if retry:\n        STATE[\"lastretry\"] = T\n        to_plan = unplanned + sorted(evac)\n        for i in evac:\n            plans.pop(i, None)\n        evac.clear()\n        skipped = []\n    else:\n        to_plan = [i for i in unplanned if i not in pfs]\n        skipped = [i for i in unplanned if i in pfs]\n\n    failed = list(skipped)\n    if to_plan or skipped:\n        if to_plan:\n            table = tb.new_table()\n            latecells = set()\n            for i in list(plans.keys()):\n                s, p = plans[i]\n                k = T - s\n                rem = p[k:] if k < len(p) else [p[-1]]\n                table.add_path(i, rem)\n                add_cells(latecells, i, rem)\n            for i in skipped:\n                table.hold(i, cur[i], HOLD)\n            to_plan.sort(key=lambda i: (rank.get(i, n), i))\n            for i in to_plan:\n                cap = CAP_BIG if (stuck and i in pfs) else CAP\n                p = table.path(i, cur[i], cap)\n                if p:\n                    p = [tuple(q) for q in p]\n                    table.add_path(i, p)\n                    add_cells(latecells, i, p)\n                    plans[i] = (T, p)\n                    continue\n                failed.append(i)\n                e = evacuate(i, table, latecells)\n                if e:\n                    table.add_path(i, e)\n                    add_cells(latecells, i, e)\n                    plans[i] = (T, e)\n                    evac.add(i)\n                else:\n                    table.hold(i, cur[i], HOLD)\n    allfail = list(dict.fromkeys(failed + sorted(evac)))\n    if allfail:\n        urgent = frozen >= 2 or stuck\n        gap = GAP if not stuck else GAP + 1\n        if T - STATE[\"lastfull\"] >= gap or (frozen >= 2 and T - STATE[\"lastfull\"] >= 2):\n            STATE[\"lastfull\"] = T\n            res = full_replan(allfail)\n            if res is not None:\n                nf = len(res[1])\n                if nf < len(allfail) or (urgent and nf <= len(allfail)):\n                    plans.clear()\n                    evac.clear()\n                    for i, p in res[0].items():\n                        plans[i] = (T, p)\n                    for i in res[2]:\n                        evac.add(i)\n                    allfail = list(res[1])\n                    rank.clear()\n                    rank.update({a: r for r, a in enumerate(res[4])})\n                    if stuck:\n                        r = random.Random(T * 4421 + 77 + STATE[\"nfull\"])\n                        for i in range(n):\n                            tie[i] = r.random()\n    STATE[\"failed\"] = [i for i in allfail if i not in plans]\n\n    pref = {}\n    for i in range(n):\n        if at(i, T) == cur[i]:\n            nx = at(i, T + 1)\n            if nx is not None:\n                pref[i] = nx\n\n    fut = {}\n    for i in pref:\n        for k in range(1, H + 1):\n            q = at(i, T + k)\n            if q is None:\n                break\n            for c in view.cells(i, q):\n                c = tuple(c)\n                v = fut.get(c)\n                if v is None or v > k:\n                    fut[c] = k\n\n    rng2 = random.Random(T * 7777 + 31)\n    vw = 0.5 if not stuck else 1.0\n\n    def option_order(i, opts, depth):\n        idx = list(step.rank(i, opts))\n        want = pref.get(i)\n        if want is not None:\n            for k in range(len(opts)):\n                if tuple(opts[k][\"pose\"]) == want:\n                    return [k] + [j for j in idx if j != k]\n            return idx\n        pos = {k: r for r, k in enumerate(idx)}\n        sc = {}\n        for k in idx:\n            o = opts[k]\n            pz = tuple(o[\"pose\"])\n            hard = 0\n            soft = 0\n            if fut:\n                for c in view.cells(i, pz):\n                    v = fut.get(tuple(c))\n                    if v is not None:\n                        if v == 1:\n                            hard += 1\n                        else:\n                            soft += H + 1 - v\n            d = o[\"dist\"]\n            s = float(d)\n            if d > 0:\n                s += vw * visits.get((i, pz), 0)\n            s += 0.3 * soft\n            s += (1.0 if depth > 0 else 0.2) * len(o[\"blocker_ids\"])\n            s += 0.01 * rng2.random()\n            sc[k] = (1 if hard else 0, s, pos[k])\n        return sorted(idx, key=lambda k: sc[k])\n\n    def push(i, depth):\n        if depth > 0 and (step.exhausted() or depth > 12):\n            return False\n        opts = step.options(i)\n        if not opts:\n            return False\n        here_dist = dists[i]\n        for k in option_order(i, opts, depth):\n            o = opts[k]\n            if depth > 0 and o[\"wait\"]:\n                continue\n            ok, blockers = step.check(i, o[\"pose\"])\n            if not ok:\n                if depth == 0 and o[\"dist\"] < here_dist and step.sweepers(i, o[\"pose\"]):\n                    m = step.mark()\n                    out = step.clear(i, o[\"pose\"])\n                    if out is not None and push_all(out, 0):\n                        return True\n                    step.undo(m)\n                continue\n            m = step.mark()\n            step.assign(i, o[\"pose\"])\n            if push_all(blockers, depth):\n                return True\n            step.undo(m)\n        return False\n\n    def push_all(agents, depth):\n        for j in agents:\n            if step.assigned(j) is None and not push(j, depth + 1):\n                return False\n        return True\n\n    for i in step.constrained():\n        if not push_all(step.blockers_of(i), 0):\n            return\n\n    rankpos = {a: r for r, a in enumerate(order)}\n    planned_seq = sorted([i for i in range(n) if i in pref],\n                         key=lambda i: (1 if i in evac else 0, rank.get(i, n), rankpos.get(i, n)))\n    rest = [i for i in order if i not in pref]\n    rest.sort(key=lambda i: (1 if states[i][\"at_goal\"] else 0, -states[i][\"elapsed\"],\n                             tie[i], rankpos[i]))\n    for i in planned_seq + rest:\n        if step.assigned(i) is None and not push(i, 0):\n            here = step.pose(i)\n            ok, blockers = step.check(i, here)\n            if not ok or blockers:\n                return\n            step.assign(i, here)\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-R-pibt-r1",
+    "key": "c67aabbe4b51f3fe",
+    "role": "champion",
+    "final": true
+   }
+  },
+  "v1-R-pibt-r1:d3a0ff23": {
+   "family": "pibt",
+   "sources": {
+    "pibt.generator": "import random\nimport heapq\n\nSTATE = {}\n\nCAP, CAP_FULL, CAP_BIG = 4000, 5000, 10000\nHOLD, GAP, RETRY, ATT, H, STAG = 10, 4, 3, 4, 5, 25\n\n\ndef generate(order, step, view):\n    tb = view.toolbox\n    T = step.time\n    n = step.n_agents\n    INF = view.INF\n    cur = [tuple(step.pose(i)) for i in range(n)]\n    S = STATE\n\n    # ---------- per-run state ----------\n    key = (n, view.width, view.height, tuple(tuple(view.agents[i][\"start\"]) for i in range(n)))\n    if S.get(\"key\") != key or T < S.get(\"lastT\", -1):\n        S.clear()\n        gc = []\n        for i in range(n):\n            a = view.agents[i]\n            g = a[\"goal\"]\n            h = g[2] if g[2] is not None else a[\"start\"][2]\n            gc.append(set(tuple(c) for c in view.cells(i, (g[0], g[1], h))))\n        S.update(key=key, plans={}, failed=[], lastfull=-1000, lastretry=-1000,\n                 prev=[None] * n, frozen=0, seenT=-1, pcache={}, visits={}, rank={},\n                 bestprog=None, lastprog=T, nfull=0, gcells=gc,\n                 tie=[random.Random(99991 + 7919 * i).random() for i in range(n)])\n    S[\"lastT\"] = T\n    plans, pcache, visits = S[\"plans\"], S[\"pcache\"], S[\"visits\"]\n    gcells, tie, rank = S[\"gcells\"], S[\"tie\"], S[\"rank\"]\n\n    states = [step.state(i) for i in range(n)]\n    dists = [s[\"dist\"] for s in states]\n    areas = [view.agents[i][\"area\"] for i in range(n)]\n\n    # ---------- once per timestep: freeze / progress / visits ----------\n    if S[\"seenT\"] != T:\n        S[\"seenT\"] = T\n        prev = S[\"prev\"]\n        moved = False\n        for i in range(n):\n            if prev[i] is not None and prev[i] != cur[i]:\n                moved = True\n            prev[i] = cur[i]\n            if not states[i][\"at_goal\"]:\n                visits[(i, cur[i])] = visits.get((i, cur[i]), 0) + 1\n        if T > 0 and not moved and not all(s[\"at_goal\"] for s in states):\n            S[\"frozen\"] += 1\n            r = random.Random(T * 7919 + S[\"frozen\"] * 31 + 3)\n            for i in range(n):\n                tie[i] = r.random()\n        else:\n            S[\"frozen\"] = 0\n        prog = (sum(1 for s in states if s[\"at_goal\"]), -sum(d for d in dists if d < INF))\n        if S[\"bestprog\"] is None or prog > S[\"bestprog\"]:\n            S[\"bestprog\"] = prog\n            S[\"lastprog\"] = T\n    frozen = S[\"frozen\"]\n    stuck = T - S[\"lastprog\"] >= STAG\n\n    # ---------- priority ordering helpers ----------\n    def spath(i):\n        p = cur[i]\n        k = (i, p)\n        if k in pcache:\n            return pcache[k]\n        cells = set()\n        d = view.dist(i, p)\n        steps = 0\n        while 0 < d < INF and steps < 3000:\n            steps += 1\n            cells.update(tuple(c) for c in view.cells(i, p))\n            best, bd = None, d\n            for q in view.neighbours(i, p):\n                q = tuple(q)\n                if q == p or not view.fits(i, q):\n                    continue\n                dq = view.dist(i, q)\n                if dq < bd:\n                    bd, best = dq, q\n            if best is None:\n                break\n            p, d = best, bd\n        cells.update(tuple(c) for c in view.cells(i, p))\n        pcache[k] = cells\n        return cells\n\n    def topo(boost, ties):\n        # agent i before j if i's path crosses j's goal\n        pc = [spath(i) for i in range(n)]\n        succ = [[] for _ in range(n)]\n        indeg = [0] * n\n        for i in range(n):\n            for j in range(n):\n                if j != i and not gcells[j].isdisjoint(pc[i]):\n                    succ[i].append(j)\n                    indeg[j] += 1\n\n        def kf(i):\n            return (0 if i in boost else 1, -areas[i], -dists[i], ties[i], i)\n\n        heap = [(kf(i), i) for i in range(n) if indeg[i] == 0]\n        heapq.heapify(heap)\n        done = [False] * n\n        out = []\n        while len(out) < n:\n            if not heap:\n                c = min((i for i in range(n) if not done[i]), key=lambda i: (indeg[i], kf(i)))\n                indeg[c] = 0\n                heapq.heappush(heap, (kf(c), c))\n            _, i = heapq.heappop(heap)\n            if done[i]:\n                continue\n            done[i] = True\n            out.append(i)\n            for j in succ[i]:\n                if not done[j]:\n                    indeg[j] -= 1\n                    if indeg[j] == 0:\n                        heapq.heappush(heap, (kf(j), j))\n        return out\n\n    def at(i, t):\n        e = plans.get(i)\n        if e is None or t < e[0]:\n            return None\n        p = e[1]\n        return p[min(t - e[0], len(p) - 1)]\n\n    # ---------- space-time planning ----------\n    def plan_order(ordr, bigset):\n        table = tb.new_table()\n        new, failed = {}, []\n        base_cap = CAP_FULL if stuck else CAP\n        for i in ordr:\n            p = table.path(i, cur[i], CAP_BIG if i in bigset else base_cap)\n            if not p:\n                failed.append(i)\n                table.hold(i, cur[i], HOLD)\n                continue\n            p = [tuple(q) for q in p]\n            table.add_path(i, p)\n            new[i] = p\n        return new, failed\n\n    def full_replan(prev_failed):\n        S[\"nfull\"] += 1\n        rng = random.Random(T * 1000003 + 7 * n + 17 + frozen * 101 + S[\"nfull\"] * 13)\n        fs = set(prev_failed)\n        bigset = set(prev_failed) if stuck else set()\n        best = None\n        for a in range(ATT + (4 if stuck else 0)):\n            if a == 0:\n                ordr = topo(set(), tie)\n            elif a == 1:\n                ordr = topo(fs, tie)\n            elif stuck and a == 2:\n                kk = lambda i: (-areas[i], -dists[i], i)\n                ordr = sorted(fs, key=kk) + [i for i in sorted(range(n), key=kk) if i not in fs]\n            elif stuck and a % 2 == 0:\n                ordr = list(range(n))\n                rng.shuffle(ordr)\n                f2 = sorted(fs, key=lambda i: (-areas[i], rng.random()))\n                ordr = f2 + [i for i in ordr if i not in fs]\n            else:\n                rt = [rng.random() for _ in range(n)]\n                f2 = list(fs)\n                rng.shuffle(f2)\n                ordr = f2 + [i for i in topo(set(), rt) if i not in fs]\n            new, fl = plan_order(ordr, bigset)\n            score = (len(fl), sum(len(p) for p in new.values()))\n            if best is None or score < best[2]:\n                best = (new, fl, score, ordr)\n            if not fl:\n                break\n            fs |= set(fl)\n        return best\n\n    for i in list(plans):\n        if at(i, T) != cur[i]:\n            del plans[i]\n\n    prev_failed = [i for i in S[\"failed\"] if i not in plans]\n    unplanned = [i for i in range(n) if i not in plans]\n    if not rank:\n        rank.update({a: r for r, a in enumerate(topo(set(), tie))})\n\n    if unplanned:\n        pfs = set(prev_failed)\n        if T - S[\"lastretry\"] >= RETRY or frozen >= 1:\n            to_plan = list(unplanned)\n            S[\"lastretry\"] = T\n        else:\n            to_plan = [i for i in unplanned if i not in pfs]\n        failed = []\n        if to_plan:\n            table = tb.new_table()\n            for i, (s, p) in plans.items():\n                k = T - s\n                table.add_path(i, p[k:] if k < len(p) else [p[-1]])\n            tps = set(to_plan)\n            for i in unplanned:\n                if i not in tps:\n                    table.hold(i, cur[i], HOLD)\n                    failed.append(i)\n            to_plan.sort(key=lambda i: (rank.get(i, n), i))\n            for i in to_plan:\n                p = table.path(i, cur[i], CAP_BIG if (stuck and i in pfs) else CAP)\n                if p:\n                    p = [tuple(q) for q in p]\n                    table.add_path(i, p)\n                    plans[i] = (T, p)\n                else:\n                    failed.append(i)\n                    table.hold(i, cur[i], HOLD)\n        else:\n            failed = list(unplanned)\n        gap = GAP + 1 if stuck else GAP\n        if failed and (T - S[\"lastfull\"] >= gap or (frozen >= 2 and T - S[\"lastfull\"] >= 2)):\n            S[\"lastfull\"] = T\n            res = full_replan(failed)\n            if res is not None:\n                nf = len(res[1])\n                if nf < len(failed) or ((frozen >= 2 or stuck) and nf <= len(failed)):\n                    plans.clear()\n                    for i, p in res[0].items():\n                        plans[i] = (T, p)\n                    failed = list(res[1])\n                    rank.clear()\n                    rank.update({a: r for r, a in enumerate(res[3])})\n                    if stuck:\n                        r = random.Random(T * 4421 + 77 + S[\"nfull\"])\n                        for i in range(n):\n                            tie[i] = r.random()\n        S[\"failed\"] = failed\n    else:\n        S[\"failed\"] = []\n\n    # ---------- planned next poses and near-future occupancy ----------\n    pref = {}\n    for i in range(n):\n        if at(i, T) == cur[i]:\n            nx = at(i, T + 1)\n            if nx is not None:\n                pref[i] = nx\n\n    fut = {}\n    for i in pref:\n        for k in range(1, H + 1):\n            q = at(i, T + k)\n            if q is None:\n                break\n            for c in view.cells(i, q):\n                c = tuple(c)\n                if fut.get(c, k + 1) > k:\n                    fut[c] = k\n\n    # ---------- PIBT ----------\n    rng2 = random.Random(T * 7777 + 31)\n    vw = 1.0 if stuck else 0.5\n\n    def option_order(i, opts, depth):\n        idx = list(step.rank(i, opts))\n        want = pref.get(i)\n        if want is not None:\n            for k in range(len(opts)):\n                if tuple(opts[k][\"pose\"]) == want:\n                    return [k] + [j for j in idx if j != k]\n            return idx\n        pos = {k: r for r, k in enumerate(idx)}\n        sc = {}\n        for k in idx:\n            o = opts[k]\n            pz = tuple(o[\"pose\"])\n            hard = soft = 0\n            if fut:\n                for c in view.cells(i, pz):\n                    v = fut.get(tuple(c))\n                    if v is not None:\n                        if v == 1:\n                            hard += 1\n                        else:\n                            soft += H + 1 - v\n            d = o[\"dist\"]\n            s = float(d)\n            if d > 0:\n                s += vw * visits.get((i, pz), 0)\n            s += 0.3 * soft\n            s += (1.0 if depth > 0 else 0.2) * len(o[\"blocker_ids\"])\n            s += 0.01 * rng2.random()\n            sc[k] = (1 if hard else 0, s, pos[k])\n        return sorted(idx, key=lambda k: sc[k])\n\n    def push(i, depth):\n        if depth > 0 and (step.exhausted() or depth > 12):\n            return False\n        opts = step.options(i)\n        if not opts:\n            return False\n        for k in option_order(i, opts, depth):\n            o = opts[k]\n            if depth > 0 and o[\"wait\"]:\n                continue\n            ok, blockers = step.check(i, o[\"pose\"])\n            if not ok:\n                if depth == 0 and o[\"dist\"] < dists[i] and step.sweepers(i, o[\"pose\"]):\n                    m = step.mark()\n                    out = step.clear(i, o[\"pose\"])\n                    if out is not None and push_all(out, 0):\n                        return True\n                    step.undo(m)\n                continue\n            m = step.mark()\n            step.assign(i, o[\"pose\"])\n            if push_all(blockers, depth):\n                return True\n            step.undo(m)\n        return False\n\n    def push_all(agents, depth):\n        for j in agents:\n            if step.assigned(j) is None and not push(j, depth + 1):\n                return False\n        return True\n\n    for i in step.constrained():\n        if not push_all(step.blockers_of(i), 0):\n            return\n\n    rankpos = {a: r for r, a in enumerate(order)}\n    planned_seq = sorted((i for i in range(n) if i in pref),\n                         key=lambda i: (rank.get(i, n), rankpos.get(i, n)))\n    rest = sorted((i for i in order if i not in pref),\n                  key=lambda i: (1 if states[i][\"at_goal\"] else 0, -states[i][\"elapsed\"],\n                                 tie[i], rankpos[i]))\n    for i in planned_seq + rest:\n        if step.assigned(i) is None and not push(i, 0):\n            ok, blockers = step.check(i, step.pose(i))\n            if not ok or blockers:\n                return\n            step.assign(i, step.pose(i))\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-R-pibt-r1",
+    "key": "d3a0ff239f97096c",
+    "role": "top",
+    "final": false
+   }
+  },
+  "ref-pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "role": "ref"
+   }
+  }
+ },
+ "groups": [
+  {
+   "sets": [
+    "val-v1-R-pibt-r1-blocks-random-101",
+    "val-v1-R-pibt-r1-empty-random-101",
+    "val-v1-R-pibt-r1-maze-random-101",
+    "val-v1-R-pibt-r1-rooms-random-101",
+    "val-v1-R-pibt-r1-warehouse-random-101",
+    "val-v1-R-pibt-r1-warehouse-deep-random-101",
+    "val-v1-R-pibt-r1-warehouse-wide-random-101",
+    "val-v1-R-pibt-r1-blocks-flow@0.5-101",
+    "val-v1-R-pibt-r1-empty-flow@0.5-101",
+    "val-v1-R-pibt-r1-maze-flow@0.5-101",
+    "val-v1-R-pibt-r1-rooms-flow@0.5-101",
+    "val-v1-R-pibt-r1-warehouse-flow@0.5-101",
+    "val-v1-R-pibt-r1-warehouse-deep-flow@0.5-101",
+    "val-v1-R-pibt-r1-warehouse-wide-flow@0.5-101",
+    "val-v1-R-pibt-r1-blocks-swap@0.5-101",
+    "val-v1-R-pibt-r1-empty-swap@0.5-101",
+    "val-v1-R-pibt-r1-maze-swap@0.5-101",
+    "val-v1-R-pibt-r1-rooms-swap@0.5-101",
+    "val-v1-R-pibt-r1-warehouse-swap@0.5-101",
+    "val-v1-R-pibt-r1-warehouse-deep-swap@0.5-101",
+    "val-v1-R-pibt-r1-warehouse-wide-swap@0.5-101",
+    "val-v1-R-pibt-r1-blocks-random-102",
+    "val-v1-R-pibt-r1-empty-random-102",
+    "val-v1-R-pibt-r1-maze-random-102",
+    "val-v1-R-pibt-r1-rooms-random-102",
+    "val-v1-R-pibt-r1-warehouse-random-102",
+    "val-v1-R-pibt-r1-warehouse-deep-random-102",
+    "val-v1-R-pibt-r1-warehouse-wide-random-102",
+    "val-v1-R-pibt-r1-blocks-flow@0.5-102",
+    "val-v1-R-pibt-r1-empty-flow@0.5-102",
+    "val-v1-R-pibt-r1-maze-flow@0.5-102",
+    "val-v1-R-pibt-r1-rooms-flow@0.5-102",
+    "val-v1-R-pibt-r1-warehouse-flow@0.5-102",
+    "val-v1-R-pibt-r1-warehouse-deep-flow@0.5-102",
+    "val-v1-R-pibt-r1-warehouse-wide-flow@0.5-102",
+    "val-v1-R-pibt-r1-blocks-swap@0.5-102",
+    "val-v1-R-pibt-r1-empty-swap@0.5-102",
+    "val-v1-R-pibt-r1-maze-swap@0.5-102",
+    "val-v1-R-pibt-r1-rooms-swap@0.5-102",
+    "val-v1-R-pibt-r1-warehouse-swap@0.5-102",
+    "val-v1-R-pibt-r1-warehouse-deep-swap@0.5-102",
+    "val-v1-R-pibt-r1-warehouse-wide-swap@0.5-102",
+    "sanity-v1-R-pibt-r1-blocks-random-101",
+    "sanity-v1-R-pibt-r1-empty-random-101",
+    "sanity-v1-R-pibt-r1-maze-random-101",
+    "sanity-v1-R-pibt-r1-rooms-random-101",
+    "sanity-v1-R-pibt-r1-warehouse-random-101",
+    "sanity-v1-R-pibt-r1-warehouse-deep-random-101",
+    "sanity-v1-R-pibt-r1-warehouse-wide-random-101",
+    "sanity-v1-R-pibt-r1-blocks-flow@0.5-101",
+    "sanity-v1-R-pibt-r1-empty-flow@0.5-101",
+    "sanity-v1-R-pibt-r1-maze-flow@0.5-101"
+   ],
+   "candidates": [
+    "v1-R-pibt-r1:1b505e97",
+    "v1-R-pibt-r1:efd3a196",
+    "v1-R-pibt-r1:ee8b3a01",
+    "v1-R-pibt-r1:d2dc376e",
+    "v1-R-pibt-r1:3320b164",
+    "v1-R-pibt-r1:0d8000d6",
+    "v1-R-pibt-r1:428ff4e8",
+    "v1-R-pibt-r1:c20199bb",
+    "v1-R-pibt-r1:bb59ec9e",
+    "v1-R-pibt-r1:faf3e6ad",
+    "v1-R-pibt-r1:675f3d60",
+    "v1-R-pibt-r1:1ff6d028",
+    "v1-R-pibt-r1:c67aabbe",
+    "v1-R-pibt-r1:d3a0ff23",
+    "ref-pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "run": "v1-R-pibt-r1"
+  }
+ ],
+ "runs": {
+  "v1-R-pibt-r1": {
+   "family": "pibt",
+   "slot": "pibt.generator",
+   "params": {
+    "toolbox": true
+   },
+   "val_sets": [
+    "val-v1-R-pibt-r1-blocks-random-101",
+    "val-v1-R-pibt-r1-empty-random-101",
+    "val-v1-R-pibt-r1-maze-random-101",
+    "val-v1-R-pibt-r1-rooms-random-101",
+    "val-v1-R-pibt-r1-warehouse-random-101",
+    "val-v1-R-pibt-r1-warehouse-deep-random-101",
+    "val-v1-R-pibt-r1-warehouse-wide-random-101",
+    "val-v1-R-pibt-r1-blocks-flow@0.5-101",
+    "val-v1-R-pibt-r1-empty-flow@0.5-101",
+    "val-v1-R-pibt-r1-maze-flow@0.5-101",
+    "val-v1-R-pibt-r1-rooms-flow@0.5-101",
+    "val-v1-R-pibt-r1-warehouse-flow@0.5-101",
+    "val-v1-R-pibt-r1-warehouse-deep-flow@0.5-101",
+    "val-v1-R-pibt-r1-warehouse-wide-flow@0.5-101",
+    "val-v1-R-pibt-r1-blocks-swap@0.5-101",
+    "val-v1-R-pibt-r1-empty-swap@0.5-101",
+    "val-v1-R-pibt-r1-maze-swap@0.5-101",
+    "val-v1-R-pibt-r1-rooms-swap@0.5-101",
+    "val-v1-R-pibt-r1-warehouse-swap@0.5-101",
+    "val-v1-R-pibt-r1-warehouse-deep-swap@0.5-101",
+    "val-v1-R-pibt-r1-warehouse-wide-swap@0.5-101",
+    "val-v1-R-pibt-r1-blocks-random-102",
+    "val-v1-R-pibt-r1-empty-random-102",
+    "val-v1-R-pibt-r1-maze-random-102",
+    "val-v1-R-pibt-r1-rooms-random-102",
+    "val-v1-R-pibt-r1-warehouse-random-102",
+    "val-v1-R-pibt-r1-warehouse-deep-random-102",
+    "val-v1-R-pibt-r1-warehouse-wide-random-102",
+    "val-v1-R-pibt-r1-blocks-flow@0.5-102",
+    "val-v1-R-pibt-r1-empty-flow@0.5-102",
+    "val-v1-R-pibt-r1-maze-flow@0.5-102",
+    "val-v1-R-pibt-r1-rooms-flow@0.5-102",
+    "val-v1-R-pibt-r1-warehouse-flow@0.5-102",
+    "val-v1-R-pibt-r1-warehouse-deep-flow@0.5-102",
+    "val-v1-R-pibt-r1-warehouse-wide-flow@0.5-102",
+    "val-v1-R-pibt-r1-blocks-swap@0.5-102",
+    "val-v1-R-pibt-r1-empty-swap@0.5-102",
+    "val-v1-R-pibt-r1-maze-swap@0.5-102",
+    "val-v1-R-pibt-r1-rooms-swap@0.5-102",
+    "val-v1-R-pibt-r1-warehouse-swap@0.5-102",
+    "val-v1-R-pibt-r1-warehouse-deep-swap@0.5-102",
+    "val-v1-R-pibt-r1-warehouse-wide-swap@0.5-102"
+   ],
+   "test_sets": [
+    "sanity-v1-R-pibt-r1-blocks-random-101",
+    "sanity-v1-R-pibt-r1-empty-random-101",
+    "sanity-v1-R-pibt-r1-maze-random-101",
+    "sanity-v1-R-pibt-r1-rooms-random-101",
+    "sanity-v1-R-pibt-r1-warehouse-random-101",
+    "sanity-v1-R-pibt-r1-warehouse-deep-random-101",
+    "sanity-v1-R-pibt-r1-warehouse-wide-random-101",
+    "sanity-v1-R-pibt-r1-blocks-flow@0.5-101",
+    "sanity-v1-R-pibt-r1-empty-flow@0.5-101",
+    "sanity-v1-R-pibt-r1-maze-flow@0.5-101"
+   ],
+   "seed": "1b505e974f533068",
+   "final": "c67aabbe4b51f3fe",
+   "refs": [
+    "ref-pp_pibt"
+   ]
+  }
+ }
+}

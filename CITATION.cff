@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models"
+type: software
+license: MIT
+repository-code: "https://github.com/eyal-weiss/refit"
+authors:
+  - family-names: Weiss
+    given-names: Eyal
+  - family-names: Zhang
+    given-names: Yulun
+  - family-names: Huang
+    given-names: Philip
+  - family-names: Jiang
+    given-names: He
+  - family-names: Li
+    given-names: Jiaoyang
+preferred-citation:
+  type: article
+  title: "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models"
+  authors:
+    - family-names: Weiss
+      given-names: Eyal
+    - family-names: Zhang
+      given-names: Yulun
+    - family-names: Huang
+      given-names: Philip
+    - family-names: Jiang
+      given-names: He
+    - family-names: Li
+      given-names: Jiaoyang
+  year: 2026
+  journal: "arXiv preprint"

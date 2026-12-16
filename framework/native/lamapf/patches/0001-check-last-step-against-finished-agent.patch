@@ -1,0 +1,30 @@
+LA-CBS / LA-CBSH2-RTC: check the longer path's last step against an agent that already finished.
+
+detectAllConflictBetweenPaths and detectFirstConflictBetweenPaths scan the longer path's
+transitions t -> t+1 for t in [common_part, max(t1, t2) - 1), so the final transition is never
+checked against the agent parked at its goal. With exact rotation sweeps a final turn (to reach
+the goal heading) often sweeps into a neighbour at its goal, and the returned plan is invalid.
+Found by AdvEvolve's validator; to report upstream.
+
+diff --git a/algorithm/LA-MAPF/common.h b/algorithm/LA-MAPF/common.h
+index 2302400..93ebf70 100644
+--- a/algorithm/LA-MAPF/common.h
++++ b/algorithm/LA-MAPF/common.h
+@@ -1090,7 +1090,7 @@ namespace freeNav::LayeredMAPF::LA_MAPF {
+                 cfs.push_back(cf);
+             }
+         }
+-        for (int t = common_part; t < std::max(t1, t2) - 1; t++) {
++        for (int t = common_part; t < std::max(t1, t2); t++) {
+             if (isCollide(longer_agent, *all_nodes[longer_path[t]], *all_nodes[longer_path[t + 1]],
+                           shorter_agent, *all_nodes[shorter_path.back()])) {
+ 
+@@ -1219,7 +1219,7 @@ namespace freeNav::LayeredMAPF::LA_MAPF {
+                 return cf;
+             }
+         }
+-        for (int t = common_part; t < std::max(t1, t2) - 1; t++) {
++        for (int t = common_part; t < std::max(t1, t2); t++) {
+             if (isCollide(longer_agent, *all_nodes[longer_path[t]], *all_nodes[longer_path[t + 1]],
+                           shorter_agent, *all_nodes[shorter_path.back()])) {
+ 

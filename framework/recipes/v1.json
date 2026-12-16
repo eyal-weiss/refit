@@ -1,0 +1,93 @@
+{
+ "version": "v1",
+ "status": "frozen before the tests; git tag recipe-v1",
+ "plan": "docs/plan_table_v1.md",
+ "families": {
+  "pibt": "pibt.generator",
+  "lacam": "lacam.generator",
+  "pp_pibt": "pp_pibt.replan",
+  "lns": "lns.select_neighborhood"
+ },
+ "seed_program": "the slot's built-in component (the port)",
+ "designer": {
+  "llm": "claude-cli:claude-opus-5-5@high",
+  "children": 4,
+  "parallel_llm": 2,
+  "operators": "improve, combine, explore, simplify (default weights)",
+  "memory": true
+ },
+ "rounds": {
+  "min": 10,
+  "max": 20,
+  "patience": 3,
+  "rule": "D9: after 10 rounds, continue only while the champion's in-run held-out score rose within the last 3 rounds; at most 20"
+ },
+ "params": {
+  "toolbox": true
+ },
+ "metric": "soc3p",
+ "pool": {
+  "size": 60,
+  "fresh_per_round": 6,
+  "probe": 20,
+  "heldout": 30,
+  "random_pool_seed_base": 40000,
+  "map_types": "every training map type that has a target density, each at its own target density (balanced over types x structures)",
+  "structures": [
+   "random",
+   "flow@0.5",
+   "swap@0.5"
+  ]
+ },
+ "time_limit": {
+  "train": 60,
+  "select": 60,
+  "test": 120
+ },
+ "selection": {
+  "val_sets": 50,
+  "sanity_sets": 10,
+  "top": 2,
+  "refs": [
+   "pp_pibt"
+  ],
+  "rule": "scripts/select_final.py: most validation sets solved; among programs not significantly below (McNemar p >= 0.05), the lowest SoC; then runtime"
+ },
+ "test": {
+  "densities": "each map type's target density, and one grid step below and one above",
+  "per_combination": 15,
+  "map_types": "every map type with a target density, on test map seeds, including the held-out types",
+  "held_out_map_types": {
+   "model 1 and squares (S1, R)": [
+    "warehouse-tight",
+    "scatter"
+   ],
+   "model 2 (S2, S3, H)": [
+    "rooms",
+    "scatter"
+   ]
+  },
+  "structures": [
+   "random",
+   "flow@0.5",
+   "swap@0.5",
+   "stations@0.6"
+  ],
+  "baselines": [
+   "port",
+   "pp",
+   "pp_pibt-tuned",
+   "lacam-port"
+  ],
+  "pp_pibt_tuned": "per setting, docs/metrics_reports/pppibt_tuned_v1.json (tuned at the per-type targets; S3 keeps the defaults)"
+ },
+ "runs_per_cell": 3,
+ "workers_per_run": 16,
+ "rules": {
+  "target_density": "per (setting, map type): the largest density where the best baseline (PP, pp_pibt, LaCAM port) solves 30-85% of ALL task sets (60 s)",
+  "map_types_kept": "every map type that has a target density; types with none (e.g. maze) are left out and reported",
+  "structure_strength": "the narrowest band at which a structure is solvable (long budget) at least half as often as random tasks, in every setting (baselines only); result: flow@0.5, swap@0.5, stations@0.6 (docs/metrics_reports/structure_calibration_v1_long.md)",
+  "no_traction_ladder": "D9: soc3p partial credit; v1 + transfer; the extension rule; then report with a diagnosis",
+  "solvability": "a set is 'solvable' if any baseline solves it at the operating limit or, failing that, the strongest planners (tuned pp_pibt, PP, LaCAM time-only) solve it at 600 s; used for the structure-strength rule and the table's three groups (solved within the limit / only with the long budget / never)"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "S1": {
+  "destroy": "adaptive",
+  "max_expansions": 2000000,
+  "neighborhood_size": 8
+ },
+ "S2": {
+  "destroy": "adaptive",
+  "max_expansions": 2000000,
+  "neighborhood_size": 8
+ },
+ "S3": {
+  "destroy": "adaptive",
+  "max_expansions": 2000000,
+  "neighborhood_size": 8
+ },
+ "R": {
+  "destroy": "adaptive",
+  "max_expansions": 2000000,
+  "neighborhood_size": 4
+ },
+ "H": {
+  "destroy": "adaptive",
+  "max_expansions": 2000000,
+  "neighborhood_size": 8
+ }
+}

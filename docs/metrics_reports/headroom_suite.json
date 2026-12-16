@@ -1,0 +1,357 @@
+{
+ "R": {
+  "targets": {
+   "warehouse": 105,
+   "warehouse-deep": 90,
+   "warehouse-wide": 105,
+   "warehouse-tight": 24,
+   "rooms": 85,
+   "blocks": 115,
+   "scatter": 55,
+   "maze": 16,
+   "empty": 160
+  },
+  "test_levels": {
+   "warehouse": [
+    100,
+    105,
+    110
+   ],
+   "warehouse-deep": [
+    85,
+    90,
+    95
+   ],
+   "warehouse-wide": [
+    100,
+    105,
+    110
+   ],
+   "warehouse-tight": [
+    16,
+    24,
+    32
+   ],
+   "rooms": [
+    80,
+    85,
+    90
+   ],
+   "blocks": [
+    110,
+    115,
+    120
+   ],
+   "scatter": [
+    50,
+    55,
+    60
+   ],
+   "maze": [
+    8,
+    16,
+    24
+   ],
+   "empty": [
+    140,
+    160,
+    180
+   ]
+  },
+  "kept": [
+   "blocks",
+   "empty",
+   "maze",
+   "rooms",
+   "scatter",
+   "warehouse",
+   "warehouse-deep",
+   "warehouse-tight",
+   "warehouse-wide"
+  ],
+  "dropped": []
+ },
+ "S1": {
+  "targets": {
+   "warehouse": 115,
+   "warehouse-deep": 95,
+   "warehouse-wide": 130,
+   "warehouse-tight": 95,
+   "rooms": 110,
+   "blocks": 140,
+   "scatter": 90,
+   "maze": 12,
+   "empty": 180
+  },
+  "test_levels": {
+   "warehouse": [
+    110,
+    115,
+    120
+   ],
+   "warehouse-deep": [
+    90,
+    95,
+    100
+   ],
+   "warehouse-wide": [
+    125,
+    130,
+    135
+   ],
+   "warehouse-tight": [
+    90,
+    95,
+    100
+   ],
+   "rooms": [
+    105,
+    110,
+    115
+   ],
+   "blocks": [
+    120,
+    140,
+    145
+   ],
+   "scatter": [
+    85,
+    90,
+    95
+   ],
+   "maze": [
+    12,
+    12,
+    24
+   ],
+   "empty": [
+    160,
+    180,
+    200
+   ]
+  },
+  "kept": [
+   "blocks",
+   "empty",
+   "maze",
+   "rooms",
+   "scatter",
+   "warehouse",
+   "warehouse-deep",
+   "warehouse-tight",
+   "warehouse-wide"
+  ],
+  "dropped": []
+ },
+ "S2": {
+  "targets": {
+   "warehouse": 55,
+   "warehouse-deep": 40,
+   "warehouse-wide": 50,
+   "warehouse-tight": 36,
+   "rooms": 36,
+   "blocks": 55,
+   "scatter": 26,
+   "maze": 8,
+   "empty": 75
+  },
+  "test_levels": {
+   "warehouse": [
+    50,
+    55,
+    60
+   ],
+   "warehouse-deep": [
+    26,
+    40,
+    45
+   ],
+   "warehouse-wide": [
+    45,
+    50,
+    55
+   ],
+   "warehouse-tight": [
+    33,
+    36,
+    40
+   ],
+   "rooms": [
+    33,
+    36,
+    40
+   ],
+   "blocks": [
+    50,
+    55,
+    60
+   ],
+   "scatter": [
+    14,
+    26,
+    30
+   ],
+   "maze": [
+    6,
+    8,
+    11
+   ],
+   "empty": [
+    70,
+    75,
+    80
+   ]
+  },
+  "kept": [
+   "blocks",
+   "empty",
+   "maze",
+   "rooms",
+   "scatter",
+   "warehouse",
+   "warehouse-deep",
+   "warehouse-tight",
+   "warehouse-wide"
+  ],
+  "dropped": []
+ },
+ "S3": {
+  "targets": {
+   "warehouse": 23,
+   "warehouse-deep": 23,
+   "warehouse-wide": 30,
+   "warehouse-tight": 23,
+   "rooms": 26,
+   "blocks": 30,
+   "scatter": 17,
+   "maze": 4,
+   "empty": 36
+  },
+  "test_levels": {
+   "warehouse": [
+    20,
+    23,
+    26
+   ],
+   "warehouse-deep": [
+    20,
+    23,
+    26
+   ],
+   "warehouse-wide": [
+    26,
+    30,
+    33
+   ],
+   "warehouse-tight": [
+    20,
+    23,
+    26
+   ],
+   "rooms": [
+    14,
+    26,
+    30
+   ],
+   "blocks": [
+    26,
+    30,
+    33
+   ],
+   "scatter": [
+    14,
+    17,
+    20
+   ],
+   "maze": [
+    4,
+    4,
+    6
+   ],
+   "empty": [
+    33,
+    36,
+    40
+   ]
+  },
+  "kept": [
+   "blocks",
+   "empty",
+   "maze",
+   "rooms",
+   "scatter",
+   "warehouse",
+   "warehouse-deep",
+   "warehouse-tight",
+   "warehouse-wide"
+  ],
+  "dropped": []
+ },
+ "H": {
+  "targets": {
+   "warehouse": 45,
+   "warehouse-deep": 40,
+   "warehouse-wide": 50,
+   "warehouse-tight": 36,
+   "rooms": 30,
+   "blocks": 45,
+   "scatter": 26,
+   "empty": 70
+  },
+  "test_levels": {
+   "warehouse": [
+    40,
+    45,
+    50
+   ],
+   "warehouse-deep": [
+    26,
+    40,
+    45
+   ],
+   "warehouse-wide": [
+    45,
+    50,
+    55
+   ],
+   "warehouse-tight": [
+    33,
+    36,
+    40
+   ],
+   "rooms": [
+    26,
+    30,
+    33
+   ],
+   "blocks": [
+    40,
+    45,
+    50
+   ],
+   "scatter": [
+    14,
+    26,
+    30
+   ],
+   "empty": [
+    65,
+    70,
+    75
+   ]
+  },
+  "kept": [
+   "blocks",
+   "empty",
+   "rooms",
+   "scatter",
+   "warehouse",
+   "warehouse-deep",
+   "warehouse-tight",
+   "warehouse-wide"
+  ],
+  "dropped": [
+   "maze"
+  ]
+ }
+}

@@ -1,0 +1,13 @@
+# environments and caches
+framework/.venv/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+# run outputs
+framework/runs/
+# analysis outputs (framework/scripts/analysis/)
+docs/analysis_v1/
+docs/figures/
+# third-party solvers, fetched by the build scripts
+external/
+framework/native/*/build/

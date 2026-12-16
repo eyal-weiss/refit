@@ -1,0 +1,6009 @@
+{
+ "name": "pertype-sweep-1b",
+ "code_hash": "dc0c464518",
+ "kind": "pertype-sweep",
+ "sets": {
+  "pt-S2-warehouse-45-0": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "13x2x2,6x3x2,26x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160000,
+   "tag": "pt-S2-warehouse-45-0",
+   "setting": "S2",
+   "agents": 45,
+   "map_type": "warehouse"
+  },
+  "pt-S2-warehouse-45-1": {
+   "layout": "data/layouts/suite/warehouse_2.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "13x2x2,6x3x2,26x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160001,
+   "tag": "pt-S2-warehouse-45-1",
+   "setting": "S2",
+   "agents": 45,
+   "map_type": "warehouse"
+  },
+  "pt-S2-warehouse-45-2": {
+   "layout": "data/layouts/suite/warehouse_3.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "13x2x2,6x3x2,26x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160002,
+   "tag": "pt-S2-warehouse-45-2",
+   "setting": "S2",
+   "agents": 45,
+   "map_type": "warehouse"
+  },
+  "pt-S2-warehouse-45-3": {
+   "layout": "data/layouts/suite/warehouse_4.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "13x2x2,6x3x2,26x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160003,
+   "tag": "pt-S2-warehouse-45-3",
+   "setting": "S2",
+   "agents": 45,
+   "map_type": "warehouse"
+  },
+  "pt-S2-warehouse-50-0": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "14x2x2,7x3x2,29x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160004,
+   "tag": "pt-S2-warehouse-50-0",
+   "setting": "S2",
+   "agents": 50,
+   "map_type": "warehouse"
+  },
+  "pt-S2-warehouse-50-1": {
+   "layout": "data/layouts/suite/warehouse_2.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "14x2x2,7x3x2,29x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160005,
+   "tag": "pt-S2-warehouse-50-1",
+   "setting": "S2",
+   "agents": 50,
+   "map_type": "warehouse"
+  },
+  "pt-S2-warehouse-50-2": {
+   "layout": "data/layouts/suite/warehouse_3.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "14x2x2,7x3x2,29x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160006,
+   "tag": "pt-S2-warehouse-50-2",
+   "setting": "S2",
+   "agents": 50,
+   "map_type": "warehouse"
+  },
+  "pt-S2-warehouse-50-3": {
+   "layout": "data/layouts/suite/warehouse_4.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "14x2x2,7x3x2,29x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160007,
+   "tag": "pt-S2-warehouse-50-3",
+   "setting": "S2",
+   "agents": 50,
+   "map_type": "warehouse"
+  },
+  "pt-S2-warehouse-55-0": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160008,
+   "tag": "pt-S2-warehouse-55-0",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "warehouse"
+  },
+  "pt-S2-warehouse-55-1": {
+   "layout": "data/layouts/suite/warehouse_2.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160009,
+   "tag": "pt-S2-warehouse-55-1",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "warehouse"
+  },
+  "pt-S2-warehouse-55-2": {
+   "layout": "data/layouts/suite/warehouse_3.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160010,
+   "tag": "pt-S2-warehouse-55-2",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "warehouse"
+  },
+  "pt-S2-warehouse-55-3": {
+   "layout": "data/layouts/suite/warehouse_4.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160011,
+   "tag": "pt-S2-warehouse-55-3",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "warehouse"
+  },
+  "pt-S2-warehouse-deep-45-0": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "13x2x2,6x3x2,26x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160012,
+   "tag": "pt-S2-warehouse-deep-45-0",
+   "setting": "S2",
+   "agents": 45,
+   "map_type": "warehouse-deep"
+  },
+  "pt-S2-warehouse-deep-45-1": {
+   "layout": "data/layouts/suite/warehouse-deep_2.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "13x2x2,6x3x2,26x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160013,
+   "tag": "pt-S2-warehouse-deep-45-1",
+   "setting": "S2",
+   "agents": 45,
+   "map_type": "warehouse-deep"
+  },
+  "pt-S2-warehouse-deep-45-2": {
+   "layout": "data/layouts/suite/warehouse-deep_3.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "13x2x2,6x3x2,26x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160014,
+   "tag": "pt-S2-warehouse-deep-45-2",
+   "setting": "S2",
+   "agents": 45,
+   "map_type": "warehouse-deep"
+  },
+  "pt-S2-warehouse-deep-45-3": {
+   "layout": "data/layouts/suite/warehouse-deep_4.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "13x2x2,6x3x2,26x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160015,
+   "tag": "pt-S2-warehouse-deep-45-3",
+   "setting": "S2",
+   "agents": 45,
+   "map_type": "warehouse-deep"
+  },
+  "pt-S2-warehouse-deep-50-0": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "14x2x2,7x3x2,29x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160016,
+   "tag": "pt-S2-warehouse-deep-50-0",
+   "setting": "S2",
+   "agents": 50,
+   "map_type": "warehouse-deep"
+  },
+  "pt-S2-warehouse-deep-50-1": {
+   "layout": "data/layouts/suite/warehouse-deep_2.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "14x2x2,7x3x2,29x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160017,
+   "tag": "pt-S2-warehouse-deep-50-1",
+   "setting": "S2",
+   "agents": 50,
+   "map_type": "warehouse-deep"
+  },
+  "pt-S2-warehouse-deep-50-2": {
+   "layout": "data/layouts/suite/warehouse-deep_3.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "14x2x2,7x3x2,29x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160018,
+   "tag": "pt-S2-warehouse-deep-50-2",
+   "setting": "S2",
+   "agents": 50,
+   "map_type": "warehouse-deep"
+  },
+  "pt-S2-warehouse-deep-50-3": {
+   "layout": "data/layouts/suite/warehouse-deep_4.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "14x2x2,7x3x2,29x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160019,
+   "tag": "pt-S2-warehouse-deep-50-3",
+   "setting": "S2",
+   "agents": 50,
+   "map_type": "warehouse-deep"
+  },
+  "pt-S2-warehouse-deep-55-0": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160020,
+   "tag": "pt-S2-warehouse-deep-55-0",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "warehouse-deep"
+  },
+  "pt-S2-warehouse-deep-55-1": {
+   "layout": "data/layouts/suite/warehouse-deep_2.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160021,
+   "tag": "pt-S2-warehouse-deep-55-1",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "warehouse-deep"
+  },
+  "pt-S2-warehouse-deep-55-2": {
+   "layout": "data/layouts/suite/warehouse-deep_3.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160022,
+   "tag": "pt-S2-warehouse-deep-55-2",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "warehouse-deep"
+  },
+  "pt-S2-warehouse-deep-55-3": {
+   "layout": "data/layouts/suite/warehouse-deep_4.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160023,
+   "tag": "pt-S2-warehouse-deep-55-3",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "warehouse-deep"
+  },
+  "pt-S2-warehouse-wide-45-0": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "13x2x2,6x3x2,26x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160024,
+   "tag": "pt-S2-warehouse-wide-45-0",
+   "setting": "S2",
+   "agents": 45,
+   "map_type": "warehouse-wide"
+  },
+  "pt-S2-warehouse-wide-45-1": {
+   "layout": "data/layouts/suite/warehouse-wide_2.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "13x2x2,6x3x2,26x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160025,
+   "tag": "pt-S2-warehouse-wide-45-1",
+   "setting": "S2",
+   "agents": 45,
+   "map_type": "warehouse-wide"
+  },
+  "pt-S2-warehouse-wide-45-2": {
+   "layout": "data/layouts/suite/warehouse-wide_3.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "13x2x2,6x3x2,26x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160026,
+   "tag": "pt-S2-warehouse-wide-45-2",
+   "setting": "S2",
+   "agents": 45,
+   "map_type": "warehouse-wide"
+  },
+  "pt-S2-warehouse-wide-45-3": {
+   "layout": "data/layouts/suite/warehouse-wide_4.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "13x2x2,6x3x2,26x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160027,
+   "tag": "pt-S2-warehouse-wide-45-3",
+   "setting": "S2",
+   "agents": 45,
+   "map_type": "warehouse-wide"
+  },
+  "pt-S2-warehouse-wide-50-0": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "14x2x2,7x3x2,29x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160028,
+   "tag": "pt-S2-warehouse-wide-50-0",
+   "setting": "S2",
+   "agents": 50,
+   "map_type": "warehouse-wide"
+  },
+  "pt-S2-warehouse-wide-50-1": {
+   "layout": "data/layouts/suite/warehouse-wide_2.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "14x2x2,7x3x2,29x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160029,
+   "tag": "pt-S2-warehouse-wide-50-1",
+   "setting": "S2",
+   "agents": 50,
+   "map_type": "warehouse-wide"
+  },
+  "pt-S2-warehouse-wide-50-2": {
+   "layout": "data/layouts/suite/warehouse-wide_3.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "14x2x2,7x3x2,29x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160030,
+   "tag": "pt-S2-warehouse-wide-50-2",
+   "setting": "S2",
+   "agents": 50,
+   "map_type": "warehouse-wide"
+  },
+  "pt-S2-warehouse-wide-50-3": {
+   "layout": "data/layouts/suite/warehouse-wide_4.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "14x2x2,7x3x2,29x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160031,
+   "tag": "pt-S2-warehouse-wide-50-3",
+   "setting": "S2",
+   "agents": 50,
+   "map_type": "warehouse-wide"
+  },
+  "pt-S2-warehouse-wide-55-0": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160032,
+   "tag": "pt-S2-warehouse-wide-55-0",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "warehouse-wide"
+  },
+  "pt-S2-warehouse-wide-55-1": {
+   "layout": "data/layouts/suite/warehouse-wide_2.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160033,
+   "tag": "pt-S2-warehouse-wide-55-1",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "warehouse-wide"
+  },
+  "pt-S2-warehouse-wide-55-2": {
+   "layout": "data/layouts/suite/warehouse-wide_3.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160034,
+   "tag": "pt-S2-warehouse-wide-55-2",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "warehouse-wide"
+  },
+  "pt-S2-warehouse-wide-55-3": {
+   "layout": "data/layouts/suite/warehouse-wide_4.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160035,
+   "tag": "pt-S2-warehouse-wide-55-3",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "warehouse-wide"
+  },
+  "pt-S2-warehouse-tight-30-0": {
+   "layout": "data/layouts/suite/warehouse-tight_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160036,
+   "tag": "pt-S2-warehouse-tight-30-0",
+   "setting": "S2",
+   "agents": 30,
+   "map_type": "warehouse-tight"
+  },
+  "pt-S2-warehouse-tight-30-1": {
+   "layout": "data/layouts/suite/warehouse-tight_2.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160037,
+   "tag": "pt-S2-warehouse-tight-30-1",
+   "setting": "S2",
+   "agents": 30,
+   "map_type": "warehouse-tight"
+  },
+  "pt-S2-warehouse-tight-30-2": {
+   "layout": "data/layouts/suite/warehouse-tight_3.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160038,
+   "tag": "pt-S2-warehouse-tight-30-2",
+   "setting": "S2",
+   "agents": 30,
+   "map_type": "warehouse-tight"
+  },
+  "pt-S2-warehouse-tight-30-3": {
+   "layout": "data/layouts/suite/warehouse-tight_4.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160039,
+   "tag": "pt-S2-warehouse-tight-30-3",
+   "setting": "S2",
+   "agents": 30,
+   "map_type": "warehouse-tight"
+  },
+  "pt-S2-warehouse-tight-33-0": {
+   "layout": "data/layouts/suite/warehouse-tight_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "9x2x2,5x3x2,19x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160040,
+   "tag": "pt-S2-warehouse-tight-33-0",
+   "setting": "S2",
+   "agents": 33,
+   "map_type": "warehouse-tight"
+  },
+  "pt-S2-warehouse-tight-33-1": {
+   "layout": "data/layouts/suite/warehouse-tight_2.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "9x2x2,5x3x2,19x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160041,
+   "tag": "pt-S2-warehouse-tight-33-1",
+   "setting": "S2",
+   "agents": 33,
+   "map_type": "warehouse-tight"
+  },
+  "pt-S2-warehouse-tight-33-2": {
+   "layout": "data/layouts/suite/warehouse-tight_3.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "9x2x2,5x3x2,19x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160042,
+   "tag": "pt-S2-warehouse-tight-33-2",
+   "setting": "S2",
+   "agents": 33,
+   "map_type": "warehouse-tight"
+  },
+  "pt-S2-warehouse-tight-33-3": {
+   "layout": "data/layouts/suite/warehouse-tight_4.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "9x2x2,5x3x2,19x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160043,
+   "tag": "pt-S2-warehouse-tight-33-3",
+   "setting": "S2",
+   "agents": 33,
+   "map_type": "warehouse-tight"
+  },
+  "pt-S2-warehouse-tight-36-0": {
+   "layout": "data/layouts/suite/warehouse-tight_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160044,
+   "tag": "pt-S2-warehouse-tight-36-0",
+   "setting": "S2",
+   "agents": 36,
+   "map_type": "warehouse-tight"
+  },
+  "pt-S2-warehouse-tight-36-1": {
+   "layout": "data/layouts/suite/warehouse-tight_2.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160045,
+   "tag": "pt-S2-warehouse-tight-36-1",
+   "setting": "S2",
+   "agents": 36,
+   "map_type": "warehouse-tight"
+  },
+  "pt-S2-warehouse-tight-36-2": {
+   "layout": "data/layouts/suite/warehouse-tight_3.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160046,
+   "tag": "pt-S2-warehouse-tight-36-2",
+   "setting": "S2",
+   "agents": 36,
+   "map_type": "warehouse-tight"
+  },
+  "pt-S2-warehouse-tight-36-3": {
+   "layout": "data/layouts/suite/warehouse-tight_4.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160047,
+   "tag": "pt-S2-warehouse-tight-36-3",
+   "setting": "S2",
+   "agents": 36,
+   "map_type": "warehouse-tight"
+  },
+  "pt-S2-rooms-30-0": {
+   "layout": "data/layouts/suite/rooms_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 8,
+   "rng_seed": 160048,
+   "tag": "pt-S2-rooms-30-0",
+   "setting": "S2",
+   "agents": 30,
+   "map_type": "rooms"
+  },
+  "pt-S2-rooms-30-1": {
+   "layout": "data/layouts/suite/rooms_102.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 8,
+   "rng_seed": 160049,
+   "tag": "pt-S2-rooms-30-1",
+   "setting": "S2",
+   "agents": 30,
+   "map_type": "rooms"
+  },
+  "pt-S2-rooms-33-0": {
+   "layout": "data/layouts/suite/rooms_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "9x2x2,5x3x2,19x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 8,
+   "rng_seed": 160050,
+   "tag": "pt-S2-rooms-33-0",
+   "setting": "S2",
+   "agents": 33,
+   "map_type": "rooms"
+  },
+  "pt-S2-rooms-33-1": {
+   "layout": "data/layouts/suite/rooms_102.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "9x2x2,5x3x2,19x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 8,
+   "rng_seed": 160051,
+   "tag": "pt-S2-rooms-33-1",
+   "setting": "S2",
+   "agents": 33,
+   "map_type": "rooms"
+  },
+  "pt-S2-rooms-36-0": {
+   "layout": "data/layouts/suite/rooms_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 8,
+   "rng_seed": 160052,
+   "tag": "pt-S2-rooms-36-0",
+   "setting": "S2",
+   "agents": 36,
+   "map_type": "rooms"
+  },
+  "pt-S2-rooms-36-1": {
+   "layout": "data/layouts/suite/rooms_102.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 8,
+   "rng_seed": 160053,
+   "tag": "pt-S2-rooms-36-1",
+   "setting": "S2",
+   "agents": 36,
+   "map_type": "rooms"
+  },
+  "pt-S2-blocks-45-0": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "13x2x2,6x3x2,26x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160054,
+   "tag": "pt-S2-blocks-45-0",
+   "setting": "S2",
+   "agents": 45,
+   "map_type": "blocks"
+  },
+  "pt-S2-blocks-45-1": {
+   "layout": "data/layouts/suite/blocks_2.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "13x2x2,6x3x2,26x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160055,
+   "tag": "pt-S2-blocks-45-1",
+   "setting": "S2",
+   "agents": 45,
+   "map_type": "blocks"
+  },
+  "pt-S2-blocks-45-2": {
+   "layout": "data/layouts/suite/blocks_3.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "13x2x2,6x3x2,26x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160056,
+   "tag": "pt-S2-blocks-45-2",
+   "setting": "S2",
+   "agents": 45,
+   "map_type": "blocks"
+  },
+  "pt-S2-blocks-45-3": {
+   "layout": "data/layouts/suite/blocks_4.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "13x2x2,6x3x2,26x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160057,
+   "tag": "pt-S2-blocks-45-3",
+   "setting": "S2",
+   "agents": 45,
+   "map_type": "blocks"
+  },
+  "pt-S2-blocks-50-0": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "14x2x2,7x3x2,29x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160058,
+   "tag": "pt-S2-blocks-50-0",
+   "setting": "S2",
+   "agents": 50,
+   "map_type": "blocks"
+  },
+  "pt-S2-blocks-50-1": {
+   "layout": "data/layouts/suite/blocks_2.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "14x2x2,7x3x2,29x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160059,
+   "tag": "pt-S2-blocks-50-1",
+   "setting": "S2",
+   "agents": 50,
+   "map_type": "blocks"
+  },
+  "pt-S2-blocks-50-2": {
+   "layout": "data/layouts/suite/blocks_3.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "14x2x2,7x3x2,29x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160060,
+   "tag": "pt-S2-blocks-50-2",
+   "setting": "S2",
+   "agents": 50,
+   "map_type": "blocks"
+  },
+  "pt-S2-blocks-50-3": {
+   "layout": "data/layouts/suite/blocks_4.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "14x2x2,7x3x2,29x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160061,
+   "tag": "pt-S2-blocks-50-3",
+   "setting": "S2",
+   "agents": 50,
+   "map_type": "blocks"
+  },
+  "pt-S2-blocks-55-0": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160062,
+   "tag": "pt-S2-blocks-55-0",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "blocks"
+  },
+  "pt-S2-blocks-55-1": {
+   "layout": "data/layouts/suite/blocks_2.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160063,
+   "tag": "pt-S2-blocks-55-1",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "blocks"
+  },
+  "pt-S2-blocks-55-2": {
+   "layout": "data/layouts/suite/blocks_3.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160064,
+   "tag": "pt-S2-blocks-55-2",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "blocks"
+  },
+  "pt-S2-blocks-55-3": {
+   "layout": "data/layouts/suite/blocks_4.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160065,
+   "tag": "pt-S2-blocks-55-3",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "blocks"
+  },
+  "pt-S2-scatter-30-0": {
+   "layout": "data/layouts/suite/scatter_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 8,
+   "rng_seed": 160066,
+   "tag": "pt-S2-scatter-30-0",
+   "setting": "S2",
+   "agents": 30,
+   "map_type": "scatter"
+  },
+  "pt-S2-scatter-30-1": {
+   "layout": "data/layouts/suite/scatter_102.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 8,
+   "rng_seed": 160067,
+   "tag": "pt-S2-scatter-30-1",
+   "setting": "S2",
+   "agents": 30,
+   "map_type": "scatter"
+  },
+  "pt-S2-scatter-33-0": {
+   "layout": "data/layouts/suite/scatter_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "9x2x2,5x3x2,19x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 8,
+   "rng_seed": 160068,
+   "tag": "pt-S2-scatter-33-0",
+   "setting": "S2",
+   "agents": 33,
+   "map_type": "scatter"
+  },
+  "pt-S2-scatter-33-1": {
+   "layout": "data/layouts/suite/scatter_102.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "9x2x2,5x3x2,19x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 8,
+   "rng_seed": 160069,
+   "tag": "pt-S2-scatter-33-1",
+   "setting": "S2",
+   "agents": 33,
+   "map_type": "scatter"
+  },
+  "pt-S2-scatter-36-0": {
+   "layout": "data/layouts/suite/scatter_101.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 8,
+   "rng_seed": 160070,
+   "tag": "pt-S2-scatter-36-0",
+   "setting": "S2",
+   "agents": 36,
+   "map_type": "scatter"
+  },
+  "pt-S2-scatter-36-1": {
+   "layout": "data/layouts/suite/scatter_102.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 8,
+   "rng_seed": 160071,
+   "tag": "pt-S2-scatter-36-1",
+   "setting": "S2",
+   "agents": 36,
+   "map_type": "scatter"
+  },
+  "pt-S2-maze-4-0": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160072,
+   "tag": "pt-S2-maze-4-0",
+   "setting": "S2",
+   "agents": 4,
+   "map_type": "maze"
+  },
+  "pt-S2-maze-4-1": {
+   "layout": "data/layouts/suite/maze_2.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160073,
+   "tag": "pt-S2-maze-4-1",
+   "setting": "S2",
+   "agents": 4,
+   "map_type": "maze"
+  },
+  "pt-S2-maze-4-2": {
+   "layout": "data/layouts/suite/maze_3.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160074,
+   "tag": "pt-S2-maze-4-2",
+   "setting": "S2",
+   "agents": 4,
+   "map_type": "maze"
+  },
+  "pt-S2-maze-4-3": {
+   "layout": "data/layouts/suite/maze_4.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160075,
+   "tag": "pt-S2-maze-4-3",
+   "setting": "S2",
+   "agents": 4,
+   "map_type": "maze"
+  },
+  "pt-S2-maze-6-0": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "2x2x2,1x3x2,3x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160076,
+   "tag": "pt-S2-maze-6-0",
+   "setting": "S2",
+   "agents": 6,
+   "map_type": "maze"
+  },
+  "pt-S2-maze-6-1": {
+   "layout": "data/layouts/suite/maze_2.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "2x2x2,1x3x2,3x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160077,
+   "tag": "pt-S2-maze-6-1",
+   "setting": "S2",
+   "agents": 6,
+   "map_type": "maze"
+  },
+  "pt-S2-maze-6-2": {
+   "layout": "data/layouts/suite/maze_3.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "2x2x2,1x3x2,3x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160078,
+   "tag": "pt-S2-maze-6-2",
+   "setting": "S2",
+   "agents": 6,
+   "map_type": "maze"
+  },
+  "pt-S2-maze-6-3": {
+   "layout": "data/layouts/suite/maze_4.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "2x2x2,1x3x2,3x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160079,
+   "tag": "pt-S2-maze-6-3",
+   "setting": "S2",
+   "agents": 6,
+   "map_type": "maze"
+  },
+  "pt-S2-maze-8-0": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "2x2x2,1x3x2,5x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160080,
+   "tag": "pt-S2-maze-8-0",
+   "setting": "S2",
+   "agents": 8,
+   "map_type": "maze"
+  },
+  "pt-S2-maze-8-1": {
+   "layout": "data/layouts/suite/maze_2.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "2x2x2,1x3x2,5x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160081,
+   "tag": "pt-S2-maze-8-1",
+   "setting": "S2",
+   "agents": 8,
+   "map_type": "maze"
+  },
+  "pt-S2-maze-8-2": {
+   "layout": "data/layouts/suite/maze_3.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "2x2x2,1x3x2,5x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160082,
+   "tag": "pt-S2-maze-8-2",
+   "setting": "S2",
+   "agents": 8,
+   "map_type": "maze"
+  },
+  "pt-S2-maze-8-3": {
+   "layout": "data/layouts/suite/maze_4.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "2x2x2,1x3x2,5x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160083,
+   "tag": "pt-S2-maze-8-3",
+   "setting": "S2",
+   "agents": 8,
+   "map_type": "maze"
+  },
+  "pt-S2-maze-11-0": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "3x2x2,2x3x2,6x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160084,
+   "tag": "pt-S2-maze-11-0",
+   "setting": "S2",
+   "agents": 11,
+   "map_type": "maze"
+  },
+  "pt-S2-maze-11-1": {
+   "layout": "data/layouts/suite/maze_2.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "3x2x2,2x3x2,6x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160085,
+   "tag": "pt-S2-maze-11-1",
+   "setting": "S2",
+   "agents": 11,
+   "map_type": "maze"
+  },
+  "pt-S2-maze-11-2": {
+   "layout": "data/layouts/suite/maze_3.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "3x2x2,2x3x2,6x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160086,
+   "tag": "pt-S2-maze-11-2",
+   "setting": "S2",
+   "agents": 11,
+   "map_type": "maze"
+  },
+  "pt-S2-maze-11-3": {
+   "layout": "data/layouts/suite/maze_4.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "3x2x2,2x3x2,6x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160087,
+   "tag": "pt-S2-maze-11-3",
+   "setting": "S2",
+   "agents": 11,
+   "map_type": "maze"
+  },
+  "pt-S2-empty-65-0": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "19x2x2,9x3x2,37x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160088,
+   "tag": "pt-S2-empty-65-0",
+   "setting": "S2",
+   "agents": 65,
+   "map_type": "empty"
+  },
+  "pt-S2-empty-65-1": {
+   "layout": "data/layouts/suite/empty_2.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "19x2x2,9x3x2,37x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160089,
+   "tag": "pt-S2-empty-65-1",
+   "setting": "S2",
+   "agents": 65,
+   "map_type": "empty"
+  },
+  "pt-S2-empty-65-2": {
+   "layout": "data/layouts/suite/empty_3.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "19x2x2,9x3x2,37x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160090,
+   "tag": "pt-S2-empty-65-2",
+   "setting": "S2",
+   "agents": 65,
+   "map_type": "empty"
+  },
+  "pt-S2-empty-65-3": {
+   "layout": "data/layouts/suite/empty_4.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "19x2x2,9x3x2,37x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160091,
+   "tag": "pt-S2-empty-65-3",
+   "setting": "S2",
+   "agents": 65,
+   "map_type": "empty"
+  },
+  "pt-S2-empty-70-0": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "20x2x2,10x3x2,40x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160092,
+   "tag": "pt-S2-empty-70-0",
+   "setting": "S2",
+   "agents": 70,
+   "map_type": "empty"
+  },
+  "pt-S2-empty-70-1": {
+   "layout": "data/layouts/suite/empty_2.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "20x2x2,10x3x2,40x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160093,
+   "tag": "pt-S2-empty-70-1",
+   "setting": "S2",
+   "agents": 70,
+   "map_type": "empty"
+  },
+  "pt-S2-empty-70-2": {
+   "layout": "data/layouts/suite/empty_3.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "20x2x2,10x3x2,40x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160094,
+   "tag": "pt-S2-empty-70-2",
+   "setting": "S2",
+   "agents": 70,
+   "map_type": "empty"
+  },
+  "pt-S2-empty-70-3": {
+   "layout": "data/layouts/suite/empty_4.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "20x2x2,10x3x2,40x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160095,
+   "tag": "pt-S2-empty-70-3",
+   "setting": "S2",
+   "agents": 70,
+   "map_type": "empty"
+  },
+  "pt-S2-empty-75-0": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "21x2x2,11x3x2,43x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160096,
+   "tag": "pt-S2-empty-75-0",
+   "setting": "S2",
+   "agents": 75,
+   "map_type": "empty"
+  },
+  "pt-S2-empty-75-1": {
+   "layout": "data/layouts/suite/empty_2.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "21x2x2,11x3x2,43x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160097,
+   "tag": "pt-S2-empty-75-1",
+   "setting": "S2",
+   "agents": 75,
+   "map_type": "empty"
+  },
+  "pt-S2-empty-75-2": {
+   "layout": "data/layouts/suite/empty_3.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "21x2x2,11x3x2,43x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160098,
+   "tag": "pt-S2-empty-75-2",
+   "setting": "S2",
+   "agents": 75,
+   "map_type": "empty"
+  },
+  "pt-S2-empty-75-3": {
+   "layout": "data/layouts/suite/empty_4.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "21x2x2,11x3x2,43x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160099,
+   "tag": "pt-S2-empty-75-3",
+   "setting": "S2",
+   "agents": 75,
+   "map_type": "empty"
+  },
+  "pt-S3-warehouse-17-0": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "forward_rotate",
+   "fleet": "5x2x2,2x3x2,10x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160100,
+   "tag": "pt-S3-warehouse-17-0",
+   "setting": "S3",
+   "agents": 17,
+   "map_type": "warehouse"
+  },
+  "pt-S3-warehouse-17-1": {
+   "layout": "data/layouts/suite/warehouse_2.json",
+   "motion": "forward_rotate",
+   "fleet": "5x2x2,2x3x2,10x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160101,
+   "tag": "pt-S3-warehouse-17-1",
+   "setting": "S3",
+   "agents": 17,
+   "map_type": "warehouse"
+  },
+  "pt-S3-warehouse-17-2": {
+   "layout": "data/layouts/suite/warehouse_3.json",
+   "motion": "forward_rotate",
+   "fleet": "5x2x2,2x3x2,10x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160102,
+   "tag": "pt-S3-warehouse-17-2",
+   "setting": "S3",
+   "agents": 17,
+   "map_type": "warehouse"
+  },
+  "pt-S3-warehouse-17-3": {
+   "layout": "data/layouts/suite/warehouse_4.json",
+   "motion": "forward_rotate",
+   "fleet": "5x2x2,2x3x2,10x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160103,
+   "tag": "pt-S3-warehouse-17-3",
+   "setting": "S3",
+   "agents": 17,
+   "map_type": "warehouse"
+  },
+  "pt-S3-warehouse-20-0": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "forward_rotate",
+   "fleet": "6x2x2,3x3x2,11x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160104,
+   "tag": "pt-S3-warehouse-20-0",
+   "setting": "S3",
+   "agents": 20,
+   "map_type": "warehouse"
+  },
+  "pt-S3-warehouse-20-1": {
+   "layout": "data/layouts/suite/warehouse_2.json",
+   "motion": "forward_rotate",
+   "fleet": "6x2x2,3x3x2,11x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160105,
+   "tag": "pt-S3-warehouse-20-1",
+   "setting": "S3",
+   "agents": 20,
+   "map_type": "warehouse"
+  },
+  "pt-S3-warehouse-20-2": {
+   "layout": "data/layouts/suite/warehouse_3.json",
+   "motion": "forward_rotate",
+   "fleet": "6x2x2,3x3x2,11x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160106,
+   "tag": "pt-S3-warehouse-20-2",
+   "setting": "S3",
+   "agents": 20,
+   "map_type": "warehouse"
+  },
+  "pt-S3-warehouse-20-3": {
+   "layout": "data/layouts/suite/warehouse_4.json",
+   "motion": "forward_rotate",
+   "fleet": "6x2x2,3x3x2,11x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160107,
+   "tag": "pt-S3-warehouse-20-3",
+   "setting": "S3",
+   "agents": 20,
+   "map_type": "warehouse"
+  },
+  "pt-S3-warehouse-23-0": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160108,
+   "tag": "pt-S3-warehouse-23-0",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse"
+  },
+  "pt-S3-warehouse-23-1": {
+   "layout": "data/layouts/suite/warehouse_2.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160109,
+   "tag": "pt-S3-warehouse-23-1",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse"
+  },
+  "pt-S3-warehouse-23-2": {
+   "layout": "data/layouts/suite/warehouse_3.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160110,
+   "tag": "pt-S3-warehouse-23-2",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse"
+  },
+  "pt-S3-warehouse-23-3": {
+   "layout": "data/layouts/suite/warehouse_4.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160111,
+   "tag": "pt-S3-warehouse-23-3",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse"
+  },
+  "pt-S3-warehouse-deep-17-0": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "forward_rotate",
+   "fleet": "5x2x2,2x3x2,10x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160112,
+   "tag": "pt-S3-warehouse-deep-17-0",
+   "setting": "S3",
+   "agents": 17,
+   "map_type": "warehouse-deep"
+  },
+  "pt-S3-warehouse-deep-17-1": {
+   "layout": "data/layouts/suite/warehouse-deep_2.json",
+   "motion": "forward_rotate",
+   "fleet": "5x2x2,2x3x2,10x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160113,
+   "tag": "pt-S3-warehouse-deep-17-1",
+   "setting": "S3",
+   "agents": 17,
+   "map_type": "warehouse-deep"
+  },
+  "pt-S3-warehouse-deep-17-2": {
+   "layout": "data/layouts/suite/warehouse-deep_3.json",
+   "motion": "forward_rotate",
+   "fleet": "5x2x2,2x3x2,10x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160114,
+   "tag": "pt-S3-warehouse-deep-17-2",
+   "setting": "S3",
+   "agents": 17,
+   "map_type": "warehouse-deep"
+  },
+  "pt-S3-warehouse-deep-17-3": {
+   "layout": "data/layouts/suite/warehouse-deep_4.json",
+   "motion": "forward_rotate",
+   "fleet": "5x2x2,2x3x2,10x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160115,
+   "tag": "pt-S3-warehouse-deep-17-3",
+   "setting": "S3",
+   "agents": 17,
+   "map_type": "warehouse-deep"
+  },
+  "pt-S3-warehouse-deep-20-0": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "forward_rotate",
+   "fleet": "6x2x2,3x3x2,11x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160116,
+   "tag": "pt-S3-warehouse-deep-20-0",
+   "setting": "S3",
+   "agents": 20,
+   "map_type": "warehouse-deep"
+  },
+  "pt-S3-warehouse-deep-20-1": {
+   "layout": "data/layouts/suite/warehouse-deep_2.json",
+   "motion": "forward_rotate",
+   "fleet": "6x2x2,3x3x2,11x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160117,
+   "tag": "pt-S3-warehouse-deep-20-1",
+   "setting": "S3",
+   "agents": 20,
+   "map_type": "warehouse-deep"
+  },
+  "pt-S3-warehouse-deep-20-2": {
+   "layout": "data/layouts/suite/warehouse-deep_3.json",
+   "motion": "forward_rotate",
+   "fleet": "6x2x2,3x3x2,11x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160118,
+   "tag": "pt-S3-warehouse-deep-20-2",
+   "setting": "S3",
+   "agents": 20,
+   "map_type": "warehouse-deep"
+  },
+  "pt-S3-warehouse-deep-20-3": {
+   "layout": "data/layouts/suite/warehouse-deep_4.json",
+   "motion": "forward_rotate",
+   "fleet": "6x2x2,3x3x2,11x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160119,
+   "tag": "pt-S3-warehouse-deep-20-3",
+   "setting": "S3",
+   "agents": 20,
+   "map_type": "warehouse-deep"
+  },
+  "pt-S3-warehouse-deep-23-0": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160120,
+   "tag": "pt-S3-warehouse-deep-23-0",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-deep"
+  },
+  "pt-S3-warehouse-deep-23-1": {
+   "layout": "data/layouts/suite/warehouse-deep_2.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160121,
+   "tag": "pt-S3-warehouse-deep-23-1",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-deep"
+  },
+  "pt-S3-warehouse-deep-23-2": {
+   "layout": "data/layouts/suite/warehouse-deep_3.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160122,
+   "tag": "pt-S3-warehouse-deep-23-2",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-deep"
+  },
+  "pt-S3-warehouse-deep-23-3": {
+   "layout": "data/layouts/suite/warehouse-deep_4.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160123,
+   "tag": "pt-S3-warehouse-deep-23-3",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-deep"
+  },
+  "pt-S3-warehouse-wide-30-0": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160124,
+   "tag": "pt-S3-warehouse-wide-30-0",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide"
+  },
+  "pt-S3-warehouse-wide-30-1": {
+   "layout": "data/layouts/suite/warehouse-wide_2.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160125,
+   "tag": "pt-S3-warehouse-wide-30-1",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide"
+  },
+  "pt-S3-warehouse-wide-30-2": {
+   "layout": "data/layouts/suite/warehouse-wide_3.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160126,
+   "tag": "pt-S3-warehouse-wide-30-2",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide"
+  },
+  "pt-S3-warehouse-wide-30-3": {
+   "layout": "data/layouts/suite/warehouse-wide_4.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160127,
+   "tag": "pt-S3-warehouse-wide-30-3",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide"
+  },
+  "pt-S3-warehouse-wide-33-0": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,5x3x2,19x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160128,
+   "tag": "pt-S3-warehouse-wide-33-0",
+   "setting": "S3",
+   "agents": 33,
+   "map_type": "warehouse-wide"
+  },
+  "pt-S3-warehouse-wide-33-1": {
+   "layout": "data/layouts/suite/warehouse-wide_2.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,5x3x2,19x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160129,
+   "tag": "pt-S3-warehouse-wide-33-1",
+   "setting": "S3",
+   "agents": 33,
+   "map_type": "warehouse-wide"
+  },
+  "pt-S3-warehouse-wide-33-2": {
+   "layout": "data/layouts/suite/warehouse-wide_3.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,5x3x2,19x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160130,
+   "tag": "pt-S3-warehouse-wide-33-2",
+   "setting": "S3",
+   "agents": 33,
+   "map_type": "warehouse-wide"
+  },
+  "pt-S3-warehouse-wide-33-3": {
+   "layout": "data/layouts/suite/warehouse-wide_4.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,5x3x2,19x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160131,
+   "tag": "pt-S3-warehouse-wide-33-3",
+   "setting": "S3",
+   "agents": 33,
+   "map_type": "warehouse-wide"
+  },
+  "pt-S3-warehouse-wide-36-0": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160132,
+   "tag": "pt-S3-warehouse-wide-36-0",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "warehouse-wide"
+  },
+  "pt-S3-warehouse-wide-36-1": {
+   "layout": "data/layouts/suite/warehouse-wide_2.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160133,
+   "tag": "pt-S3-warehouse-wide-36-1",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "warehouse-wide"
+  },
+  "pt-S3-warehouse-wide-36-2": {
+   "layout": "data/layouts/suite/warehouse-wide_3.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160134,
+   "tag": "pt-S3-warehouse-wide-36-2",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "warehouse-wide"
+  },
+  "pt-S3-warehouse-wide-36-3": {
+   "layout": "data/layouts/suite/warehouse-wide_4.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160135,
+   "tag": "pt-S3-warehouse-wide-36-3",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "warehouse-wide"
+  },
+  "pt-S3-warehouse-tight-17-0": {
+   "layout": "data/layouts/suite/warehouse-tight_1.json",
+   "motion": "forward_rotate",
+   "fleet": "5x2x2,2x3x2,10x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160136,
+   "tag": "pt-S3-warehouse-tight-17-0",
+   "setting": "S3",
+   "agents": 17,
+   "map_type": "warehouse-tight"
+  },
+  "pt-S3-warehouse-tight-17-1": {
+   "layout": "data/layouts/suite/warehouse-tight_2.json",
+   "motion": "forward_rotate",
+   "fleet": "5x2x2,2x3x2,10x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160137,
+   "tag": "pt-S3-warehouse-tight-17-1",
+   "setting": "S3",
+   "agents": 17,
+   "map_type": "warehouse-tight"
+  },
+  "pt-S3-warehouse-tight-17-2": {
+   "layout": "data/layouts/suite/warehouse-tight_3.json",
+   "motion": "forward_rotate",
+   "fleet": "5x2x2,2x3x2,10x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160138,
+   "tag": "pt-S3-warehouse-tight-17-2",
+   "setting": "S3",
+   "agents": 17,
+   "map_type": "warehouse-tight"
+  },
+  "pt-S3-warehouse-tight-17-3": {
+   "layout": "data/layouts/suite/warehouse-tight_4.json",
+   "motion": "forward_rotate",
+   "fleet": "5x2x2,2x3x2,10x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160139,
+   "tag": "pt-S3-warehouse-tight-17-3",
+   "setting": "S3",
+   "agents": 17,
+   "map_type": "warehouse-tight"
+  },
+  "pt-S3-warehouse-tight-20-0": {
+   "layout": "data/layouts/suite/warehouse-tight_1.json",
+   "motion": "forward_rotate",
+   "fleet": "6x2x2,3x3x2,11x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160140,
+   "tag": "pt-S3-warehouse-tight-20-0",
+   "setting": "S3",
+   "agents": 20,
+   "map_type": "warehouse-tight"
+  },
+  "pt-S3-warehouse-tight-20-1": {
+   "layout": "data/layouts/suite/warehouse-tight_2.json",
+   "motion": "forward_rotate",
+   "fleet": "6x2x2,3x3x2,11x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160141,
+   "tag": "pt-S3-warehouse-tight-20-1",
+   "setting": "S3",
+   "agents": 20,
+   "map_type": "warehouse-tight"
+  },
+  "pt-S3-warehouse-tight-20-2": {
+   "layout": "data/layouts/suite/warehouse-tight_3.json",
+   "motion": "forward_rotate",
+   "fleet": "6x2x2,3x3x2,11x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160142,
+   "tag": "pt-S3-warehouse-tight-20-2",
+   "setting": "S3",
+   "agents": 20,
+   "map_type": "warehouse-tight"
+  },
+  "pt-S3-warehouse-tight-20-3": {
+   "layout": "data/layouts/suite/warehouse-tight_4.json",
+   "motion": "forward_rotate",
+   "fleet": "6x2x2,3x3x2,11x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160143,
+   "tag": "pt-S3-warehouse-tight-20-3",
+   "setting": "S3",
+   "agents": 20,
+   "map_type": "warehouse-tight"
+  },
+  "pt-S3-warehouse-tight-23-0": {
+   "layout": "data/layouts/suite/warehouse-tight_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160144,
+   "tag": "pt-S3-warehouse-tight-23-0",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-tight"
+  },
+  "pt-S3-warehouse-tight-23-1": {
+   "layout": "data/layouts/suite/warehouse-tight_2.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160145,
+   "tag": "pt-S3-warehouse-tight-23-1",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-tight"
+  },
+  "pt-S3-warehouse-tight-23-2": {
+   "layout": "data/layouts/suite/warehouse-tight_3.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160146,
+   "tag": "pt-S3-warehouse-tight-23-2",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-tight"
+  },
+  "pt-S3-warehouse-tight-23-3": {
+   "layout": "data/layouts/suite/warehouse-tight_4.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160147,
+   "tag": "pt-S3-warehouse-tight-23-3",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-tight"
+  },
+  "pt-S3-rooms-30-0": {
+   "layout": "data/layouts/suite/rooms_101.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 8,
+   "rng_seed": 160148,
+   "tag": "pt-S3-rooms-30-0",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "rooms"
+  },
+  "pt-S3-rooms-30-1": {
+   "layout": "data/layouts/suite/rooms_102.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 8,
+   "rng_seed": 160149,
+   "tag": "pt-S3-rooms-30-1",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "rooms"
+  },
+  "pt-S3-rooms-33-0": {
+   "layout": "data/layouts/suite/rooms_101.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,5x3x2,19x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 8,
+   "rng_seed": 160150,
+   "tag": "pt-S3-rooms-33-0",
+   "setting": "S3",
+   "agents": 33,
+   "map_type": "rooms"
+  },
+  "pt-S3-rooms-33-1": {
+   "layout": "data/layouts/suite/rooms_102.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,5x3x2,19x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 8,
+   "rng_seed": 160151,
+   "tag": "pt-S3-rooms-33-1",
+   "setting": "S3",
+   "agents": 33,
+   "map_type": "rooms"
+  },
+  "pt-S3-rooms-36-0": {
+   "layout": "data/layouts/suite/rooms_101.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 8,
+   "rng_seed": 160152,
+   "tag": "pt-S3-rooms-36-0",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "rooms"
+  },
+  "pt-S3-rooms-36-1": {
+   "layout": "data/layouts/suite/rooms_102.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 8,
+   "rng_seed": 160153,
+   "tag": "pt-S3-rooms-36-1",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "rooms"
+  },
+  "pt-S3-blocks-30-0": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160154,
+   "tag": "pt-S3-blocks-30-0",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks"
+  },
+  "pt-S3-blocks-30-1": {
+   "layout": "data/layouts/suite/blocks_2.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160155,
+   "tag": "pt-S3-blocks-30-1",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks"
+  },
+  "pt-S3-blocks-30-2": {
+   "layout": "data/layouts/suite/blocks_3.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160156,
+   "tag": "pt-S3-blocks-30-2",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks"
+  },
+  "pt-S3-blocks-30-3": {
+   "layout": "data/layouts/suite/blocks_4.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160157,
+   "tag": "pt-S3-blocks-30-3",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks"
+  },
+  "pt-S3-blocks-33-0": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,5x3x2,19x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160158,
+   "tag": "pt-S3-blocks-33-0",
+   "setting": "S3",
+   "agents": 33,
+   "map_type": "blocks"
+  },
+  "pt-S3-blocks-33-1": {
+   "layout": "data/layouts/suite/blocks_2.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,5x3x2,19x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160159,
+   "tag": "pt-S3-blocks-33-1",
+   "setting": "S3",
+   "agents": 33,
+   "map_type": "blocks"
+  },
+  "pt-S3-blocks-33-2": {
+   "layout": "data/layouts/suite/blocks_3.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,5x3x2,19x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160160,
+   "tag": "pt-S3-blocks-33-2",
+   "setting": "S3",
+   "agents": 33,
+   "map_type": "blocks"
+  },
+  "pt-S3-blocks-33-3": {
+   "layout": "data/layouts/suite/blocks_4.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,5x3x2,19x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160161,
+   "tag": "pt-S3-blocks-33-3",
+   "setting": "S3",
+   "agents": 33,
+   "map_type": "blocks"
+  },
+  "pt-S3-blocks-36-0": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160162,
+   "tag": "pt-S3-blocks-36-0",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "blocks"
+  },
+  "pt-S3-blocks-36-1": {
+   "layout": "data/layouts/suite/blocks_2.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160163,
+   "tag": "pt-S3-blocks-36-1",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "blocks"
+  },
+  "pt-S3-blocks-36-2": {
+   "layout": "data/layouts/suite/blocks_3.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160164,
+   "tag": "pt-S3-blocks-36-2",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "blocks"
+  },
+  "pt-S3-blocks-36-3": {
+   "layout": "data/layouts/suite/blocks_4.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160165,
+   "tag": "pt-S3-blocks-36-3",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "blocks"
+  },
+  "pt-S3-scatter-17-0": {
+   "layout": "data/layouts/suite/scatter_101.json",
+   "motion": "forward_rotate",
+   "fleet": "5x2x2,2x3x2,10x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 8,
+   "rng_seed": 160166,
+   "tag": "pt-S3-scatter-17-0",
+   "setting": "S3",
+   "agents": 17,
+   "map_type": "scatter"
+  },
+  "pt-S3-scatter-17-1": {
+   "layout": "data/layouts/suite/scatter_102.json",
+   "motion": "forward_rotate",
+   "fleet": "5x2x2,2x3x2,10x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 8,
+   "rng_seed": 160167,
+   "tag": "pt-S3-scatter-17-1",
+   "setting": "S3",
+   "agents": 17,
+   "map_type": "scatter"
+  },
+  "pt-S3-scatter-20-0": {
+   "layout": "data/layouts/suite/scatter_101.json",
+   "motion": "forward_rotate",
+   "fleet": "6x2x2,3x3x2,11x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 8,
+   "rng_seed": 160168,
+   "tag": "pt-S3-scatter-20-0",
+   "setting": "S3",
+   "agents": 20,
+   "map_type": "scatter"
+  },
+  "pt-S3-scatter-20-1": {
+   "layout": "data/layouts/suite/scatter_102.json",
+   "motion": "forward_rotate",
+   "fleet": "6x2x2,3x3x2,11x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 8,
+   "rng_seed": 160169,
+   "tag": "pt-S3-scatter-20-1",
+   "setting": "S3",
+   "agents": 20,
+   "map_type": "scatter"
+  },
+  "pt-S3-scatter-23-0": {
+   "layout": "data/layouts/suite/scatter_101.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 8,
+   "rng_seed": 160170,
+   "tag": "pt-S3-scatter-23-0",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "scatter"
+  },
+  "pt-S3-scatter-23-1": {
+   "layout": "data/layouts/suite/scatter_102.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 8,
+   "rng_seed": 160171,
+   "tag": "pt-S3-scatter-23-1",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "scatter"
+  },
+  "pt-S3-maze-4-0": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160172,
+   "tag": "pt-S3-maze-4-0",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze"
+  },
+  "pt-S3-maze-4-1": {
+   "layout": "data/layouts/suite/maze_2.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160173,
+   "tag": "pt-S3-maze-4-1",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze"
+  },
+  "pt-S3-maze-4-2": {
+   "layout": "data/layouts/suite/maze_3.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160174,
+   "tag": "pt-S3-maze-4-2",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze"
+  },
+  "pt-S3-maze-4-3": {
+   "layout": "data/layouts/suite/maze_4.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160175,
+   "tag": "pt-S3-maze-4-3",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze"
+  },
+  "pt-S3-maze-6-0": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "forward_rotate",
+   "fleet": "2x2x2,1x3x2,3x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160176,
+   "tag": "pt-S3-maze-6-0",
+   "setting": "S3",
+   "agents": 6,
+   "map_type": "maze"
+  },
+  "pt-S3-maze-6-1": {
+   "layout": "data/layouts/suite/maze_2.json",
+   "motion": "forward_rotate",
+   "fleet": "2x2x2,1x3x2,3x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160177,
+   "tag": "pt-S3-maze-6-1",
+   "setting": "S3",
+   "agents": 6,
+   "map_type": "maze"
+  },
+  "pt-S3-maze-6-2": {
+   "layout": "data/layouts/suite/maze_3.json",
+   "motion": "forward_rotate",
+   "fleet": "2x2x2,1x3x2,3x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160178,
+   "tag": "pt-S3-maze-6-2",
+   "setting": "S3",
+   "agents": 6,
+   "map_type": "maze"
+  },
+  "pt-S3-maze-6-3": {
+   "layout": "data/layouts/suite/maze_4.json",
+   "motion": "forward_rotate",
+   "fleet": "2x2x2,1x3x2,3x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160179,
+   "tag": "pt-S3-maze-6-3",
+   "setting": "S3",
+   "agents": 6,
+   "map_type": "maze"
+  },
+  "pt-S3-maze-8-0": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "forward_rotate",
+   "fleet": "2x2x2,1x3x2,5x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160180,
+   "tag": "pt-S3-maze-8-0",
+   "setting": "S3",
+   "agents": 8,
+   "map_type": "maze"
+  },
+  "pt-S3-maze-8-1": {
+   "layout": "data/layouts/suite/maze_2.json",
+   "motion": "forward_rotate",
+   "fleet": "2x2x2,1x3x2,5x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160181,
+   "tag": "pt-S3-maze-8-1",
+   "setting": "S3",
+   "agents": 8,
+   "map_type": "maze"
+  },
+  "pt-S3-maze-8-2": {
+   "layout": "data/layouts/suite/maze_3.json",
+   "motion": "forward_rotate",
+   "fleet": "2x2x2,1x3x2,5x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160182,
+   "tag": "pt-S3-maze-8-2",
+   "setting": "S3",
+   "agents": 8,
+   "map_type": "maze"
+  },
+  "pt-S3-maze-8-3": {
+   "layout": "data/layouts/suite/maze_4.json",
+   "motion": "forward_rotate",
+   "fleet": "2x2x2,1x3x2,5x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160183,
+   "tag": "pt-S3-maze-8-3",
+   "setting": "S3",
+   "agents": 8,
+   "map_type": "maze"
+  },
+  "pt-S3-maze-11-0": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "forward_rotate",
+   "fleet": "3x2x2,2x3x2,6x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160184,
+   "tag": "pt-S3-maze-11-0",
+   "setting": "S3",
+   "agents": 11,
+   "map_type": "maze"
+  },
+  "pt-S3-maze-11-1": {
+   "layout": "data/layouts/suite/maze_2.json",
+   "motion": "forward_rotate",
+   "fleet": "3x2x2,2x3x2,6x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160185,
+   "tag": "pt-S3-maze-11-1",
+   "setting": "S3",
+   "agents": 11,
+   "map_type": "maze"
+  },
+  "pt-S3-maze-11-2": {
+   "layout": "data/layouts/suite/maze_3.json",
+   "motion": "forward_rotate",
+   "fleet": "3x2x2,2x3x2,6x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160186,
+   "tag": "pt-S3-maze-11-2",
+   "setting": "S3",
+   "agents": 11,
+   "map_type": "maze"
+  },
+  "pt-S3-maze-11-3": {
+   "layout": "data/layouts/suite/maze_4.json",
+   "motion": "forward_rotate",
+   "fleet": "3x2x2,2x3x2,6x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160187,
+   "tag": "pt-S3-maze-11-3",
+   "setting": "S3",
+   "agents": 11,
+   "map_type": "maze"
+  },
+  "pt-S3-empty-30-0": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160188,
+   "tag": "pt-S3-empty-30-0",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "empty"
+  },
+  "pt-S3-empty-30-1": {
+   "layout": "data/layouts/suite/empty_2.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160189,
+   "tag": "pt-S3-empty-30-1",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "empty"
+  },
+  "pt-S3-empty-30-2": {
+   "layout": "data/layouts/suite/empty_3.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160190,
+   "tag": "pt-S3-empty-30-2",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "empty"
+  },
+  "pt-S3-empty-30-3": {
+   "layout": "data/layouts/suite/empty_4.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160191,
+   "tag": "pt-S3-empty-30-3",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "empty"
+  },
+  "pt-S3-empty-33-0": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,5x3x2,19x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160192,
+   "tag": "pt-S3-empty-33-0",
+   "setting": "S3",
+   "agents": 33,
+   "map_type": "empty"
+  },
+  "pt-S3-empty-33-1": {
+   "layout": "data/layouts/suite/empty_2.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,5x3x2,19x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160193,
+   "tag": "pt-S3-empty-33-1",
+   "setting": "S3",
+   "agents": 33,
+   "map_type": "empty"
+  },
+  "pt-S3-empty-33-2": {
+   "layout": "data/layouts/suite/empty_3.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,5x3x2,19x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160194,
+   "tag": "pt-S3-empty-33-2",
+   "setting": "S3",
+   "agents": 33,
+   "map_type": "empty"
+  },
+  "pt-S3-empty-33-3": {
+   "layout": "data/layouts/suite/empty_4.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,5x3x2,19x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160195,
+   "tag": "pt-S3-empty-33-3",
+   "setting": "S3",
+   "agents": 33,
+   "map_type": "empty"
+  },
+  "pt-S3-empty-36-0": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160196,
+   "tag": "pt-S3-empty-36-0",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "empty"
+  },
+  "pt-S3-empty-36-1": {
+   "layout": "data/layouts/suite/empty_2.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160197,
+   "tag": "pt-S3-empty-36-1",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "empty"
+  },
+  "pt-S3-empty-36-2": {
+   "layout": "data/layouts/suite/empty_3.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160198,
+   "tag": "pt-S3-empty-36-2",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "empty"
+  },
+  "pt-S3-empty-36-3": {
+   "layout": "data/layouts/suite/empty_4.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 4,
+   "rng_seed": 160199,
+   "tag": "pt-S3-empty-36-3",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "empty"
+  }
+ },
+ "candidates": {
+  "S2-warehouse-45|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-45",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-45|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-45",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-45|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-45",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-45|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-45",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-50|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-50",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-50|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-50",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-50|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-50",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-50|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-50",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-55|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-55",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-55|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-55",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-55|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-55",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-55|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-55",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-deep-45|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-deep-45",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-deep-45|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-deep-45",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-deep-45|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-deep-45",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-deep-45|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-deep-45",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-deep-50|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-deep-50",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-deep-50|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-deep-50",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-deep-50|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-deep-50",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-deep-50|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-deep-50",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-deep-55|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-deep-55",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-deep-55|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-deep-55",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-deep-55|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-deep-55",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-deep-55|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-deep-55",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-wide-45|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-wide-45",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-wide-45|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-wide-45",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-wide-45|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-wide-45",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-wide-45|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-wide-45",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-wide-50|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-wide-50",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-wide-50|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-wide-50",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-wide-50|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-wide-50",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-wide-50|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-wide-50",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-wide-55|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-wide-55",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-wide-55|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-wide-55",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-wide-55|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-wide-55",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-wide-55|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-wide-55",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-tight-30|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-tight-30",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-tight-30|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-tight-30",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-tight-30|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-tight-30",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-tight-30|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-tight-30",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-tight-33|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-tight-33",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-tight-33|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-tight-33",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-tight-33|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-tight-33",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-tight-33|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-tight-33",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-tight-36|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-tight-36",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-tight-36|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-tight-36",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-tight-36|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-tight-36",
+    "role": "baseline"
+   }
+  },
+  "S2-warehouse-tight-36|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-warehouse-tight-36",
+    "role": "baseline"
+   }
+  },
+  "S2-rooms-30|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-rooms-30",
+    "role": "baseline"
+   }
+  },
+  "S2-rooms-30|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-rooms-30",
+    "role": "baseline"
+   }
+  },
+  "S2-rooms-30|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-rooms-30",
+    "role": "baseline"
+   }
+  },
+  "S2-rooms-30|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-rooms-30",
+    "role": "baseline"
+   }
+  },
+  "S2-rooms-33|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-rooms-33",
+    "role": "baseline"
+   }
+  },
+  "S2-rooms-33|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-rooms-33",
+    "role": "baseline"
+   }
+  },
+  "S2-rooms-33|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-rooms-33",
+    "role": "baseline"
+   }
+  },
+  "S2-rooms-33|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-rooms-33",
+    "role": "baseline"
+   }
+  },
+  "S2-rooms-36|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-rooms-36",
+    "role": "baseline"
+   }
+  },
+  "S2-rooms-36|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-rooms-36",
+    "role": "baseline"
+   }
+  },
+  "S2-rooms-36|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-rooms-36",
+    "role": "baseline"
+   }
+  },
+  "S2-rooms-36|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-rooms-36",
+    "role": "baseline"
+   }
+  },
+  "S2-blocks-45|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-blocks-45",
+    "role": "baseline"
+   }
+  },
+  "S2-blocks-45|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-blocks-45",
+    "role": "baseline"
+   }
+  },
+  "S2-blocks-45|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-blocks-45",
+    "role": "baseline"
+   }
+  },
+  "S2-blocks-45|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-blocks-45",
+    "role": "baseline"
+   }
+  },
+  "S2-blocks-50|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-blocks-50",
+    "role": "baseline"
+   }
+  },
+  "S2-blocks-50|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-blocks-50",
+    "role": "baseline"
+   }
+  },
+  "S2-blocks-50|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-blocks-50",
+    "role": "baseline"
+   }
+  },
+  "S2-blocks-50|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-blocks-50",
+    "role": "baseline"
+   }
+  },
+  "S2-blocks-55|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-blocks-55",
+    "role": "baseline"
+   }
+  },
+  "S2-blocks-55|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-blocks-55",
+    "role": "baseline"
+   }
+  },
+  "S2-blocks-55|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-blocks-55",
+    "role": "baseline"
+   }
+  },
+  "S2-blocks-55|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-blocks-55",
+    "role": "baseline"
+   }
+  },
+  "S2-scatter-30|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-scatter-30",
+    "role": "baseline"
+   }
+  },
+  "S2-scatter-30|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-scatter-30",
+    "role": "baseline"
+   }
+  },
+  "S2-scatter-30|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-scatter-30",
+    "role": "baseline"
+   }
+  },
+  "S2-scatter-30|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-scatter-30",
+    "role": "baseline"
+   }
+  },
+  "S2-scatter-33|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-scatter-33",
+    "role": "baseline"
+   }
+  },
+  "S2-scatter-33|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-scatter-33",
+    "role": "baseline"
+   }
+  },
+  "S2-scatter-33|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-scatter-33",
+    "role": "baseline"
+   }
+  },
+  "S2-scatter-33|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-scatter-33",
+    "role": "baseline"
+   }
+  },
+  "S2-scatter-36|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-scatter-36",
+    "role": "baseline"
+   }
+  },
+  "S2-scatter-36|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-scatter-36",
+    "role": "baseline"
+   }
+  },
+  "S2-scatter-36|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-scatter-36",
+    "role": "baseline"
+   }
+  },
+  "S2-scatter-36|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-scatter-36",
+    "role": "baseline"
+   }
+  },
+  "S2-maze-4|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-maze-4",
+    "role": "baseline"
+   }
+  },
+  "S2-maze-4|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-maze-4",
+    "role": "baseline"
+   }
+  },
+  "S2-maze-4|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-maze-4",
+    "role": "baseline"
+   }
+  },
+  "S2-maze-4|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-maze-4",
+    "role": "baseline"
+   }
+  },
+  "S2-maze-6|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-maze-6",
+    "role": "baseline"
+   }
+  },
+  "S2-maze-6|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-maze-6",
+    "role": "baseline"
+   }
+  },
+  "S2-maze-6|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-maze-6",
+    "role": "baseline"
+   }
+  },
+  "S2-maze-6|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-maze-6",
+    "role": "baseline"
+   }
+  },
+  "S2-maze-8|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-maze-8",
+    "role": "baseline"
+   }
+  },
+  "S2-maze-8|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-maze-8",
+    "role": "baseline"
+   }
+  },
+  "S2-maze-8|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-maze-8",
+    "role": "baseline"
+   }
+  },
+  "S2-maze-8|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-maze-8",
+    "role": "baseline"
+   }
+  },
+  "S2-maze-11|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-maze-11",
+    "role": "baseline"
+   }
+  },
+  "S2-maze-11|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-maze-11",
+    "role": "baseline"
+   }
+  },
+  "S2-maze-11|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-maze-11",
+    "role": "baseline"
+   }
+  },
+  "S2-maze-11|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-maze-11",
+    "role": "baseline"
+   }
+  },
+  "S2-empty-65|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-empty-65",
+    "role": "baseline"
+   }
+  },
+  "S2-empty-65|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-empty-65",
+    "role": "baseline"
+   }
+  },
+  "S2-empty-65|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-empty-65",
+    "role": "baseline"
+   }
+  },
+  "S2-empty-65|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-empty-65",
+    "role": "baseline"
+   }
+  },
+  "S2-empty-70|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-empty-70",
+    "role": "baseline"
+   }
+  },
+  "S2-empty-70|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-empty-70",
+    "role": "baseline"
+   }
+  },
+  "S2-empty-70|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-empty-70",
+    "role": "baseline"
+   }
+  },
+  "S2-empty-70|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-empty-70",
+    "role": "baseline"
+   }
+  },
+  "S2-empty-75|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-empty-75",
+    "role": "baseline"
+   }
+  },
+  "S2-empty-75|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-empty-75",
+    "role": "baseline"
+   }
+  },
+  "S2-empty-75|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-empty-75",
+    "role": "baseline"
+   }
+  },
+  "S2-empty-75|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S2-empty-75",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-17|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-17",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-17|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-17",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-17|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-17",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-17|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-17",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-20|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-20",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-20|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-20",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-20|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-20",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-20|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-20",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-23|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-23",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-23|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-23",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-23|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-23",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-23|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-23",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-deep-17|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-deep-17",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-deep-17|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-deep-17",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-deep-17|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-deep-17",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-deep-17|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-deep-17",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-deep-20|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-deep-20",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-deep-20|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-deep-20",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-deep-20|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-deep-20",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-deep-20|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-deep-20",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-deep-23|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-deep-23",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-deep-23|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-deep-23",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-deep-23|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-deep-23",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-deep-23|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-deep-23",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-wide-30|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-wide-30",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-wide-30|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-wide-30",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-wide-30|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-wide-30",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-wide-30|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-wide-30",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-wide-33|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-wide-33",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-wide-33|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-wide-33",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-wide-33|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-wide-33",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-wide-33|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-wide-33",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-wide-36|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-wide-36",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-wide-36|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-wide-36",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-wide-36|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-wide-36",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-wide-36|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-wide-36",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-tight-17|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-tight-17",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-tight-17|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-tight-17",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-tight-17|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-tight-17",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-tight-17|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-tight-17",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-tight-20|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-tight-20",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-tight-20|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-tight-20",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-tight-20|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-tight-20",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-tight-20|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-tight-20",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-tight-23|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-tight-23",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-tight-23|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-tight-23",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-tight-23|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-tight-23",
+    "role": "baseline"
+   }
+  },
+  "S3-warehouse-tight-23|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-warehouse-tight-23",
+    "role": "baseline"
+   }
+  },
+  "S3-rooms-30|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-rooms-30",
+    "role": "baseline"
+   }
+  },
+  "S3-rooms-30|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-rooms-30",
+    "role": "baseline"
+   }
+  },
+  "S3-rooms-30|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-rooms-30",
+    "role": "baseline"
+   }
+  },
+  "S3-rooms-30|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-rooms-30",
+    "role": "baseline"
+   }
+  },
+  "S3-rooms-33|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-rooms-33",
+    "role": "baseline"
+   }
+  },
+  "S3-rooms-33|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-rooms-33",
+    "role": "baseline"
+   }
+  },
+  "S3-rooms-33|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-rooms-33",
+    "role": "baseline"
+   }
+  },
+  "S3-rooms-33|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-rooms-33",
+    "role": "baseline"
+   }
+  },
+  "S3-rooms-36|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-rooms-36",
+    "role": "baseline"
+   }
+  },
+  "S3-rooms-36|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-rooms-36",
+    "role": "baseline"
+   }
+  },
+  "S3-rooms-36|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-rooms-36",
+    "role": "baseline"
+   }
+  },
+  "S3-rooms-36|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-rooms-36",
+    "role": "baseline"
+   }
+  },
+  "S3-blocks-30|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-blocks-30",
+    "role": "baseline"
+   }
+  },
+  "S3-blocks-30|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-blocks-30",
+    "role": "baseline"
+   }
+  },
+  "S3-blocks-30|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-blocks-30",
+    "role": "baseline"
+   }
+  },
+  "S3-blocks-30|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-blocks-30",
+    "role": "baseline"
+   }
+  },
+  "S3-blocks-33|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-blocks-33",
+    "role": "baseline"
+   }
+  },
+  "S3-blocks-33|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-blocks-33",
+    "role": "baseline"
+   }
+  },
+  "S3-blocks-33|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-blocks-33",
+    "role": "baseline"
+   }
+  },
+  "S3-blocks-33|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-blocks-33",
+    "role": "baseline"
+   }
+  },
+  "S3-blocks-36|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-blocks-36",
+    "role": "baseline"
+   }
+  },
+  "S3-blocks-36|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-blocks-36",
+    "role": "baseline"
+   }
+  },
+  "S3-blocks-36|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-blocks-36",
+    "role": "baseline"
+   }
+  },
+  "S3-blocks-36|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-blocks-36",
+    "role": "baseline"
+   }
+  },
+  "S3-scatter-17|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-scatter-17",
+    "role": "baseline"
+   }
+  },
+  "S3-scatter-17|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-scatter-17",
+    "role": "baseline"
+   }
+  },
+  "S3-scatter-17|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-scatter-17",
+    "role": "baseline"
+   }
+  },
+  "S3-scatter-17|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-scatter-17",
+    "role": "baseline"
+   }
+  },
+  "S3-scatter-20|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-scatter-20",
+    "role": "baseline"
+   }
+  },
+  "S3-scatter-20|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-scatter-20",
+    "role": "baseline"
+   }
+  },
+  "S3-scatter-20|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-scatter-20",
+    "role": "baseline"
+   }
+  },
+  "S3-scatter-20|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-scatter-20",
+    "role": "baseline"
+   }
+  },
+  "S3-scatter-23|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-scatter-23",
+    "role": "baseline"
+   }
+  },
+  "S3-scatter-23|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-scatter-23",
+    "role": "baseline"
+   }
+  },
+  "S3-scatter-23|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-scatter-23",
+    "role": "baseline"
+   }
+  },
+  "S3-scatter-23|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-scatter-23",
+    "role": "baseline"
+   }
+  },
+  "S3-maze-4|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-maze-4",
+    "role": "baseline"
+   }
+  },
+  "S3-maze-4|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-maze-4",
+    "role": "baseline"
+   }
+  },
+  "S3-maze-4|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-maze-4",
+    "role": "baseline"
+   }
+  },
+  "S3-maze-4|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-maze-4",
+    "role": "baseline"
+   }
+  },
+  "S3-maze-6|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-maze-6",
+    "role": "baseline"
+   }
+  },
+  "S3-maze-6|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-maze-6",
+    "role": "baseline"
+   }
+  },
+  "S3-maze-6|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-maze-6",
+    "role": "baseline"
+   }
+  },
+  "S3-maze-6|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-maze-6",
+    "role": "baseline"
+   }
+  },
+  "S3-maze-8|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-maze-8",
+    "role": "baseline"
+   }
+  },
+  "S3-maze-8|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-maze-8",
+    "role": "baseline"
+   }
+  },
+  "S3-maze-8|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-maze-8",
+    "role": "baseline"
+   }
+  },
+  "S3-maze-8|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-maze-8",
+    "role": "baseline"
+   }
+  },
+  "S3-maze-11|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-maze-11",
+    "role": "baseline"
+   }
+  },
+  "S3-maze-11|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-maze-11",
+    "role": "baseline"
+   }
+  },
+  "S3-maze-11|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-maze-11",
+    "role": "baseline"
+   }
+  },
+  "S3-maze-11|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-maze-11",
+    "role": "baseline"
+   }
+  },
+  "S3-empty-30|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-empty-30",
+    "role": "baseline"
+   }
+  },
+  "S3-empty-30|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-empty-30",
+    "role": "baseline"
+   }
+  },
+  "S3-empty-30|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-empty-30",
+    "role": "baseline"
+   }
+  },
+  "S3-empty-30|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-empty-30",
+    "role": "baseline"
+   }
+  },
+  "S3-empty-33|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-empty-33",
+    "role": "baseline"
+   }
+  },
+  "S3-empty-33|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-empty-33",
+    "role": "baseline"
+   }
+  },
+  "S3-empty-33|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-empty-33",
+    "role": "baseline"
+   }
+  },
+  "S3-empty-33|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-empty-33",
+    "role": "baseline"
+   }
+  },
+  "S3-empty-36|pibt-port": {
+   "family": "pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-empty-36",
+    "role": "baseline"
+   }
+  },
+  "S3-empty-36|lacam-port": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-empty-36",
+    "role": "baseline"
+   }
+  },
+  "S3-empty-36|pp": {
+   "family": "pp",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-empty-36",
+    "role": "baseline"
+   }
+  },
+  "S3-empty-36|pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "S3-empty-36",
+    "role": "baseline"
+   }
+  }
+ },
+ "groups": [
+  {
+   "sets": [
+    "pt-S2-warehouse-45-0",
+    "pt-S2-warehouse-45-1",
+    "pt-S2-warehouse-45-2",
+    "pt-S2-warehouse-45-3"
+   ],
+   "candidates": [
+    "S2-warehouse-45|pibt-port",
+    "S2-warehouse-45|lacam-port",
+    "S2-warehouse-45|pp",
+    "S2-warehouse-45|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S2-warehouse-45"
+  },
+  {
+   "sets": [
+    "pt-S2-warehouse-50-0",
+    "pt-S2-warehouse-50-1",
+    "pt-S2-warehouse-50-2",
+    "pt-S2-warehouse-50-3"
+   ],
+   "candidates": [
+    "S2-warehouse-50|pibt-port",
+    "S2-warehouse-50|lacam-port",
+    "S2-warehouse-50|pp",
+    "S2-warehouse-50|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S2-warehouse-50"
+  },
+  {
+   "sets": [
+    "pt-S2-warehouse-55-0",
+    "pt-S2-warehouse-55-1",
+    "pt-S2-warehouse-55-2",
+    "pt-S2-warehouse-55-3"
+   ],
+   "candidates": [
+    "S2-warehouse-55|pibt-port",
+    "S2-warehouse-55|lacam-port",
+    "S2-warehouse-55|pp",
+    "S2-warehouse-55|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S2-warehouse-55"
+  },
+  {
+   "sets": [
+    "pt-S2-warehouse-deep-45-0",
+    "pt-S2-warehouse-deep-45-1",
+    "pt-S2-warehouse-deep-45-2",
+    "pt-S2-warehouse-deep-45-3"
+   ],
+   "candidates": [
+    "S2-warehouse-deep-45|pibt-port",
+    "S2-warehouse-deep-45|lacam-port",
+    "S2-warehouse-deep-45|pp",
+    "S2-warehouse-deep-45|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S2-warehouse-deep-45"
+  },
+  {
+   "sets": [
+    "pt-S2-warehouse-deep-50-0",
+    "pt-S2-warehouse-deep-50-1",
+    "pt-S2-warehouse-deep-50-2",
+    "pt-S2-warehouse-deep-50-3"
+   ],
+   "candidates": [
+    "S2-warehouse-deep-50|pibt-port",
+    "S2-warehouse-deep-50|lacam-port",
+    "S2-warehouse-deep-50|pp",
+    "S2-warehouse-deep-50|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S2-warehouse-deep-50"
+  },
+  {
+   "sets": [
+    "pt-S2-warehouse-deep-55-0",
+    "pt-S2-warehouse-deep-55-1",
+    "pt-S2-warehouse-deep-55-2",
+    "pt-S2-warehouse-deep-55-3"
+   ],
+   "candidates": [
+    "S2-warehouse-deep-55|pibt-port",
+    "S2-warehouse-deep-55|lacam-port",
+    "S2-warehouse-deep-55|pp",
+    "S2-warehouse-deep-55|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S2-warehouse-deep-55"
+  },
+  {
+   "sets": [
+    "pt-S2-warehouse-wide-45-0",
+    "pt-S2-warehouse-wide-45-1",
+    "pt-S2-warehouse-wide-45-2",
+    "pt-S2-warehouse-wide-45-3"
+   ],
+   "candidates": [
+    "S2-warehouse-wide-45|pibt-port",
+    "S2-warehouse-wide-45|lacam-port",
+    "S2-warehouse-wide-45|pp",
+    "S2-warehouse-wide-45|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S2-warehouse-wide-45"
+  },
+  {
+   "sets": [
+    "pt-S2-warehouse-wide-50-0",
+    "pt-S2-warehouse-wide-50-1",
+    "pt-S2-warehouse-wide-50-2",
+    "pt-S2-warehouse-wide-50-3"
+   ],
+   "candidates": [
+    "S2-warehouse-wide-50|pibt-port",
+    "S2-warehouse-wide-50|lacam-port",
+    "S2-warehouse-wide-50|pp",
+    "S2-warehouse-wide-50|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S2-warehouse-wide-50"
+  },
+  {
+   "sets": [
+    "pt-S2-warehouse-wide-55-0",
+    "pt-S2-warehouse-wide-55-1",
+    "pt-S2-warehouse-wide-55-2",
+    "pt-S2-warehouse-wide-55-3"
+   ],
+   "candidates": [
+    "S2-warehouse-wide-55|pibt-port",
+    "S2-warehouse-wide-55|lacam-port",
+    "S2-warehouse-wide-55|pp",
+    "S2-warehouse-wide-55|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S2-warehouse-wide-55"
+  },
+  {
+   "sets": [
+    "pt-S2-warehouse-tight-30-0",
+    "pt-S2-warehouse-tight-30-1",
+    "pt-S2-warehouse-tight-30-2",
+    "pt-S2-warehouse-tight-30-3"
+   ],
+   "candidates": [
+    "S2-warehouse-tight-30|pibt-port",
+    "S2-warehouse-tight-30|lacam-port",
+    "S2-warehouse-tight-30|pp",
+    "S2-warehouse-tight-30|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S2-warehouse-tight-30"
+  },
+  {
+   "sets": [
+    "pt-S2-warehouse-tight-33-0",
+    "pt-S2-warehouse-tight-33-1",
+    "pt-S2-warehouse-tight-33-2",
+    "pt-S2-warehouse-tight-33-3"
+   ],
+   "candidates": [
+    "S2-warehouse-tight-33|pibt-port",
+    "S2-warehouse-tight-33|lacam-port",
+    "S2-warehouse-tight-33|pp",
+    "S2-warehouse-tight-33|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S2-warehouse-tight-33"
+  },
+  {
+   "sets": [
+    "pt-S2-warehouse-tight-36-0",
+    "pt-S2-warehouse-tight-36-1",
+    "pt-S2-warehouse-tight-36-2",
+    "pt-S2-warehouse-tight-36-3"
+   ],
+   "candidates": [
+    "S2-warehouse-tight-36|pibt-port",
+    "S2-warehouse-tight-36|lacam-port",
+    "S2-warehouse-tight-36|pp",
+    "S2-warehouse-tight-36|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S2-warehouse-tight-36"
+  },
+  {
+   "sets": [
+    "pt-S2-rooms-30-0",
+    "pt-S2-rooms-30-1"
+   ],
+   "candidates": [
+    "S2-rooms-30|pibt-port",
+    "S2-rooms-30|lacam-port",
+    "S2-rooms-30|pp",
+    "S2-rooms-30|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S2-rooms-30"
+  },
+  {
+   "sets": [
+    "pt-S2-rooms-33-0",
+    "pt-S2-rooms-33-1"
+   ],
+   "candidates": [
+    "S2-rooms-33|pibt-port",
+    "S2-rooms-33|lacam-port",
+    "S2-rooms-33|pp",
+    "S2-rooms-33|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S2-rooms-33"
+  },
+  {
+   "sets": [
+    "pt-S2-rooms-36-0",
+    "pt-S2-rooms-36-1"
+   ],
+   "candidates": [
+    "S2-rooms-36|pibt-port",
+    "S2-rooms-36|lacam-port",
+    "S2-rooms-36|pp",
+    "S2-rooms-36|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S2-rooms-36"
+  },
+  {
+   "sets": [
+    "pt-S2-blocks-45-0",
+    "pt-S2-blocks-45-1",
+    "pt-S2-blocks-45-2",
+    "pt-S2-blocks-45-3"
+   ],
+   "candidates": [
+    "S2-blocks-45|pibt-port",
+    "S2-blocks-45|lacam-port",
+    "S2-blocks-45|pp",
+    "S2-blocks-45|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S2-blocks-45"
+  },
+  {
+   "sets": [
+    "pt-S2-blocks-50-0",
+    "pt-S2-blocks-50-1",
+    "pt-S2-blocks-50-2",
+    "pt-S2-blocks-50-3"
+   ],
+   "candidates": [
+    "S2-blocks-50|pibt-port",
+    "S2-blocks-50|lacam-port",
+    "S2-blocks-50|pp",
+    "S2-blocks-50|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S2-blocks-50"
+  },
+  {
+   "sets": [
+    "pt-S2-blocks-55-0",
+    "pt-S2-blocks-55-1",
+    "pt-S2-blocks-55-2",
+    "pt-S2-blocks-55-3"
+   ],
+   "candidates": [
+    "S2-blocks-55|pibt-port",
+    "S2-blocks-55|lacam-port",
+    "S2-blocks-55|pp",
+    "S2-blocks-55|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S2-blocks-55"
+  },
+  {
+   "sets": [
+    "pt-S2-scatter-30-0",
+    "pt-S2-scatter-30-1"
+   ],
+   "candidates": [
+    "S2-scatter-30|pibt-port",
+    "S2-scatter-30|lacam-port",
+    "S2-scatter-30|pp",
+    "S2-scatter-30|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S2-scatter-30"
+  },
+  {
+   "sets": [
+    "pt-S2-scatter-33-0",
+    "pt-S2-scatter-33-1"
+   ],
+   "candidates": [
+    "S2-scatter-33|pibt-port",
+    "S2-scatter-33|lacam-port",
+    "S2-scatter-33|pp",
+    "S2-scatter-33|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S2-scatter-33"
+  },
+  {
+   "sets": [
+    "pt-S2-scatter-36-0",
+    "pt-S2-scatter-36-1"
+   ],
+   "candidates": [
+    "S2-scatter-36|pibt-port",
+    "S2-scatter-36|lacam-port",
+    "S2-scatter-36|pp",
+    "S2-scatter-36|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S2-scatter-36"
+  },
+  {
+   "sets": [
+    "pt-S2-maze-4-0",
+    "pt-S2-maze-4-1",
+    "pt-S2-maze-4-2",
+    "pt-S2-maze-4-3"
+   ],
+   "candidates": [
+    "S2-maze-4|pibt-port",
+    "S2-maze-4|lacam-port",
+    "S2-maze-4|pp",
+    "S2-maze-4|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S2-maze-4"
+  },
+  {
+   "sets": [
+    "pt-S2-maze-6-0",
+    "pt-S2-maze-6-1",
+    "pt-S2-maze-6-2",
+    "pt-S2-maze-6-3"
+   ],
+   "candidates": [
+    "S2-maze-6|pibt-port",
+    "S2-maze-6|lacam-port",
+    "S2-maze-6|pp",
+    "S2-maze-6|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S2-maze-6"
+  },
+  {
+   "sets": [
+    "pt-S2-maze-8-0",
+    "pt-S2-maze-8-1",
+    "pt-S2-maze-8-2",
+    "pt-S2-maze-8-3"
+   ],
+   "candidates": [
+    "S2-maze-8|pibt-port",
+    "S2-maze-8|lacam-port",
+    "S2-maze-8|pp",
+    "S2-maze-8|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S2-maze-8"
+  },
+  {
+   "sets": [
+    "pt-S2-maze-11-0",
+    "pt-S2-maze-11-1",
+    "pt-S2-maze-11-2",
+    "pt-S2-maze-11-3"
+   ],
+   "candidates": [
+    "S2-maze-11|pibt-port",
+    "S2-maze-11|lacam-port",
+    "S2-maze-11|pp",
+    "S2-maze-11|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S2-maze-11"
+  },
+  {
+   "sets": [
+    "pt-S2-empty-65-0",
+    "pt-S2-empty-65-1",
+    "pt-S2-empty-65-2",
+    "pt-S2-empty-65-3"
+   ],
+   "candidates": [
+    "S2-empty-65|pibt-port",
+    "S2-empty-65|lacam-port",
+    "S2-empty-65|pp",
+    "S2-empty-65|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S2-empty-65"
+  },
+  {
+   "sets": [
+    "pt-S2-empty-70-0",
+    "pt-S2-empty-70-1",
+    "pt-S2-empty-70-2",
+    "pt-S2-empty-70-3"
+   ],
+   "candidates": [
+    "S2-empty-70|pibt-port",
+    "S2-empty-70|lacam-port",
+    "S2-empty-70|pp",
+    "S2-empty-70|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S2-empty-70"
+  },
+  {
+   "sets": [
+    "pt-S2-empty-75-0",
+    "pt-S2-empty-75-1",
+    "pt-S2-empty-75-2",
+    "pt-S2-empty-75-3"
+   ],
+   "candidates": [
+    "S2-empty-75|pibt-port",
+    "S2-empty-75|lacam-port",
+    "S2-empty-75|pp",
+    "S2-empty-75|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S2-empty-75"
+  },
+  {
+   "sets": [
+    "pt-S3-warehouse-17-0",
+    "pt-S3-warehouse-17-1",
+    "pt-S3-warehouse-17-2",
+    "pt-S3-warehouse-17-3"
+   ],
+   "candidates": [
+    "S3-warehouse-17|pibt-port",
+    "S3-warehouse-17|lacam-port",
+    "S3-warehouse-17|pp",
+    "S3-warehouse-17|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S3-warehouse-17"
+  },
+  {
+   "sets": [
+    "pt-S3-warehouse-20-0",
+    "pt-S3-warehouse-20-1",
+    "pt-S3-warehouse-20-2",
+    "pt-S3-warehouse-20-3"
+   ],
+   "candidates": [
+    "S3-warehouse-20|pibt-port",
+    "S3-warehouse-20|lacam-port",
+    "S3-warehouse-20|pp",
+    "S3-warehouse-20|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S3-warehouse-20"
+  },
+  {
+   "sets": [
+    "pt-S3-warehouse-23-0",
+    "pt-S3-warehouse-23-1",
+    "pt-S3-warehouse-23-2",
+    "pt-S3-warehouse-23-3"
+   ],
+   "candidates": [
+    "S3-warehouse-23|pibt-port",
+    "S3-warehouse-23|lacam-port",
+    "S3-warehouse-23|pp",
+    "S3-warehouse-23|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S3-warehouse-23"
+  },
+  {
+   "sets": [
+    "pt-S3-warehouse-deep-17-0",
+    "pt-S3-warehouse-deep-17-1",
+    "pt-S3-warehouse-deep-17-2",
+    "pt-S3-warehouse-deep-17-3"
+   ],
+   "candidates": [
+    "S3-warehouse-deep-17|pibt-port",
+    "S3-warehouse-deep-17|lacam-port",
+    "S3-warehouse-deep-17|pp",
+    "S3-warehouse-deep-17|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S3-warehouse-deep-17"
+  },
+  {
+   "sets": [
+    "pt-S3-warehouse-deep-20-0",
+    "pt-S3-warehouse-deep-20-1",
+    "pt-S3-warehouse-deep-20-2",
+    "pt-S3-warehouse-deep-20-3"
+   ],
+   "candidates": [
+    "S3-warehouse-deep-20|pibt-port",
+    "S3-warehouse-deep-20|lacam-port",
+    "S3-warehouse-deep-20|pp",
+    "S3-warehouse-deep-20|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S3-warehouse-deep-20"
+  },
+  {
+   "sets": [
+    "pt-S3-warehouse-deep-23-0",
+    "pt-S3-warehouse-deep-23-1",
+    "pt-S3-warehouse-deep-23-2",
+    "pt-S3-warehouse-deep-23-3"
+   ],
+   "candidates": [
+    "S3-warehouse-deep-23|pibt-port",
+    "S3-warehouse-deep-23|lacam-port",
+    "S3-warehouse-deep-23|pp",
+    "S3-warehouse-deep-23|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S3-warehouse-deep-23"
+  },
+  {
+   "sets": [
+    "pt-S3-warehouse-wide-30-0",
+    "pt-S3-warehouse-wide-30-1",
+    "pt-S3-warehouse-wide-30-2",
+    "pt-S3-warehouse-wide-30-3"
+   ],
+   "candidates": [
+    "S3-warehouse-wide-30|pibt-port",
+    "S3-warehouse-wide-30|lacam-port",
+    "S3-warehouse-wide-30|pp",
+    "S3-warehouse-wide-30|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S3-warehouse-wide-30"
+  },
+  {
+   "sets": [
+    "pt-S3-warehouse-wide-33-0",
+    "pt-S3-warehouse-wide-33-1",
+    "pt-S3-warehouse-wide-33-2",
+    "pt-S3-warehouse-wide-33-3"
+   ],
+   "candidates": [
+    "S3-warehouse-wide-33|pibt-port",
+    "S3-warehouse-wide-33|lacam-port",
+    "S3-warehouse-wide-33|pp",
+    "S3-warehouse-wide-33|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S3-warehouse-wide-33"
+  },
+  {
+   "sets": [
+    "pt-S3-warehouse-wide-36-0",
+    "pt-S3-warehouse-wide-36-1",
+    "pt-S3-warehouse-wide-36-2",
+    "pt-S3-warehouse-wide-36-3"
+   ],
+   "candidates": [
+    "S3-warehouse-wide-36|pibt-port",
+    "S3-warehouse-wide-36|lacam-port",
+    "S3-warehouse-wide-36|pp",
+    "S3-warehouse-wide-36|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S3-warehouse-wide-36"
+  },
+  {
+   "sets": [
+    "pt-S3-warehouse-tight-17-0",
+    "pt-S3-warehouse-tight-17-1",
+    "pt-S3-warehouse-tight-17-2",
+    "pt-S3-warehouse-tight-17-3"
+   ],
+   "candidates": [
+    "S3-warehouse-tight-17|pibt-port",
+    "S3-warehouse-tight-17|lacam-port",
+    "S3-warehouse-tight-17|pp",
+    "S3-warehouse-tight-17|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S3-warehouse-tight-17"
+  },
+  {
+   "sets": [
+    "pt-S3-warehouse-tight-20-0",
+    "pt-S3-warehouse-tight-20-1",
+    "pt-S3-warehouse-tight-20-2",
+    "pt-S3-warehouse-tight-20-3"
+   ],
+   "candidates": [
+    "S3-warehouse-tight-20|pibt-port",
+    "S3-warehouse-tight-20|lacam-port",
+    "S3-warehouse-tight-20|pp",
+    "S3-warehouse-tight-20|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S3-warehouse-tight-20"
+  },
+  {
+   "sets": [
+    "pt-S3-warehouse-tight-23-0",
+    "pt-S3-warehouse-tight-23-1",
+    "pt-S3-warehouse-tight-23-2",
+    "pt-S3-warehouse-tight-23-3"
+   ],
+   "candidates": [
+    "S3-warehouse-tight-23|pibt-port",
+    "S3-warehouse-tight-23|lacam-port",
+    "S3-warehouse-tight-23|pp",
+    "S3-warehouse-tight-23|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S3-warehouse-tight-23"
+  },
+  {
+   "sets": [
+    "pt-S3-rooms-30-0",
+    "pt-S3-rooms-30-1"
+   ],
+   "candidates": [
+    "S3-rooms-30|pibt-port",
+    "S3-rooms-30|lacam-port",
+    "S3-rooms-30|pp",
+    "S3-rooms-30|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S3-rooms-30"
+  },
+  {
+   "sets": [
+    "pt-S3-rooms-33-0",
+    "pt-S3-rooms-33-1"
+   ],
+   "candidates": [
+    "S3-rooms-33|pibt-port",
+    "S3-rooms-33|lacam-port",
+    "S3-rooms-33|pp",
+    "S3-rooms-33|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S3-rooms-33"
+  },
+  {
+   "sets": [
+    "pt-S3-rooms-36-0",
+    "pt-S3-rooms-36-1"
+   ],
+   "candidates": [
+    "S3-rooms-36|pibt-port",
+    "S3-rooms-36|lacam-port",
+    "S3-rooms-36|pp",
+    "S3-rooms-36|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S3-rooms-36"
+  },
+  {
+   "sets": [
+    "pt-S3-blocks-30-0",
+    "pt-S3-blocks-30-1",
+    "pt-S3-blocks-30-2",
+    "pt-S3-blocks-30-3"
+   ],
+   "candidates": [
+    "S3-blocks-30|pibt-port",
+    "S3-blocks-30|lacam-port",
+    "S3-blocks-30|pp",
+    "S3-blocks-30|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S3-blocks-30"
+  },
+  {
+   "sets": [
+    "pt-S3-blocks-33-0",
+    "pt-S3-blocks-33-1",
+    "pt-S3-blocks-33-2",
+    "pt-S3-blocks-33-3"
+   ],
+   "candidates": [
+    "S3-blocks-33|pibt-port",
+    "S3-blocks-33|lacam-port",
+    "S3-blocks-33|pp",
+    "S3-blocks-33|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S3-blocks-33"
+  },
+  {
+   "sets": [
+    "pt-S3-blocks-36-0",
+    "pt-S3-blocks-36-1",
+    "pt-S3-blocks-36-2",
+    "pt-S3-blocks-36-3"
+   ],
+   "candidates": [
+    "S3-blocks-36|pibt-port",
+    "S3-blocks-36|lacam-port",
+    "S3-blocks-36|pp",
+    "S3-blocks-36|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S3-blocks-36"
+  },
+  {
+   "sets": [
+    "pt-S3-scatter-17-0",
+    "pt-S3-scatter-17-1"
+   ],
+   "candidates": [
+    "S3-scatter-17|pibt-port",
+    "S3-scatter-17|lacam-port",
+    "S3-scatter-17|pp",
+    "S3-scatter-17|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S3-scatter-17"
+  },
+  {
+   "sets": [
+    "pt-S3-scatter-20-0",
+    "pt-S3-scatter-20-1"
+   ],
+   "candidates": [
+    "S3-scatter-20|pibt-port",
+    "S3-scatter-20|lacam-port",
+    "S3-scatter-20|pp",
+    "S3-scatter-20|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S3-scatter-20"
+  },
+  {
+   "sets": [
+    "pt-S3-scatter-23-0",
+    "pt-S3-scatter-23-1"
+   ],
+   "candidates": [
+    "S3-scatter-23|pibt-port",
+    "S3-scatter-23|lacam-port",
+    "S3-scatter-23|pp",
+    "S3-scatter-23|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S3-scatter-23"
+  },
+  {
+   "sets": [
+    "pt-S3-maze-4-0",
+    "pt-S3-maze-4-1",
+    "pt-S3-maze-4-2",
+    "pt-S3-maze-4-3"
+   ],
+   "candidates": [
+    "S3-maze-4|pibt-port",
+    "S3-maze-4|lacam-port",
+    "S3-maze-4|pp",
+    "S3-maze-4|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S3-maze-4"
+  },
+  {
+   "sets": [
+    "pt-S3-maze-6-0",
+    "pt-S3-maze-6-1",
+    "pt-S3-maze-6-2",
+    "pt-S3-maze-6-3"
+   ],
+   "candidates": [
+    "S3-maze-6|pibt-port",
+    "S3-maze-6|lacam-port",
+    "S3-maze-6|pp",
+    "S3-maze-6|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S3-maze-6"
+  },
+  {
+   "sets": [
+    "pt-S3-maze-8-0",
+    "pt-S3-maze-8-1",
+    "pt-S3-maze-8-2",
+    "pt-S3-maze-8-3"
+   ],
+   "candidates": [
+    "S3-maze-8|pibt-port",
+    "S3-maze-8|lacam-port",
+    "S3-maze-8|pp",
+    "S3-maze-8|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S3-maze-8"
+  },
+  {
+   "sets": [
+    "pt-S3-maze-11-0",
+    "pt-S3-maze-11-1",
+    "pt-S3-maze-11-2",
+    "pt-S3-maze-11-3"
+   ],
+   "candidates": [
+    "S3-maze-11|pibt-port",
+    "S3-maze-11|lacam-port",
+    "S3-maze-11|pp",
+    "S3-maze-11|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S3-maze-11"
+  },
+  {
+   "sets": [
+    "pt-S3-empty-30-0",
+    "pt-S3-empty-30-1",
+    "pt-S3-empty-30-2",
+    "pt-S3-empty-30-3"
+   ],
+   "candidates": [
+    "S3-empty-30|pibt-port",
+    "S3-empty-30|lacam-port",
+    "S3-empty-30|pp",
+    "S3-empty-30|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S3-empty-30"
+  },
+  {
+   "sets": [
+    "pt-S3-empty-33-0",
+    "pt-S3-empty-33-1",
+    "pt-S3-empty-33-2",
+    "pt-S3-empty-33-3"
+   ],
+   "candidates": [
+    "S3-empty-33|pibt-port",
+    "S3-empty-33|lacam-port",
+    "S3-empty-33|pp",
+    "S3-empty-33|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S3-empty-33"
+  },
+  {
+   "sets": [
+    "pt-S3-empty-36-0",
+    "pt-S3-empty-36-1",
+    "pt-S3-empty-36-2",
+    "pt-S3-empty-36-3"
+   ],
+   "candidates": [
+    "S3-empty-36|pibt-port",
+    "S3-empty-36|lacam-port",
+    "S3-empty-36|pp",
+    "S3-empty-36|pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "setting": "S3-empty-36"
+  }
+ ],
+ "plan": {
+  "S2-warehouse": {
+   "levels": [
+    45,
+    50,
+    55,
+    40,
+    60
+   ],
+   "new": [
+    45,
+    50,
+    55
+   ]
+  },
+  "S2-warehouse-deep": {
+   "levels": [
+    45,
+    50,
+    55,
+    40,
+    60
+   ],
+   "new": [
+    45,
+    50,
+    55
+   ]
+  },
+  "S2-warehouse-wide": {
+   "levels": [
+    45,
+    50,
+    55,
+    40,
+    60
+   ],
+   "new": [
+    45,
+    50,
+    55
+   ]
+  },
+  "S2-warehouse-tight": {
+   "levels": [
+    30,
+    33,
+    36,
+    26,
+    40
+   ],
+   "new": [
+    30,
+    33,
+    36
+   ]
+  },
+  "S2-rooms": {
+   "levels": [
+    30,
+    33,
+    36,
+    26,
+    40
+   ],
+   "new": [
+    30,
+    33,
+    36
+   ]
+  },
+  "S2-blocks": {
+   "levels": [
+    45,
+    50,
+    55,
+    40,
+    60
+   ],
+   "new": [
+    45,
+    50,
+    55
+   ]
+  },
+  "S2-scatter": {
+   "levels": [
+    30,
+    33,
+    36,
+    26,
+    40
+   ],
+   "new": [
+    30,
+    33,
+    36
+   ]
+  },
+  "S2-maze": {
+   "levels": [
+    4,
+    6,
+    8,
+    11
+   ],
+   "new": [
+    4,
+    6,
+    8,
+    11
+   ]
+  },
+  "S2-empty": {
+   "levels": [
+    65,
+    70,
+    75,
+    60,
+    80
+   ],
+   "new": [
+    65,
+    70,
+    75
+   ]
+  },
+  "S3-warehouse": {
+   "levels": [
+    17,
+    20,
+    23,
+    14,
+    26
+   ],
+   "new": [
+    17,
+    20,
+    23
+   ]
+  },
+  "S3-warehouse-deep": {
+   "levels": [
+    17,
+    20,
+    23,
+    14,
+    26
+   ],
+   "new": [
+    17,
+    20,
+    23
+   ]
+  },
+  "S3-warehouse-wide": {
+   "levels": [
+    30,
+    33,
+    36,
+    26,
+    40
+   ],
+   "new": [
+    30,
+    33,
+    36
+   ]
+  },
+  "S3-warehouse-tight": {
+   "levels": [
+    17,
+    20,
+    23,
+    14,
+    26
+   ],
+   "new": [
+    17,
+    20,
+    23
+   ]
+  },
+  "S3-rooms": {
+   "levels": [
+    30,
+    33,
+    36,
+    26,
+    40
+   ],
+   "new": [
+    30,
+    33,
+    36
+   ]
+  },
+  "S3-blocks": {
+   "levels": [
+    30,
+    33,
+    36,
+    26,
+    40
+   ],
+   "new": [
+    30,
+    33,
+    36
+   ]
+  },
+  "S3-scatter": {
+   "levels": [
+    17,
+    20,
+    23,
+    14,
+    26
+   ],
+   "new": [
+    17,
+    20,
+    23
+   ]
+  },
+  "S3-maze": {
+   "levels": [
+    4,
+    6,
+    8,
+    11
+   ],
+   "new": [
+    4,
+    6,
+    8,
+    11
+   ]
+  },
+  "S3-empty": {
+   "levels": [
+    30,
+    33,
+    36,
+    26,
+    40
+   ],
+   "new": [
+    30,
+    33,
+    36
+   ]
+  }
+ }
+}

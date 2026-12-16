@@ -1,0 +1,2500 @@
+{
+ "name": "tune-v1",
+ "code_hash": "b55f96a969",
+ "kind": "tune",
+ "family": "pp_pibt",
+ "sets": {
+  "tune-S1-120-warehouse-random-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "translate4",
+   "fleet": "34x2x2,17x3x2,69x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 36653,
+   "tag": "tune-S1-120-warehouse-random-1",
+   "setting": "S1",
+   "agents": 120,
+   "map_type": "warehouse",
+   "map_seed": 1
+  },
+  "tune-S1-120-warehouse-deep-random-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "translate4",
+   "fleet": "34x2x2,17x3x2,69x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 43206,
+   "tag": "tune-S1-120-warehouse-deep-random-1",
+   "setting": "S1",
+   "agents": 120,
+   "map_type": "warehouse-deep",
+   "map_seed": 1
+  },
+  "tune-S1-120-warehouse-wide-random-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "translate4",
+   "fleet": "34x2x2,17x3x2,69x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 41263,
+   "tag": "tune-S1-120-warehouse-wide-random-1",
+   "setting": "S1",
+   "agents": 120,
+   "map_type": "warehouse-wide",
+   "map_seed": 1
+  },
+  "tune-S1-120-rooms-random-1": {
+   "layout": "data/layouts/suite/rooms_1.json",
+   "motion": "translate4",
+   "fleet": "34x2x2,17x3x2,69x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 46458,
+   "tag": "tune-S1-120-rooms-random-1",
+   "setting": "S1",
+   "agents": 120,
+   "map_type": "rooms",
+   "map_seed": 1
+  },
+  "tune-S1-120-blocks-random-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "translate4",
+   "fleet": "34x2x2,17x3x2,69x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 38375,
+   "tag": "tune-S1-120-blocks-random-1",
+   "setting": "S1",
+   "agents": 120,
+   "map_type": "blocks",
+   "map_seed": 1
+  },
+  "tune-S1-120-maze-random-1": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "translate4",
+   "fleet": "34x2x2,17x3x2,69x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 35052,
+   "tag": "tune-S1-120-maze-random-1",
+   "setting": "S1",
+   "agents": 120,
+   "map_type": "maze",
+   "map_seed": 1
+  },
+  "tune-S1-120-empty-random-1": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "translate4",
+   "fleet": "34x2x2,17x3x2,69x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 48199,
+   "tag": "tune-S1-120-empty-random-1",
+   "setting": "S1",
+   "agents": 120,
+   "map_type": "empty",
+   "map_seed": 1
+  },
+  "tune-S1-120-warehouse-flow-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "translate4",
+   "fleet": "34x2x2,17x3x2,69x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 43852,
+   "tag": "tune-S1-120-warehouse-flow-1",
+   "setting": "S1",
+   "agents": 120,
+   "map_type": "warehouse",
+   "map_seed": 1,
+   "structure": "flow"
+  },
+  "tune-S1-120-warehouse-deep-flow-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "translate4",
+   "fleet": "34x2x2,17x3x2,69x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 47039,
+   "tag": "tune-S1-120-warehouse-deep-flow-1",
+   "setting": "S1",
+   "agents": 120,
+   "map_type": "warehouse-deep",
+   "map_seed": 1,
+   "structure": "flow"
+  },
+  "tune-S1-120-warehouse-wide-flow-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "translate4",
+   "fleet": "34x2x2,17x3x2,69x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 37543,
+   "tag": "tune-S1-120-warehouse-wide-flow-1",
+   "setting": "S1",
+   "agents": 120,
+   "map_type": "warehouse-wide",
+   "map_seed": 1,
+   "structure": "flow"
+  },
+  "tune-S1-120-rooms-flow-1": {
+   "layout": "data/layouts/suite/rooms_1.json",
+   "motion": "translate4",
+   "fleet": "34x2x2,17x3x2,69x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 34165,
+   "tag": "tune-S1-120-rooms-flow-1",
+   "setting": "S1",
+   "agents": 120,
+   "map_type": "rooms",
+   "map_seed": 1,
+   "structure": "flow"
+  },
+  "tune-S1-120-blocks-flow-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "translate4",
+   "fleet": "34x2x2,17x3x2,69x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 36813,
+   "tag": "tune-S1-120-blocks-flow-1",
+   "setting": "S1",
+   "agents": 120,
+   "map_type": "blocks",
+   "map_seed": 1,
+   "structure": "flow"
+  },
+  "tune-S1-120-maze-flow-1": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "translate4",
+   "fleet": "34x2x2,17x3x2,69x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 33674,
+   "tag": "tune-S1-120-maze-flow-1",
+   "setting": "S1",
+   "agents": 120,
+   "map_type": "maze",
+   "map_seed": 1,
+   "structure": "flow"
+  },
+  "tune-S1-120-empty-flow-1": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "translate4",
+   "fleet": "34x2x2,17x3x2,69x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 48288,
+   "tag": "tune-S1-120-empty-flow-1",
+   "setting": "S1",
+   "agents": 120,
+   "map_type": "empty",
+   "map_seed": 1,
+   "structure": "flow"
+  },
+  "tune-S1-120-warehouse-swap-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "translate4",
+   "fleet": "34x2x2,17x3x2,69x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 41009,
+   "tag": "tune-S1-120-warehouse-swap-1",
+   "setting": "S1",
+   "agents": 120,
+   "map_type": "warehouse",
+   "map_seed": 1,
+   "structure": "swap"
+  },
+  "tune-S1-120-warehouse-deep-swap-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "translate4",
+   "fleet": "34x2x2,17x3x2,69x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 42082,
+   "tag": "tune-S1-120-warehouse-deep-swap-1",
+   "setting": "S1",
+   "agents": 120,
+   "map_type": "warehouse-deep",
+   "map_seed": 1,
+   "structure": "swap"
+  },
+  "tune-S1-120-warehouse-wide-swap-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "translate4",
+   "fleet": "34x2x2,17x3x2,69x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 36762,
+   "tag": "tune-S1-120-warehouse-wide-swap-1",
+   "setting": "S1",
+   "agents": 120,
+   "map_type": "warehouse-wide",
+   "map_seed": 1,
+   "structure": "swap"
+  },
+  "tune-S1-120-rooms-swap-1": {
+   "layout": "data/layouts/suite/rooms_1.json",
+   "motion": "translate4",
+   "fleet": "34x2x2,17x3x2,69x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 45640,
+   "tag": "tune-S1-120-rooms-swap-1",
+   "setting": "S1",
+   "agents": 120,
+   "map_type": "rooms",
+   "map_seed": 1,
+   "structure": "swap"
+  },
+  "tune-S1-120-blocks-swap-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "translate4",
+   "fleet": "34x2x2,17x3x2,69x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 50896,
+   "tag": "tune-S1-120-blocks-swap-1",
+   "setting": "S1",
+   "agents": 120,
+   "map_type": "blocks",
+   "map_seed": 1,
+   "structure": "swap"
+  },
+  "tune-S1-120-maze-swap-1": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "translate4",
+   "fleet": "34x2x2,17x3x2,69x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 45367,
+   "tag": "tune-S1-120-maze-swap-1",
+   "setting": "S1",
+   "agents": 120,
+   "map_type": "maze",
+   "map_seed": 1,
+   "structure": "swap"
+  },
+  "tune-S2-40-warehouse-random-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "11x2x2,6x3x2,23x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 43733,
+   "tag": "tune-S2-40-warehouse-random-1",
+   "setting": "S2",
+   "agents": 40,
+   "map_type": "warehouse",
+   "map_seed": 1
+  },
+  "tune-S2-40-warehouse-deep-random-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "11x2x2,6x3x2,23x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 41082,
+   "tag": "tune-S2-40-warehouse-deep-random-1",
+   "setting": "S2",
+   "agents": 40,
+   "map_type": "warehouse-deep",
+   "map_seed": 1
+  },
+  "tune-S2-40-warehouse-wide-random-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "11x2x2,6x3x2,23x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 34867,
+   "tag": "tune-S2-40-warehouse-wide-random-1",
+   "setting": "S2",
+   "agents": 40,
+   "map_type": "warehouse-wide",
+   "map_seed": 1
+  },
+  "tune-S2-40-rooms-random-1": {
+   "layout": "data/layouts/suite/rooms_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "11x2x2,6x3x2,23x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 36128,
+   "tag": "tune-S2-40-rooms-random-1",
+   "setting": "S2",
+   "agents": 40,
+   "map_type": "rooms",
+   "map_seed": 1
+  },
+  "tune-S2-40-blocks-random-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "11x2x2,6x3x2,23x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 48409,
+   "tag": "tune-S2-40-blocks-random-1",
+   "setting": "S2",
+   "agents": 40,
+   "map_type": "blocks",
+   "map_seed": 1
+  },
+  "tune-S2-40-maze-random-1": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "11x2x2,6x3x2,23x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 34798,
+   "tag": "tune-S2-40-maze-random-1",
+   "setting": "S2",
+   "agents": 40,
+   "map_type": "maze",
+   "map_seed": 1
+  },
+  "tune-S2-40-empty-random-1": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "11x2x2,6x3x2,23x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 34685,
+   "tag": "tune-S2-40-empty-random-1",
+   "setting": "S2",
+   "agents": 40,
+   "map_type": "empty",
+   "map_seed": 1
+  },
+  "tune-S2-40-warehouse-flow-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "11x2x2,6x3x2,23x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 50867,
+   "tag": "tune-S2-40-warehouse-flow-1",
+   "setting": "S2",
+   "agents": 40,
+   "map_type": "warehouse",
+   "map_seed": 1,
+   "structure": "flow"
+  },
+  "tune-S2-40-warehouse-deep-flow-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "11x2x2,6x3x2,23x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 41624,
+   "tag": "tune-S2-40-warehouse-deep-flow-1",
+   "setting": "S2",
+   "agents": 40,
+   "map_type": "warehouse-deep",
+   "map_seed": 1,
+   "structure": "flow"
+  },
+  "tune-S2-40-warehouse-wide-flow-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "11x2x2,6x3x2,23x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 49440,
+   "tag": "tune-S2-40-warehouse-wide-flow-1",
+   "setting": "S2",
+   "agents": 40,
+   "map_type": "warehouse-wide",
+   "map_seed": 1,
+   "structure": "flow"
+  },
+  "tune-S2-40-rooms-flow-1": {
+   "layout": "data/layouts/suite/rooms_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "11x2x2,6x3x2,23x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 36935,
+   "tag": "tune-S2-40-rooms-flow-1",
+   "setting": "S2",
+   "agents": 40,
+   "map_type": "rooms",
+   "map_seed": 1,
+   "structure": "flow"
+  },
+  "tune-S2-40-blocks-flow-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "11x2x2,6x3x2,23x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 38351,
+   "tag": "tune-S2-40-blocks-flow-1",
+   "setting": "S2",
+   "agents": 40,
+   "map_type": "blocks",
+   "map_seed": 1,
+   "structure": "flow"
+  },
+  "tune-S2-40-maze-flow-1": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "11x2x2,6x3x2,23x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 40756,
+   "tag": "tune-S2-40-maze-flow-1",
+   "setting": "S2",
+   "agents": 40,
+   "map_type": "maze",
+   "map_seed": 1,
+   "structure": "flow"
+  },
+  "tune-S2-40-empty-flow-1": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "11x2x2,6x3x2,23x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 46194,
+   "tag": "tune-S2-40-empty-flow-1",
+   "setting": "S2",
+   "agents": 40,
+   "map_type": "empty",
+   "map_seed": 1,
+   "structure": "flow"
+  },
+  "tune-S2-40-warehouse-swap-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "11x2x2,6x3x2,23x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 43406,
+   "tag": "tune-S2-40-warehouse-swap-1",
+   "setting": "S2",
+   "agents": 40,
+   "map_type": "warehouse",
+   "map_seed": 1,
+   "structure": "swap"
+  },
+  "tune-S2-40-warehouse-deep-swap-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "11x2x2,6x3x2,23x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 52805,
+   "tag": "tune-S2-40-warehouse-deep-swap-1",
+   "setting": "S2",
+   "agents": 40,
+   "map_type": "warehouse-deep",
+   "map_seed": 1,
+   "structure": "swap"
+  },
+  "tune-S2-40-warehouse-wide-swap-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "11x2x2,6x3x2,23x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 41949,
+   "tag": "tune-S2-40-warehouse-wide-swap-1",
+   "setting": "S2",
+   "agents": 40,
+   "map_type": "warehouse-wide",
+   "map_seed": 1,
+   "structure": "swap"
+  },
+  "tune-S2-40-rooms-swap-1": {
+   "layout": "data/layouts/suite/rooms_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "11x2x2,6x3x2,23x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 43738,
+   "tag": "tune-S2-40-rooms-swap-1",
+   "setting": "S2",
+   "agents": 40,
+   "map_type": "rooms",
+   "map_seed": 1,
+   "structure": "swap"
+  },
+  "tune-S2-40-blocks-swap-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "11x2x2,6x3x2,23x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 33906,
+   "tag": "tune-S2-40-blocks-swap-1",
+   "setting": "S2",
+   "agents": 40,
+   "map_type": "blocks",
+   "map_seed": 1,
+   "structure": "swap"
+  },
+  "tune-S2-40-maze-swap-1": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "11x2x2,6x3x2,23x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 43177,
+   "tag": "tune-S2-40-maze-swap-1",
+   "setting": "S2",
+   "agents": 40,
+   "map_type": "maze",
+   "map_seed": 1,
+   "structure": "swap"
+  },
+  "tune-S3-26-warehouse-random-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,4x3x2,15x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 33106,
+   "tag": "tune-S3-26-warehouse-random-1",
+   "setting": "S3",
+   "agents": 26,
+   "map_type": "warehouse",
+   "map_seed": 1
+  },
+  "tune-S3-26-warehouse-deep-random-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,4x3x2,15x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 52064,
+   "tag": "tune-S3-26-warehouse-deep-random-1",
+   "setting": "S3",
+   "agents": 26,
+   "map_type": "warehouse-deep",
+   "map_seed": 1
+  },
+  "tune-S3-26-warehouse-wide-random-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,4x3x2,15x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 46345,
+   "tag": "tune-S3-26-warehouse-wide-random-1",
+   "setting": "S3",
+   "agents": 26,
+   "map_type": "warehouse-wide",
+   "map_seed": 1
+  },
+  "tune-S3-26-rooms-random-1": {
+   "layout": "data/layouts/suite/rooms_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,4x3x2,15x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 44628,
+   "tag": "tune-S3-26-rooms-random-1",
+   "setting": "S3",
+   "agents": 26,
+   "map_type": "rooms",
+   "map_seed": 1
+  },
+  "tune-S3-26-blocks-random-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,4x3x2,15x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 51938,
+   "tag": "tune-S3-26-blocks-random-1",
+   "setting": "S3",
+   "agents": 26,
+   "map_type": "blocks",
+   "map_seed": 1
+  },
+  "tune-S3-26-maze-random-1": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,4x3x2,15x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 43321,
+   "tag": "tune-S3-26-maze-random-1",
+   "setting": "S3",
+   "agents": 26,
+   "map_type": "maze",
+   "map_seed": 1
+  },
+  "tune-S3-26-empty-random-1": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,4x3x2,15x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 42473,
+   "tag": "tune-S3-26-empty-random-1",
+   "setting": "S3",
+   "agents": 26,
+   "map_type": "empty",
+   "map_seed": 1
+  },
+  "tune-S3-26-warehouse-flow-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,4x3x2,15x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 33323,
+   "tag": "tune-S3-26-warehouse-flow-1",
+   "setting": "S3",
+   "agents": 26,
+   "map_type": "warehouse",
+   "map_seed": 1,
+   "structure": "flow"
+  },
+  "tune-S3-26-warehouse-deep-flow-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,4x3x2,15x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 46133,
+   "tag": "tune-S3-26-warehouse-deep-flow-1",
+   "setting": "S3",
+   "agents": 26,
+   "map_type": "warehouse-deep",
+   "map_seed": 1,
+   "structure": "flow"
+  },
+  "tune-S3-26-warehouse-wide-flow-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,4x3x2,15x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 35917,
+   "tag": "tune-S3-26-warehouse-wide-flow-1",
+   "setting": "S3",
+   "agents": 26,
+   "map_type": "warehouse-wide",
+   "map_seed": 1,
+   "structure": "flow"
+  },
+  "tune-S3-26-rooms-flow-1": {
+   "layout": "data/layouts/suite/rooms_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,4x3x2,15x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 47936,
+   "tag": "tune-S3-26-rooms-flow-1",
+   "setting": "S3",
+   "agents": 26,
+   "map_type": "rooms",
+   "map_seed": 1,
+   "structure": "flow"
+  },
+  "tune-S3-26-blocks-flow-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,4x3x2,15x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 47768,
+   "tag": "tune-S3-26-blocks-flow-1",
+   "setting": "S3",
+   "agents": 26,
+   "map_type": "blocks",
+   "map_seed": 1,
+   "structure": "flow"
+  },
+  "tune-S3-26-maze-flow-1": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,4x3x2,15x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 34686,
+   "tag": "tune-S3-26-maze-flow-1",
+   "setting": "S3",
+   "agents": 26,
+   "map_type": "maze",
+   "map_seed": 1,
+   "structure": "flow"
+  },
+  "tune-S3-26-empty-flow-1": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,4x3x2,15x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 42549,
+   "tag": "tune-S3-26-empty-flow-1",
+   "setting": "S3",
+   "agents": 26,
+   "map_type": "empty",
+   "map_seed": 1,
+   "structure": "flow"
+  },
+  "tune-S3-26-warehouse-swap-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,4x3x2,15x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 52758,
+   "tag": "tune-S3-26-warehouse-swap-1",
+   "setting": "S3",
+   "agents": 26,
+   "map_type": "warehouse",
+   "map_seed": 1,
+   "structure": "swap"
+  },
+  "tune-S3-26-warehouse-deep-swap-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,4x3x2,15x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 47720,
+   "tag": "tune-S3-26-warehouse-deep-swap-1",
+   "setting": "S3",
+   "agents": 26,
+   "map_type": "warehouse-deep",
+   "map_seed": 1,
+   "structure": "swap"
+  },
+  "tune-S3-26-warehouse-wide-swap-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,4x3x2,15x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 41712,
+   "tag": "tune-S3-26-warehouse-wide-swap-1",
+   "setting": "S3",
+   "agents": 26,
+   "map_type": "warehouse-wide",
+   "map_seed": 1,
+   "structure": "swap"
+  },
+  "tune-S3-26-rooms-swap-1": {
+   "layout": "data/layouts/suite/rooms_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,4x3x2,15x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 49821,
+   "tag": "tune-S3-26-rooms-swap-1",
+   "setting": "S3",
+   "agents": 26,
+   "map_type": "rooms",
+   "map_seed": 1,
+   "structure": "swap"
+  },
+  "tune-S3-26-blocks-swap-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,4x3x2,15x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 36389,
+   "tag": "tune-S3-26-blocks-swap-1",
+   "setting": "S3",
+   "agents": 26,
+   "map_type": "blocks",
+   "map_seed": 1,
+   "structure": "swap"
+  },
+  "tune-S3-26-maze-swap-1": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,4x3x2,15x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 51203,
+   "tag": "tune-S3-26-maze-swap-1",
+   "setting": "S3",
+   "agents": 26,
+   "map_type": "maze",
+   "map_seed": 1,
+   "structure": "swap"
+  },
+  "tune-R-100-warehouse-random-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "translate4",
+   "fleet": "29x2x2,14x3x3,57x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 44604,
+   "tag": "tune-R-100-warehouse-random-1",
+   "setting": "R",
+   "agents": 100,
+   "map_type": "warehouse",
+   "map_seed": 1
+  },
+  "tune-R-100-warehouse-deep-random-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "translate4",
+   "fleet": "29x2x2,14x3x3,57x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 37729,
+   "tag": "tune-R-100-warehouse-deep-random-1",
+   "setting": "R",
+   "agents": 100,
+   "map_type": "warehouse-deep",
+   "map_seed": 1
+  },
+  "tune-R-100-warehouse-wide-random-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "translate4",
+   "fleet": "29x2x2,14x3x3,57x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 36904,
+   "tag": "tune-R-100-warehouse-wide-random-1",
+   "setting": "R",
+   "agents": 100,
+   "map_type": "warehouse-wide",
+   "map_seed": 1
+  },
+  "tune-R-100-rooms-random-1": {
+   "layout": "data/layouts/suite/rooms_1.json",
+   "motion": "translate4",
+   "fleet": "29x2x2,14x3x3,57x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 40495,
+   "tag": "tune-R-100-rooms-random-1",
+   "setting": "R",
+   "agents": 100,
+   "map_type": "rooms",
+   "map_seed": 1
+  },
+  "tune-R-100-blocks-random-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "translate4",
+   "fleet": "29x2x2,14x3x3,57x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 50120,
+   "tag": "tune-R-100-blocks-random-1",
+   "setting": "R",
+   "agents": 100,
+   "map_type": "blocks",
+   "map_seed": 1
+  },
+  "tune-R-100-maze-random-1": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "translate4",
+   "fleet": "29x2x2,14x3x3,57x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 47277,
+   "tag": "tune-R-100-maze-random-1",
+   "setting": "R",
+   "agents": 100,
+   "map_type": "maze",
+   "map_seed": 1
+  },
+  "tune-R-100-empty-random-1": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "translate4",
+   "fleet": "29x2x2,14x3x3,57x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 51442,
+   "tag": "tune-R-100-empty-random-1",
+   "setting": "R",
+   "agents": 100,
+   "map_type": "empty",
+   "map_seed": 1
+  },
+  "tune-R-100-warehouse-flow-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "translate4",
+   "fleet": "29x2x2,14x3x3,57x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 36909,
+   "tag": "tune-R-100-warehouse-flow-1",
+   "setting": "R",
+   "agents": 100,
+   "map_type": "warehouse",
+   "map_seed": 1,
+   "structure": "flow"
+  },
+  "tune-R-100-warehouse-deep-flow-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "translate4",
+   "fleet": "29x2x2,14x3x3,57x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 40790,
+   "tag": "tune-R-100-warehouse-deep-flow-1",
+   "setting": "R",
+   "agents": 100,
+   "map_type": "warehouse-deep",
+   "map_seed": 1,
+   "structure": "flow"
+  },
+  "tune-R-100-warehouse-wide-flow-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "translate4",
+   "fleet": "29x2x2,14x3x3,57x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 49006,
+   "tag": "tune-R-100-warehouse-wide-flow-1",
+   "setting": "R",
+   "agents": 100,
+   "map_type": "warehouse-wide",
+   "map_seed": 1,
+   "structure": "flow"
+  },
+  "tune-R-100-rooms-flow-1": {
+   "layout": "data/layouts/suite/rooms_1.json",
+   "motion": "translate4",
+   "fleet": "29x2x2,14x3x3,57x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 36011,
+   "tag": "tune-R-100-rooms-flow-1",
+   "setting": "R",
+   "agents": 100,
+   "map_type": "rooms",
+   "map_seed": 1,
+   "structure": "flow"
+  },
+  "tune-R-100-blocks-flow-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "translate4",
+   "fleet": "29x2x2,14x3x3,57x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 42828,
+   "tag": "tune-R-100-blocks-flow-1",
+   "setting": "R",
+   "agents": 100,
+   "map_type": "blocks",
+   "map_seed": 1,
+   "structure": "flow"
+  },
+  "tune-R-100-maze-flow-1": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "translate4",
+   "fleet": "29x2x2,14x3x3,57x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 38435,
+   "tag": "tune-R-100-maze-flow-1",
+   "setting": "R",
+   "agents": 100,
+   "map_type": "maze",
+   "map_seed": 1,
+   "structure": "flow"
+  },
+  "tune-R-100-empty-flow-1": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "translate4",
+   "fleet": "29x2x2,14x3x3,57x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 34398,
+   "tag": "tune-R-100-empty-flow-1",
+   "setting": "R",
+   "agents": 100,
+   "map_type": "empty",
+   "map_seed": 1,
+   "structure": "flow"
+  },
+  "tune-R-100-warehouse-swap-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "translate4",
+   "fleet": "29x2x2,14x3x3,57x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 38448,
+   "tag": "tune-R-100-warehouse-swap-1",
+   "setting": "R",
+   "agents": 100,
+   "map_type": "warehouse",
+   "map_seed": 1,
+   "structure": "swap"
+  },
+  "tune-R-100-warehouse-deep-swap-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "translate4",
+   "fleet": "29x2x2,14x3x3,57x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 46731,
+   "tag": "tune-R-100-warehouse-deep-swap-1",
+   "setting": "R",
+   "agents": 100,
+   "map_type": "warehouse-deep",
+   "map_seed": 1,
+   "structure": "swap"
+  },
+  "tune-R-100-warehouse-wide-swap-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "translate4",
+   "fleet": "29x2x2,14x3x3,57x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 50771,
+   "tag": "tune-R-100-warehouse-wide-swap-1",
+   "setting": "R",
+   "agents": 100,
+   "map_type": "warehouse-wide",
+   "map_seed": 1,
+   "structure": "swap"
+  },
+  "tune-R-100-rooms-swap-1": {
+   "layout": "data/layouts/suite/rooms_1.json",
+   "motion": "translate4",
+   "fleet": "29x2x2,14x3x3,57x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 47510,
+   "tag": "tune-R-100-rooms-swap-1",
+   "setting": "R",
+   "agents": 100,
+   "map_type": "rooms",
+   "map_seed": 1,
+   "structure": "swap"
+  },
+  "tune-R-100-blocks-swap-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "translate4",
+   "fleet": "29x2x2,14x3x3,57x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 46993,
+   "tag": "tune-R-100-blocks-swap-1",
+   "setting": "R",
+   "agents": 100,
+   "map_type": "blocks",
+   "map_seed": 1,
+   "structure": "swap"
+  },
+  "tune-R-100-maze-swap-1": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "translate4",
+   "fleet": "29x2x2,14x3x3,57x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 38110,
+   "tag": "tune-R-100-maze-swap-1",
+   "setting": "R",
+   "agents": 100,
+   "map_type": "maze",
+   "map_seed": 1,
+   "structure": "swap"
+  }
+ },
+ "candidates": {
+  "tune-S1-120|default": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "tune-S1-120",
+    "role": "config"
+   }
+  },
+  "tune-S1-120|attempts=2;first_share=0.05;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 2,
+    "first_share": 0.05,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-S1-120",
+    "role": "config"
+   }
+  },
+  "tune-S1-120|attempts=2;first_share=0.05;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 2,
+    "first_share": 0.05,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-S1-120",
+    "role": "config"
+   }
+  },
+  "tune-S1-120|attempts=2;first_share=0.2;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 2,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-S1-120",
+    "role": "config"
+   }
+  },
+  "tune-S1-120|attempts=2;first_share=0.2;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 2,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-S1-120",
+    "role": "config"
+   }
+  },
+  "tune-S1-120|attempts=2;first_share=0.5;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 2,
+    "first_share": 0.5,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-S1-120",
+    "role": "config"
+   }
+  },
+  "tune-S1-120|attempts=2;first_share=0.5;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 2,
+    "first_share": 0.5,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-S1-120",
+    "role": "config"
+   }
+  },
+  "tune-S1-120|attempts=5;first_share=0.05;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 5,
+    "first_share": 0.05,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-S1-120",
+    "role": "config"
+   }
+  },
+  "tune-S1-120|attempts=5;first_share=0.05;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 5,
+    "first_share": 0.05,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-S1-120",
+    "role": "config"
+   }
+  },
+  "tune-S1-120|attempts=5;first_share=0.2;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 5,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-S1-120",
+    "role": "config"
+   }
+  },
+  "tune-S1-120|attempts=5;first_share=0.2;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 5,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-S1-120",
+    "role": "config"
+   }
+  },
+  "tune-S1-120|attempts=5;first_share=0.5;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 5,
+    "first_share": 0.5,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-S1-120",
+    "role": "config"
+   }
+  },
+  "tune-S1-120|attempts=5;first_share=0.5;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 5,
+    "first_share": 0.5,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-S1-120",
+    "role": "config"
+   }
+  },
+  "tune-S1-120|attempts=10;first_share=0.05;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.05,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-S1-120",
+    "role": "config"
+   }
+  },
+  "tune-S1-120|attempts=10;first_share=0.05;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.05,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-S1-120",
+    "role": "config"
+   }
+  },
+  "tune-S1-120|attempts=10;first_share=0.2;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-S1-120",
+    "role": "config"
+   }
+  },
+  "tune-S1-120|attempts=10;first_share=0.2;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-S1-120",
+    "role": "config"
+   }
+  },
+  "tune-S1-120|attempts=10;first_share=0.5;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.5,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-S1-120",
+    "role": "config"
+   }
+  },
+  "tune-S1-120|attempts=10;first_share=0.5;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.5,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-S1-120",
+    "role": "config"
+   }
+  },
+  "tune-S2-40|default": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "tune-S2-40",
+    "role": "config"
+   }
+  },
+  "tune-S2-40|attempts=2;first_share=0.05;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 2,
+    "first_share": 0.05,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-S2-40",
+    "role": "config"
+   }
+  },
+  "tune-S2-40|attempts=2;first_share=0.05;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 2,
+    "first_share": 0.05,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-S2-40",
+    "role": "config"
+   }
+  },
+  "tune-S2-40|attempts=2;first_share=0.2;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 2,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-S2-40",
+    "role": "config"
+   }
+  },
+  "tune-S2-40|attempts=2;first_share=0.2;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 2,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-S2-40",
+    "role": "config"
+   }
+  },
+  "tune-S2-40|attempts=2;first_share=0.5;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 2,
+    "first_share": 0.5,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-S2-40",
+    "role": "config"
+   }
+  },
+  "tune-S2-40|attempts=2;first_share=0.5;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 2,
+    "first_share": 0.5,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-S2-40",
+    "role": "config"
+   }
+  },
+  "tune-S2-40|attempts=5;first_share=0.05;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 5,
+    "first_share": 0.05,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-S2-40",
+    "role": "config"
+   }
+  },
+  "tune-S2-40|attempts=5;first_share=0.05;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 5,
+    "first_share": 0.05,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-S2-40",
+    "role": "config"
+   }
+  },
+  "tune-S2-40|attempts=5;first_share=0.2;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 5,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-S2-40",
+    "role": "config"
+   }
+  },
+  "tune-S2-40|attempts=5;first_share=0.2;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 5,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-S2-40",
+    "role": "config"
+   }
+  },
+  "tune-S2-40|attempts=5;first_share=0.5;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 5,
+    "first_share": 0.5,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-S2-40",
+    "role": "config"
+   }
+  },
+  "tune-S2-40|attempts=5;first_share=0.5;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 5,
+    "first_share": 0.5,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-S2-40",
+    "role": "config"
+   }
+  },
+  "tune-S2-40|attempts=10;first_share=0.05;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.05,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-S2-40",
+    "role": "config"
+   }
+  },
+  "tune-S2-40|attempts=10;first_share=0.05;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.05,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-S2-40",
+    "role": "config"
+   }
+  },
+  "tune-S2-40|attempts=10;first_share=0.2;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-S2-40",
+    "role": "config"
+   }
+  },
+  "tune-S2-40|attempts=10;first_share=0.2;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-S2-40",
+    "role": "config"
+   }
+  },
+  "tune-S2-40|attempts=10;first_share=0.5;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.5,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-S2-40",
+    "role": "config"
+   }
+  },
+  "tune-S2-40|attempts=10;first_share=0.5;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.5,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-S2-40",
+    "role": "config"
+   }
+  },
+  "tune-S3-26|default": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "tune-S3-26",
+    "role": "config"
+   }
+  },
+  "tune-S3-26|attempts=2;first_share=0.05;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 2,
+    "first_share": 0.05,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-S3-26",
+    "role": "config"
+   }
+  },
+  "tune-S3-26|attempts=2;first_share=0.05;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 2,
+    "first_share": 0.05,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-S3-26",
+    "role": "config"
+   }
+  },
+  "tune-S3-26|attempts=2;first_share=0.2;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 2,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-S3-26",
+    "role": "config"
+   }
+  },
+  "tune-S3-26|attempts=2;first_share=0.2;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 2,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-S3-26",
+    "role": "config"
+   }
+  },
+  "tune-S3-26|attempts=2;first_share=0.5;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 2,
+    "first_share": 0.5,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-S3-26",
+    "role": "config"
+   }
+  },
+  "tune-S3-26|attempts=2;first_share=0.5;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 2,
+    "first_share": 0.5,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-S3-26",
+    "role": "config"
+   }
+  },
+  "tune-S3-26|attempts=5;first_share=0.05;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 5,
+    "first_share": 0.05,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-S3-26",
+    "role": "config"
+   }
+  },
+  "tune-S3-26|attempts=5;first_share=0.05;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 5,
+    "first_share": 0.05,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-S3-26",
+    "role": "config"
+   }
+  },
+  "tune-S3-26|attempts=5;first_share=0.2;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 5,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-S3-26",
+    "role": "config"
+   }
+  },
+  "tune-S3-26|attempts=5;first_share=0.2;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 5,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-S3-26",
+    "role": "config"
+   }
+  },
+  "tune-S3-26|attempts=5;first_share=0.5;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 5,
+    "first_share": 0.5,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-S3-26",
+    "role": "config"
+   }
+  },
+  "tune-S3-26|attempts=5;first_share=0.5;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 5,
+    "first_share": 0.5,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-S3-26",
+    "role": "config"
+   }
+  },
+  "tune-S3-26|attempts=10;first_share=0.05;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.05,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-S3-26",
+    "role": "config"
+   }
+  },
+  "tune-S3-26|attempts=10;first_share=0.05;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.05,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-S3-26",
+    "role": "config"
+   }
+  },
+  "tune-S3-26|attempts=10;first_share=0.2;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-S3-26",
+    "role": "config"
+   }
+  },
+  "tune-S3-26|attempts=10;first_share=0.2;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-S3-26",
+    "role": "config"
+   }
+  },
+  "tune-S3-26|attempts=10;first_share=0.5;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.5,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-S3-26",
+    "role": "config"
+   }
+  },
+  "tune-S3-26|attempts=10;first_share=0.5;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.5,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-S3-26",
+    "role": "config"
+   }
+  },
+  "tune-R-100|default": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "tune-R-100",
+    "role": "config"
+   }
+  },
+  "tune-R-100|attempts=2;first_share=0.05;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 2,
+    "first_share": 0.05,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-R-100",
+    "role": "config"
+   }
+  },
+  "tune-R-100|attempts=2;first_share=0.05;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 2,
+    "first_share": 0.05,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-R-100",
+    "role": "config"
+   }
+  },
+  "tune-R-100|attempts=2;first_share=0.2;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 2,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-R-100",
+    "role": "config"
+   }
+  },
+  "tune-R-100|attempts=2;first_share=0.2;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 2,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-R-100",
+    "role": "config"
+   }
+  },
+  "tune-R-100|attempts=2;first_share=0.5;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 2,
+    "first_share": 0.5,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-R-100",
+    "role": "config"
+   }
+  },
+  "tune-R-100|attempts=2;first_share=0.5;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 2,
+    "first_share": 0.5,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-R-100",
+    "role": "config"
+   }
+  },
+  "tune-R-100|attempts=5;first_share=0.05;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 5,
+    "first_share": 0.05,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-R-100",
+    "role": "config"
+   }
+  },
+  "tune-R-100|attempts=5;first_share=0.05;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 5,
+    "first_share": 0.05,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-R-100",
+    "role": "config"
+   }
+  },
+  "tune-R-100|attempts=5;first_share=0.2;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 5,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-R-100",
+    "role": "config"
+   }
+  },
+  "tune-R-100|attempts=5;first_share=0.2;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 5,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-R-100",
+    "role": "config"
+   }
+  },
+  "tune-R-100|attempts=5;first_share=0.5;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 5,
+    "first_share": 0.5,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-R-100",
+    "role": "config"
+   }
+  },
+  "tune-R-100|attempts=5;first_share=0.5;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 5,
+    "first_share": 0.5,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-R-100",
+    "role": "config"
+   }
+  },
+  "tune-R-100|attempts=10;first_share=0.05;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.05,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-R-100",
+    "role": "config"
+   }
+  },
+  "tune-R-100|attempts=10;first_share=0.05;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.05,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-R-100",
+    "role": "config"
+   }
+  },
+  "tune-R-100|attempts=10;first_share=0.2;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-R-100",
+    "role": "config"
+   }
+  },
+  "tune-R-100|attempts=10;first_share=0.2;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.2,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-R-100",
+    "role": "config"
+   }
+  },
+  "tune-R-100|attempts=10;first_share=0.5;max_expansions=20000;retry=5": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.5,
+    "max_expansions": 20000,
+    "retry": 5
+   },
+   "meta": {
+    "setting": "tune-R-100",
+    "role": "config"
+   }
+  },
+  "tune-R-100|attempts=10;first_share=0.5;max_expansions=20000;retry=10": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {
+    "attempts": 10,
+    "first_share": 0.5,
+    "max_expansions": 20000,
+    "retry": 10
+   },
+   "meta": {
+    "setting": "tune-R-100",
+    "role": "config"
+   }
+  }
+ },
+ "groups": [
+  {
+   "sets": [
+    "tune-S1-120-warehouse-random-1",
+    "tune-S1-120-warehouse-deep-random-1",
+    "tune-S1-120-warehouse-wide-random-1",
+    "tune-S1-120-rooms-random-1",
+    "tune-S1-120-blocks-random-1",
+    "tune-S1-120-maze-random-1",
+    "tune-S1-120-empty-random-1",
+    "tune-S1-120-warehouse-flow-1",
+    "tune-S1-120-warehouse-deep-flow-1",
+    "tune-S1-120-warehouse-wide-flow-1",
+    "tune-S1-120-rooms-flow-1",
+    "tune-S1-120-blocks-flow-1",
+    "tune-S1-120-maze-flow-1",
+    "tune-S1-120-empty-flow-1",
+    "tune-S1-120-warehouse-swap-1",
+    "tune-S1-120-warehouse-deep-swap-1",
+    "tune-S1-120-warehouse-wide-swap-1",
+    "tune-S1-120-rooms-swap-1",
+    "tune-S1-120-blocks-swap-1",
+    "tune-S1-120-maze-swap-1"
+   ],
+   "candidates": [
+    "tune-S1-120|default",
+    "tune-S1-120|attempts=2;first_share=0.05;max_expansions=20000;retry=5",
+    "tune-S1-120|attempts=2;first_share=0.05;max_expansions=20000;retry=10",
+    "tune-S1-120|attempts=2;first_share=0.2;max_expansions=20000;retry=5",
+    "tune-S1-120|attempts=2;first_share=0.2;max_expansions=20000;retry=10",
+    "tune-S1-120|attempts=2;first_share=0.5;max_expansions=20000;retry=5",
+    "tune-S1-120|attempts=2;first_share=0.5;max_expansions=20000;retry=10",
+    "tune-S1-120|attempts=5;first_share=0.05;max_expansions=20000;retry=5",
+    "tune-S1-120|attempts=5;first_share=0.05;max_expansions=20000;retry=10",
+    "tune-S1-120|attempts=5;first_share=0.2;max_expansions=20000;retry=5",
+    "tune-S1-120|attempts=5;first_share=0.2;max_expansions=20000;retry=10",
+    "tune-S1-120|attempts=5;first_share=0.5;max_expansions=20000;retry=5",
+    "tune-S1-120|attempts=5;first_share=0.5;max_expansions=20000;retry=10",
+    "tune-S1-120|attempts=10;first_share=0.05;max_expansions=20000;retry=5",
+    "tune-S1-120|attempts=10;first_share=0.05;max_expansions=20000;retry=10",
+    "tune-S1-120|attempts=10;first_share=0.2;max_expansions=20000;retry=5",
+    "tune-S1-120|attempts=10;first_share=0.2;max_expansions=20000;retry=10",
+    "tune-S1-120|attempts=10;first_share=0.5;max_expansions=20000;retry=5",
+    "tune-S1-120|attempts=10;first_share=0.5;max_expansions=20000;retry=10"
+   ],
+   "time_limit": 120.0,
+   "metric": "success",
+   "setting": "tune-S1-120"
+  },
+  {
+   "sets": [
+    "tune-S2-40-warehouse-random-1",
+    "tune-S2-40-warehouse-deep-random-1",
+    "tune-S2-40-warehouse-wide-random-1",
+    "tune-S2-40-rooms-random-1",
+    "tune-S2-40-blocks-random-1",
+    "tune-S2-40-maze-random-1",
+    "tune-S2-40-empty-random-1",
+    "tune-S2-40-warehouse-flow-1",
+    "tune-S2-40-warehouse-deep-flow-1",
+    "tune-S2-40-warehouse-wide-flow-1",
+    "tune-S2-40-rooms-flow-1",
+    "tune-S2-40-blocks-flow-1",
+    "tune-S2-40-maze-flow-1",
+    "tune-S2-40-empty-flow-1",
+    "tune-S2-40-warehouse-swap-1",
+    "tune-S2-40-warehouse-deep-swap-1",
+    "tune-S2-40-warehouse-wide-swap-1",
+    "tune-S2-40-rooms-swap-1",
+    "tune-S2-40-blocks-swap-1",
+    "tune-S2-40-maze-swap-1"
+   ],
+   "candidates": [
+    "tune-S2-40|default",
+    "tune-S2-40|attempts=2;first_share=0.05;max_expansions=20000;retry=5",
+    "tune-S2-40|attempts=2;first_share=0.05;max_expansions=20000;retry=10",
+    "tune-S2-40|attempts=2;first_share=0.2;max_expansions=20000;retry=5",
+    "tune-S2-40|attempts=2;first_share=0.2;max_expansions=20000;retry=10",
+    "tune-S2-40|attempts=2;first_share=0.5;max_expansions=20000;retry=5",
+    "tune-S2-40|attempts=2;first_share=0.5;max_expansions=20000;retry=10",
+    "tune-S2-40|attempts=5;first_share=0.05;max_expansions=20000;retry=5",
+    "tune-S2-40|attempts=5;first_share=0.05;max_expansions=20000;retry=10",
+    "tune-S2-40|attempts=5;first_share=0.2;max_expansions=20000;retry=5",
+    "tune-S2-40|attempts=5;first_share=0.2;max_expansions=20000;retry=10",
+    "tune-S2-40|attempts=5;first_share=0.5;max_expansions=20000;retry=5",
+    "tune-S2-40|attempts=5;first_share=0.5;max_expansions=20000;retry=10",
+    "tune-S2-40|attempts=10;first_share=0.05;max_expansions=20000;retry=5",
+    "tune-S2-40|attempts=10;first_share=0.05;max_expansions=20000;retry=10",
+    "tune-S2-40|attempts=10;first_share=0.2;max_expansions=20000;retry=5",
+    "tune-S2-40|attempts=10;first_share=0.2;max_expansions=20000;retry=10",
+    "tune-S2-40|attempts=10;first_share=0.5;max_expansions=20000;retry=5",
+    "tune-S2-40|attempts=10;first_share=0.5;max_expansions=20000;retry=10"
+   ],
+   "time_limit": 120.0,
+   "metric": "success",
+   "setting": "tune-S2-40"
+  },
+  {
+   "sets": [
+    "tune-S3-26-warehouse-random-1",
+    "tune-S3-26-warehouse-deep-random-1",
+    "tune-S3-26-warehouse-wide-random-1",
+    "tune-S3-26-rooms-random-1",
+    "tune-S3-26-blocks-random-1",
+    "tune-S3-26-maze-random-1",
+    "tune-S3-26-empty-random-1",
+    "tune-S3-26-warehouse-flow-1",
+    "tune-S3-26-warehouse-deep-flow-1",
+    "tune-S3-26-warehouse-wide-flow-1",
+    "tune-S3-26-rooms-flow-1",
+    "tune-S3-26-blocks-flow-1",
+    "tune-S3-26-maze-flow-1",
+    "tune-S3-26-empty-flow-1",
+    "tune-S3-26-warehouse-swap-1",
+    "tune-S3-26-warehouse-deep-swap-1",
+    "tune-S3-26-warehouse-wide-swap-1",
+    "tune-S3-26-rooms-swap-1",
+    "tune-S3-26-blocks-swap-1",
+    "tune-S3-26-maze-swap-1"
+   ],
+   "candidates": [
+    "tune-S3-26|default",
+    "tune-S3-26|attempts=2;first_share=0.05;max_expansions=20000;retry=5",
+    "tune-S3-26|attempts=2;first_share=0.05;max_expansions=20000;retry=10",
+    "tune-S3-26|attempts=2;first_share=0.2;max_expansions=20000;retry=5",
+    "tune-S3-26|attempts=2;first_share=0.2;max_expansions=20000;retry=10",
+    "tune-S3-26|attempts=2;first_share=0.5;max_expansions=20000;retry=5",
+    "tune-S3-26|attempts=2;first_share=0.5;max_expansions=20000;retry=10",
+    "tune-S3-26|attempts=5;first_share=0.05;max_expansions=20000;retry=5",
+    "tune-S3-26|attempts=5;first_share=0.05;max_expansions=20000;retry=10",
+    "tune-S3-26|attempts=5;first_share=0.2;max_expansions=20000;retry=5",
+    "tune-S3-26|attempts=5;first_share=0.2;max_expansions=20000;retry=10",
+    "tune-S3-26|attempts=5;first_share=0.5;max_expansions=20000;retry=5",
+    "tune-S3-26|attempts=5;first_share=0.5;max_expansions=20000;retry=10",
+    "tune-S3-26|attempts=10;first_share=0.05;max_expansions=20000;retry=5",
+    "tune-S3-26|attempts=10;first_share=0.05;max_expansions=20000;retry=10",
+    "tune-S3-26|attempts=10;first_share=0.2;max_expansions=20000;retry=5",
+    "tune-S3-26|attempts=10;first_share=0.2;max_expansions=20000;retry=10",
+    "tune-S3-26|attempts=10;first_share=0.5;max_expansions=20000;retry=5",
+    "tune-S3-26|attempts=10;first_share=0.5;max_expansions=20000;retry=10"
+   ],
+   "time_limit": 120.0,
+   "metric": "success",
+   "setting": "tune-S3-26"
+  },
+  {
+   "sets": [
+    "tune-R-100-warehouse-random-1",
+    "tune-R-100-warehouse-deep-random-1",
+    "tune-R-100-warehouse-wide-random-1",
+    "tune-R-100-rooms-random-1",
+    "tune-R-100-blocks-random-1",
+    "tune-R-100-maze-random-1",
+    "tune-R-100-empty-random-1",
+    "tune-R-100-warehouse-flow-1",
+    "tune-R-100-warehouse-deep-flow-1",
+    "tune-R-100-warehouse-wide-flow-1",
+    "tune-R-100-rooms-flow-1",
+    "tune-R-100-blocks-flow-1",
+    "tune-R-100-maze-flow-1",
+    "tune-R-100-empty-flow-1",
+    "tune-R-100-warehouse-swap-1",
+    "tune-R-100-warehouse-deep-swap-1",
+    "tune-R-100-warehouse-wide-swap-1",
+    "tune-R-100-rooms-swap-1",
+    "tune-R-100-blocks-swap-1",
+    "tune-R-100-maze-swap-1"
+   ],
+   "candidates": [
+    "tune-R-100|default",
+    "tune-R-100|attempts=2;first_share=0.05;max_expansions=20000;retry=5",
+    "tune-R-100|attempts=2;first_share=0.05;max_expansions=20000;retry=10",
+    "tune-R-100|attempts=2;first_share=0.2;max_expansions=20000;retry=5",
+    "tune-R-100|attempts=2;first_share=0.2;max_expansions=20000;retry=10",
+    "tune-R-100|attempts=2;first_share=0.5;max_expansions=20000;retry=5",
+    "tune-R-100|attempts=2;first_share=0.5;max_expansions=20000;retry=10",
+    "tune-R-100|attempts=5;first_share=0.05;max_expansions=20000;retry=5",
+    "tune-R-100|attempts=5;first_share=0.05;max_expansions=20000;retry=10",
+    "tune-R-100|attempts=5;first_share=0.2;max_expansions=20000;retry=5",
+    "tune-R-100|attempts=5;first_share=0.2;max_expansions=20000;retry=10",
+    "tune-R-100|attempts=5;first_share=0.5;max_expansions=20000;retry=5",
+    "tune-R-100|attempts=5;first_share=0.5;max_expansions=20000;retry=10",
+    "tune-R-100|attempts=10;first_share=0.05;max_expansions=20000;retry=5",
+    "tune-R-100|attempts=10;first_share=0.05;max_expansions=20000;retry=10",
+    "tune-R-100|attempts=10;first_share=0.2;max_expansions=20000;retry=5",
+    "tune-R-100|attempts=10;first_share=0.2;max_expansions=20000;retry=10",
+    "tune-R-100|attempts=10;first_share=0.5;max_expansions=20000;retry=5",
+    "tune-R-100|attempts=10;first_share=0.5;max_expansions=20000;retry=10"
+   ],
+   "time_limit": 120.0,
+   "metric": "success",
+   "setting": "tune-R-100"
+  }
+ ]
+}

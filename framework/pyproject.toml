@@ -1,0 +1,15 @@
+[project]
+name = "advevolve"
+version = "0.1.0"
+description = "Refit: LLM-driven adaptation of MAPF algorithms to new agent models"
+requires-python = ">=3.9"
+dependencies = ["numpy", "scipy"]
+
+[project.optional-dependencies]
+qd = ["ribs"]
+llm = ["openai", "anthropic"]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

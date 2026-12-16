@@ -1,0 +1,112 @@
+{
+ "name": "test-v1-S3-baselines-fix",
+ "code_hash": "dc0c464518",
+ "kind": "rerun-failed",
+ "source": "test-v1-S3-baselines",
+ "sets": {
+  "test-v1-S3-low-rooms-swap@0.5-203": {
+   "layout": "data/layouts/suite/rooms_203.json",
+   "motion": "forward_rotate",
+   "fleet": "4x2x2,2x3x2,8x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 5,
+   "rng_seed": 58739,
+   "tag": "test-v1-S3-low-rooms-swap@0.5-203",
+   "setting": "S3",
+   "agents": 14,
+   "map_type": "rooms",
+   "map_seed": 203,
+   "level": "low",
+   "structure": "swap@0.5",
+   "only": [
+    "addafd5ddf7cd1dd"
+   ]
+  },
+  "test-v1-S3-low-warehouse-stations@0.6-201": {
+   "layout": "data/layouts/suite/warehouse_201.json",
+   "motion": "forward_rotate",
+   "fleet": "6x2x2,3x3x2,11x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 5,
+   "rng_seed": 59520,
+   "tag": "test-v1-S3-low-warehouse-stations@0.6-201",
+   "setting": "S3",
+   "agents": 20,
+   "map_type": "warehouse",
+   "map_seed": 201,
+   "level": "low",
+   "structure": "stations@0.6",
+   "only": [
+    "600a65d62e494718"
+   ]
+  },
+  "test-v1-S3-target-warehouse-random-202": {
+   "layout": "data/layouts/suite/warehouse_202.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 5,
+   "rng_seed": 69489,
+   "tag": "test-v1-S3-target-warehouse-random-202",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse",
+   "map_seed": 202,
+   "level": "target",
+   "only": [
+    "885126fdb0edea98"
+   ]
+  }
+ },
+ "candidates": {
+  "S3-low|port-lacam": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "role": "port",
+    "setting": "S3-low"
+   }
+  },
+  "S3-target|port-lacam": {
+   "family": "lacam",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "role": "port",
+    "setting": "S3-target"
+   }
+  }
+ },
+ "groups": [
+  {
+   "sets": [
+    "test-v1-S3-low-rooms-swap@0.5-203",
+    "test-v1-S3-low-warehouse-stations@0.6-201"
+   ],
+   "candidates": [
+    "S3-low|port-lacam"
+   ],
+   "time_limit": 120.0,
+   "metric": "success",
+   "setting": "S3-low"
+  },
+  {
+   "sets": [
+    "test-v1-S3-target-warehouse-random-202"
+   ],
+   "candidates": [
+    "S3-target|port-lacam"
+   ],
+   "time_limit": 120.0,
+   "metric": "success",
+   "setting": "S3-target"
+  }
+ ]
+}

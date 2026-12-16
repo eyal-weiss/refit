@@ -1,0 +1,2192 @@
+{
+ "name": "tune-lns2b-v1-p1",
+ "code_hash": "4476cfc386",
+ "kind": "tune",
+ "family": "lns2",
+ "sets": {
+  "tune-S1-target-blocks-random-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "translate4",
+   "fleet": "40x2x2,20x3x2,80x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 132034,
+   "tag": "tune-S1-target-blocks-random-1",
+   "setting": "S1",
+   "agents": 140,
+   "map_type": "blocks",
+   "map_seed": 1
+  },
+  "tune-S1-target-empty-random-1": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "translate4",
+   "fleet": "51x2x2,26x3x2,103x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 123300,
+   "tag": "tune-S1-target-empty-random-1",
+   "setting": "S1",
+   "agents": 180,
+   "map_type": "empty",
+   "map_seed": 1
+  },
+  "tune-S1-target-maze-random-1": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "translate4",
+   "fleet": "3x2x2,2x3x2,7x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 130342,
+   "tag": "tune-S1-target-maze-random-1",
+   "setting": "S1",
+   "agents": 12,
+   "map_type": "maze",
+   "map_seed": 1
+  },
+  "tune-S1-target-rooms-random-1": {
+   "layout": "data/layouts/suite/rooms_1.json",
+   "motion": "translate4",
+   "fleet": "31x2x2,16x3x2,63x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 133833,
+   "tag": "tune-S1-target-rooms-random-1",
+   "setting": "S1",
+   "agents": 110,
+   "map_type": "rooms",
+   "map_seed": 1
+  },
+  "tune-S1-target-warehouse-random-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x2,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 125700,
+   "tag": "tune-S1-target-warehouse-random-1",
+   "setting": "S1",
+   "agents": 115,
+   "map_type": "warehouse",
+   "map_seed": 1
+  },
+  "tune-S1-target-warehouse-deep-random-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "translate4",
+   "fleet": "27x2x2,14x3x2,54x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 118717,
+   "tag": "tune-S1-target-warehouse-deep-random-1",
+   "setting": "S1",
+   "agents": 95,
+   "map_type": "warehouse-deep",
+   "map_seed": 1
+  },
+  "tune-S1-target-warehouse-wide-random-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "translate4",
+   "fleet": "37x2x2,19x3x2,74x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 136612,
+   "tag": "tune-S1-target-warehouse-wide-random-1",
+   "setting": "S1",
+   "agents": 130,
+   "map_type": "warehouse-wide",
+   "map_seed": 1
+  },
+  "tune-S1-target-blocks-flow@0.5-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "translate4",
+   "fleet": "40x2x2,20x3x2,80x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 133294,
+   "tag": "tune-S1-target-blocks-flow@0.5-1",
+   "setting": "S1",
+   "agents": 140,
+   "map_type": "blocks",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-S1-target-empty-flow@0.5-1": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "translate4",
+   "fleet": "51x2x2,26x3x2,103x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 131132,
+   "tag": "tune-S1-target-empty-flow@0.5-1",
+   "setting": "S1",
+   "agents": 180,
+   "map_type": "empty",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-S1-target-maze-flow@0.5-1": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "translate4",
+   "fleet": "3x2x2,2x3x2,7x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 122458,
+   "tag": "tune-S1-target-maze-flow@0.5-1",
+   "setting": "S1",
+   "agents": 12,
+   "map_type": "maze",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-S1-target-rooms-flow@0.5-1": {
+   "layout": "data/layouts/suite/rooms_1.json",
+   "motion": "translate4",
+   "fleet": "31x2x2,16x3x2,63x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 132943,
+   "tag": "tune-S1-target-rooms-flow@0.5-1",
+   "setting": "S1",
+   "agents": 110,
+   "map_type": "rooms",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-S1-target-warehouse-flow@0.5-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x2,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 129759,
+   "tag": "tune-S1-target-warehouse-flow@0.5-1",
+   "setting": "S1",
+   "agents": 115,
+   "map_type": "warehouse",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-S1-target-warehouse-deep-flow@0.5-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "translate4",
+   "fleet": "27x2x2,14x3x2,54x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 131075,
+   "tag": "tune-S1-target-warehouse-deep-flow@0.5-1",
+   "setting": "S1",
+   "agents": 95,
+   "map_type": "warehouse-deep",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-S1-target-warehouse-wide-flow@0.5-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "translate4",
+   "fleet": "37x2x2,19x3x2,74x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 122833,
+   "tag": "tune-S1-target-warehouse-wide-flow@0.5-1",
+   "setting": "S1",
+   "agents": 130,
+   "map_type": "warehouse-wide",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-S1-target-blocks-swap@0.5-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "translate4",
+   "fleet": "40x2x2,20x3x2,80x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 125394,
+   "tag": "tune-S1-target-blocks-swap@0.5-1",
+   "setting": "S1",
+   "agents": 140,
+   "map_type": "blocks",
+   "map_seed": 1,
+   "structure": "swap@0.5"
+  },
+  "tune-S1-target-empty-swap@0.5-1": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "translate4",
+   "fleet": "51x2x2,26x3x2,103x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 123456,
+   "tag": "tune-S1-target-empty-swap@0.5-1",
+   "setting": "S1",
+   "agents": 180,
+   "map_type": "empty",
+   "map_seed": 1,
+   "structure": "swap@0.5"
+  },
+  "tune-S1-target-maze-swap@0.5-1": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "translate4",
+   "fleet": "3x2x2,2x3x2,7x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 118790,
+   "tag": "tune-S1-target-maze-swap@0.5-1",
+   "setting": "S1",
+   "agents": 12,
+   "map_type": "maze",
+   "map_seed": 1,
+   "structure": "swap@0.5"
+  },
+  "tune-S1-target-rooms-swap@0.5-1": {
+   "layout": "data/layouts/suite/rooms_1.json",
+   "motion": "translate4",
+   "fleet": "31x2x2,16x3x2,63x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 131667,
+   "tag": "tune-S1-target-rooms-swap@0.5-1",
+   "setting": "S1",
+   "agents": 110,
+   "map_type": "rooms",
+   "map_seed": 1,
+   "structure": "swap@0.5"
+  },
+  "tune-S1-target-warehouse-swap@0.5-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x2,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 131715,
+   "tag": "tune-S1-target-warehouse-swap@0.5-1",
+   "setting": "S1",
+   "agents": 115,
+   "map_type": "warehouse",
+   "map_seed": 1,
+   "structure": "swap@0.5"
+  },
+  "tune-S1-target-warehouse-deep-swap@0.5-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "translate4",
+   "fleet": "27x2x2,14x3x2,54x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 129727,
+   "tag": "tune-S1-target-warehouse-deep-swap@0.5-1",
+   "setting": "S1",
+   "agents": 95,
+   "map_type": "warehouse-deep",
+   "map_seed": 1,
+   "structure": "swap@0.5"
+  },
+  "tune-S2-target-blocks-random-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 120874,
+   "tag": "tune-S2-target-blocks-random-1",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "blocks",
+   "map_seed": 1
+  },
+  "tune-S2-target-empty-random-1": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "21x2x2,11x3x2,43x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 118649,
+   "tag": "tune-S2-target-empty-random-1",
+   "setting": "S2",
+   "agents": 75,
+   "map_type": "empty",
+   "map_seed": 1
+  },
+  "tune-S2-target-maze-random-1": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "2x2x2,1x3x2,5x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 119302,
+   "tag": "tune-S2-target-maze-random-1",
+   "setting": "S2",
+   "agents": 8,
+   "map_type": "maze",
+   "map_seed": 1
+  },
+  "tune-S2-target-warehouse-random-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 133543,
+   "tag": "tune-S2-target-warehouse-random-1",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "warehouse",
+   "map_seed": 1
+  },
+  "tune-S2-target-warehouse-deep-random-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "11x2x2,6x3x2,23x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 122850,
+   "tag": "tune-S2-target-warehouse-deep-random-1",
+   "setting": "S2",
+   "agents": 40,
+   "map_type": "warehouse-deep",
+   "map_seed": 1
+  },
+  "tune-S2-target-warehouse-tight-random-1": {
+   "layout": "data/layouts/suite/warehouse-tight_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 119431,
+   "tag": "tune-S2-target-warehouse-tight-random-1",
+   "setting": "S2",
+   "agents": 36,
+   "map_type": "warehouse-tight",
+   "map_seed": 1
+  },
+  "tune-S2-target-warehouse-wide-random-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "14x2x2,7x3x2,29x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 119163,
+   "tag": "tune-S2-target-warehouse-wide-random-1",
+   "setting": "S2",
+   "agents": 50,
+   "map_type": "warehouse-wide",
+   "map_seed": 1
+  },
+  "tune-S2-target-blocks-flow@0.5-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 123766,
+   "tag": "tune-S2-target-blocks-flow@0.5-1",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "blocks",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-S2-target-empty-flow@0.5-1": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "21x2x2,11x3x2,43x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 135471,
+   "tag": "tune-S2-target-empty-flow@0.5-1",
+   "setting": "S2",
+   "agents": 75,
+   "map_type": "empty",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-S2-target-maze-flow@0.5-1": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "2x2x2,1x3x2,5x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 126674,
+   "tag": "tune-S2-target-maze-flow@0.5-1",
+   "setting": "S2",
+   "agents": 8,
+   "map_type": "maze",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-S2-target-warehouse-flow@0.5-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 133651,
+   "tag": "tune-S2-target-warehouse-flow@0.5-1",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "warehouse",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-S2-target-warehouse-deep-flow@0.5-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "11x2x2,6x3x2,23x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 133145,
+   "tag": "tune-S2-target-warehouse-deep-flow@0.5-1",
+   "setting": "S2",
+   "agents": 40,
+   "map_type": "warehouse-deep",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-S2-target-warehouse-tight-flow@0.5-1": {
+   "layout": "data/layouts/suite/warehouse-tight_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 127174,
+   "tag": "tune-S2-target-warehouse-tight-flow@0.5-1",
+   "setting": "S2",
+   "agents": 36,
+   "map_type": "warehouse-tight",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-S2-target-warehouse-wide-flow@0.5-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "14x2x2,7x3x2,29x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 136907,
+   "tag": "tune-S2-target-warehouse-wide-flow@0.5-1",
+   "setting": "S2",
+   "agents": 50,
+   "map_type": "warehouse-wide",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-S2-target-blocks-swap@0.5-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 126922,
+   "tag": "tune-S2-target-blocks-swap@0.5-1",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "blocks",
+   "map_seed": 1,
+   "structure": "swap@0.5"
+  },
+  "tune-S2-target-empty-swap@0.5-1": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "21x2x2,11x3x2,43x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 135219,
+   "tag": "tune-S2-target-empty-swap@0.5-1",
+   "setting": "S2",
+   "agents": 75,
+   "map_type": "empty",
+   "map_seed": 1,
+   "structure": "swap@0.5"
+  },
+  "tune-S2-target-maze-swap@0.5-1": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "2x2x2,1x3x2,5x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 137710,
+   "tag": "tune-S2-target-maze-swap@0.5-1",
+   "setting": "S2",
+   "agents": 8,
+   "map_type": "maze",
+   "map_seed": 1,
+   "structure": "swap@0.5"
+  },
+  "tune-S2-target-warehouse-swap@0.5-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "16x2x2,8x3x2,31x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 127247,
+   "tag": "tune-S2-target-warehouse-swap@0.5-1",
+   "setting": "S2",
+   "agents": 55,
+   "map_type": "warehouse",
+   "map_seed": 1,
+   "structure": "swap@0.5"
+  },
+  "tune-S2-target-warehouse-deep-swap@0.5-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "11x2x2,6x3x2,23x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 133381,
+   "tag": "tune-S2-target-warehouse-deep-swap@0.5-1",
+   "setting": "S2",
+   "agents": 40,
+   "map_type": "warehouse-deep",
+   "map_seed": 1,
+   "structure": "swap@0.5"
+  },
+  "tune-S2-target-warehouse-tight-swap@0.5-1": {
+   "layout": "data/layouts/suite/warehouse-tight_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 118074,
+   "tag": "tune-S2-target-warehouse-tight-swap@0.5-1",
+   "setting": "S2",
+   "agents": 36,
+   "map_type": "warehouse-tight",
+   "map_seed": 1,
+   "structure": "swap@0.5"
+  },
+  "tune-S3-target-blocks-random-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 118413,
+   "tag": "tune-S3-target-blocks-random-1",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks",
+   "map_seed": 1
+  },
+  "tune-S3-target-empty-random-1": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 126285,
+   "tag": "tune-S3-target-empty-random-1",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "empty",
+   "map_seed": 1
+  },
+  "tune-S3-target-maze-random-1": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 126758,
+   "tag": "tune-S3-target-maze-random-1",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze",
+   "map_seed": 1
+  },
+  "tune-S3-target-warehouse-random-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 124550,
+   "tag": "tune-S3-target-warehouse-random-1",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse",
+   "map_seed": 1
+  },
+  "tune-S3-target-warehouse-deep-random-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 128136,
+   "tag": "tune-S3-target-warehouse-deep-random-1",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-deep",
+   "map_seed": 1
+  },
+  "tune-S3-target-warehouse-tight-random-1": {
+   "layout": "data/layouts/suite/warehouse-tight_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 134356,
+   "tag": "tune-S3-target-warehouse-tight-random-1",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-tight",
+   "map_seed": 1
+  },
+  "tune-S3-target-warehouse-wide-random-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 129009,
+   "tag": "tune-S3-target-warehouse-wide-random-1",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide",
+   "map_seed": 1
+  },
+  "tune-S3-target-blocks-flow@0.5-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 125121,
+   "tag": "tune-S3-target-blocks-flow@0.5-1",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-S3-target-empty-flow@0.5-1": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 131553,
+   "tag": "tune-S3-target-empty-flow@0.5-1",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "empty",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-S3-target-maze-flow@0.5-1": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 121685,
+   "tag": "tune-S3-target-maze-flow@0.5-1",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-S3-target-warehouse-flow@0.5-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 121559,
+   "tag": "tune-S3-target-warehouse-flow@0.5-1",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-S3-target-warehouse-deep-flow@0.5-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 121167,
+   "tag": "tune-S3-target-warehouse-deep-flow@0.5-1",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-deep",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-S3-target-warehouse-tight-flow@0.5-1": {
+   "layout": "data/layouts/suite/warehouse-tight_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 131086,
+   "tag": "tune-S3-target-warehouse-tight-flow@0.5-1",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-tight",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-S3-target-warehouse-wide-flow@0.5-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 133469,
+   "tag": "tune-S3-target-warehouse-wide-flow@0.5-1",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-S3-target-blocks-swap@0.5-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 132573,
+   "tag": "tune-S3-target-blocks-swap@0.5-1",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks",
+   "map_seed": 1,
+   "structure": "swap@0.5"
+  },
+  "tune-S3-target-empty-swap@0.5-1": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 129053,
+   "tag": "tune-S3-target-empty-swap@0.5-1",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "empty",
+   "map_seed": 1,
+   "structure": "swap@0.5"
+  },
+  "tune-S3-target-maze-swap@0.5-1": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 135689,
+   "tag": "tune-S3-target-maze-swap@0.5-1",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze",
+   "map_seed": 1,
+   "structure": "swap@0.5"
+  },
+  "tune-S3-target-warehouse-swap@0.5-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 123435,
+   "tag": "tune-S3-target-warehouse-swap@0.5-1",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse",
+   "map_seed": 1,
+   "structure": "swap@0.5"
+  },
+  "tune-S3-target-warehouse-deep-swap@0.5-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 135859,
+   "tag": "tune-S3-target-warehouse-deep-swap@0.5-1",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-deep",
+   "map_seed": 1,
+   "structure": "swap@0.5"
+  },
+  "tune-S3-target-warehouse-tight-swap@0.5-1": {
+   "layout": "data/layouts/suite/warehouse-tight_1.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 131634,
+   "tag": "tune-S3-target-warehouse-tight-swap@0.5-1",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-tight",
+   "map_seed": 1,
+   "structure": "swap@0.5"
+  },
+  "tune-R-target-blocks-random-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 118158,
+   "tag": "tune-R-target-blocks-random-1",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 1
+  },
+  "tune-R-target-empty-random-1": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "translate4",
+   "fleet": "46x2x2,23x3x3,91x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 129633,
+   "tag": "tune-R-target-empty-random-1",
+   "setting": "R",
+   "agents": 160,
+   "map_type": "empty",
+   "map_seed": 1
+  },
+  "tune-R-target-maze-random-1": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "translate4",
+   "fleet": "5x2x2,2x3x3,9x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 137782,
+   "tag": "tune-R-target-maze-random-1",
+   "setting": "R",
+   "agents": 16,
+   "map_type": "maze",
+   "map_seed": 1
+  },
+  "tune-R-target-rooms-random-1": {
+   "layout": "data/layouts/suite/rooms_1.json",
+   "motion": "translate4",
+   "fleet": "24x2x2,12x3x3,49x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 130604,
+   "tag": "tune-R-target-rooms-random-1",
+   "setting": "R",
+   "agents": 85,
+   "map_type": "rooms",
+   "map_seed": 1
+  },
+  "tune-R-target-warehouse-random-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 118066,
+   "tag": "tune-R-target-warehouse-random-1",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse",
+   "map_seed": 1
+  },
+  "tune-R-target-warehouse-deep-random-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 137333,
+   "tag": "tune-R-target-warehouse-deep-random-1",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 1
+  },
+  "tune-R-target-warehouse-wide-random-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 120460,
+   "tag": "tune-R-target-warehouse-wide-random-1",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse-wide",
+   "map_seed": 1
+  },
+  "tune-R-target-blocks-flow@0.5-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 133927,
+   "tag": "tune-R-target-blocks-flow@0.5-1",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-R-target-empty-flow@0.5-1": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "translate4",
+   "fleet": "46x2x2,23x3x3,91x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 134444,
+   "tag": "tune-R-target-empty-flow@0.5-1",
+   "setting": "R",
+   "agents": 160,
+   "map_type": "empty",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-R-target-maze-flow@0.5-1": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "translate4",
+   "fleet": "5x2x2,2x3x3,9x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 137782,
+   "tag": "tune-R-target-maze-flow@0.5-1",
+   "setting": "R",
+   "agents": 16,
+   "map_type": "maze",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-R-target-rooms-flow@0.5-1": {
+   "layout": "data/layouts/suite/rooms_1.json",
+   "motion": "translate4",
+   "fleet": "24x2x2,12x3x3,49x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 124863,
+   "tag": "tune-R-target-rooms-flow@0.5-1",
+   "setting": "R",
+   "agents": 85,
+   "map_type": "rooms",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-R-target-warehouse-flow@0.5-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 124535,
+   "tag": "tune-R-target-warehouse-flow@0.5-1",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-R-target-warehouse-deep-flow@0.5-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 133589,
+   "tag": "tune-R-target-warehouse-deep-flow@0.5-1",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-R-target-warehouse-wide-flow@0.5-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 136519,
+   "tag": "tune-R-target-warehouse-wide-flow@0.5-1",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse-wide",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-R-target-blocks-swap@0.5-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "translate4",
+   "fleet": "33x2x2,16x3x3,66x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 130555,
+   "tag": "tune-R-target-blocks-swap@0.5-1",
+   "setting": "R",
+   "agents": 115,
+   "map_type": "blocks",
+   "map_seed": 1,
+   "structure": "swap@0.5"
+  },
+  "tune-R-target-empty-swap@0.5-1": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "translate4",
+   "fleet": "46x2x2,23x3x3,91x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 123376,
+   "tag": "tune-R-target-empty-swap@0.5-1",
+   "setting": "R",
+   "agents": 160,
+   "map_type": "empty",
+   "map_seed": 1,
+   "structure": "swap@0.5"
+  },
+  "tune-R-target-maze-swap@0.5-1": {
+   "layout": "data/layouts/suite/maze_1.json",
+   "motion": "translate4",
+   "fleet": "5x2x2,2x3x3,9x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 126602,
+   "tag": "tune-R-target-maze-swap@0.5-1",
+   "setting": "R",
+   "agents": 16,
+   "map_type": "maze",
+   "map_seed": 1,
+   "structure": "swap@0.5"
+  },
+  "tune-R-target-rooms-swap@0.5-1": {
+   "layout": "data/layouts/suite/rooms_1.json",
+   "motion": "translate4",
+   "fleet": "24x2x2,12x3x3,49x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 131299,
+   "tag": "tune-R-target-rooms-swap@0.5-1",
+   "setting": "R",
+   "agents": 85,
+   "map_type": "rooms",
+   "map_seed": 1,
+   "structure": "swap@0.5"
+  },
+  "tune-R-target-warehouse-swap@0.5-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "translate4",
+   "fleet": "30x2x2,15x3x3,60x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 132427,
+   "tag": "tune-R-target-warehouse-swap@0.5-1",
+   "setting": "R",
+   "agents": 105,
+   "map_type": "warehouse",
+   "map_seed": 1,
+   "structure": "swap@0.5"
+  },
+  "tune-R-target-warehouse-deep-swap@0.5-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "translate4",
+   "fleet": "26x2x2,13x3x3,51x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 125705,
+   "tag": "tune-R-target-warehouse-deep-swap@0.5-1",
+   "setting": "R",
+   "agents": 90,
+   "map_type": "warehouse-deep",
+   "map_seed": 1,
+   "structure": "swap@0.5"
+  },
+  "tune-H-target-blocks-random-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "13x2x2@rear,6x3x2@rear,26x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 124930,
+   "tag": "tune-H-target-blocks-random-1",
+   "setting": "H",
+   "agents": 45,
+   "map_type": "blocks",
+   "map_seed": 1
+  },
+  "tune-H-target-empty-random-1": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "20x2x2@rear,10x3x2@rear,40x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 131202,
+   "tag": "tune-H-target-empty-random-1",
+   "setting": "H",
+   "agents": 70,
+   "map_type": "empty",
+   "map_seed": 1
+  },
+  "tune-H-target-warehouse-random-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "13x2x2@rear,6x3x2@rear,26x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 121743,
+   "tag": "tune-H-target-warehouse-random-1",
+   "setting": "H",
+   "agents": 45,
+   "map_type": "warehouse",
+   "map_seed": 1
+  },
+  "tune-H-target-warehouse-deep-random-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "11x2x2@rear,6x3x2@rear,23x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 134461,
+   "tag": "tune-H-target-warehouse-deep-random-1",
+   "setting": "H",
+   "agents": 40,
+   "map_type": "warehouse-deep",
+   "map_seed": 1
+  },
+  "tune-H-target-warehouse-tight-random-1": {
+   "layout": "data/layouts/suite/warehouse-tight_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "10x2x2@rear,5x3x2@rear,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 137252,
+   "tag": "tune-H-target-warehouse-tight-random-1",
+   "setting": "H",
+   "agents": 36,
+   "map_type": "warehouse-tight",
+   "map_seed": 1
+  },
+  "tune-H-target-warehouse-wide-random-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "14x2x2@rear,7x3x2@rear,29x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 120740,
+   "tag": "tune-H-target-warehouse-wide-random-1",
+   "setting": "H",
+   "agents": 50,
+   "map_type": "warehouse-wide",
+   "map_seed": 1
+  },
+  "tune-H-target-blocks-flow@0.5-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "13x2x2@rear,6x3x2@rear,26x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 124012,
+   "tag": "tune-H-target-blocks-flow@0.5-1",
+   "setting": "H",
+   "agents": 45,
+   "map_type": "blocks",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-H-target-empty-flow@0.5-1": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "20x2x2@rear,10x3x2@rear,40x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 127528,
+   "tag": "tune-H-target-empty-flow@0.5-1",
+   "setting": "H",
+   "agents": 70,
+   "map_type": "empty",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-H-target-warehouse-flow@0.5-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "13x2x2@rear,6x3x2@rear,26x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 127704,
+   "tag": "tune-H-target-warehouse-flow@0.5-1",
+   "setting": "H",
+   "agents": 45,
+   "map_type": "warehouse",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-H-target-warehouse-deep-flow@0.5-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "11x2x2@rear,6x3x2@rear,23x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 137099,
+   "tag": "tune-H-target-warehouse-deep-flow@0.5-1",
+   "setting": "H",
+   "agents": 40,
+   "map_type": "warehouse-deep",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-H-target-warehouse-tight-flow@0.5-1": {
+   "layout": "data/layouts/suite/warehouse-tight_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "10x2x2@rear,5x3x2@rear,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 124104,
+   "tag": "tune-H-target-warehouse-tight-flow@0.5-1",
+   "setting": "H",
+   "agents": 36,
+   "map_type": "warehouse-tight",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-H-target-warehouse-wide-flow@0.5-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "14x2x2@rear,7x3x2@rear,29x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 131193,
+   "tag": "tune-H-target-warehouse-wide-flow@0.5-1",
+   "setting": "H",
+   "agents": 50,
+   "map_type": "warehouse-wide",
+   "map_seed": 1,
+   "structure": "flow@0.5"
+  },
+  "tune-H-target-blocks-swap@0.5-1": {
+   "layout": "data/layouts/suite/blocks_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "13x2x2@rear,6x3x2@rear,26x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 119376,
+   "tag": "tune-H-target-blocks-swap@0.5-1",
+   "setting": "H",
+   "agents": 45,
+   "map_type": "blocks",
+   "map_seed": 1,
+   "structure": "swap@0.5"
+  },
+  "tune-H-target-empty-swap@0.5-1": {
+   "layout": "data/layouts/suite/empty_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "20x2x2@rear,10x3x2@rear,40x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 132628,
+   "tag": "tune-H-target-empty-swap@0.5-1",
+   "setting": "H",
+   "agents": 70,
+   "map_type": "empty",
+   "map_seed": 1,
+   "structure": "swap@0.5"
+  },
+  "tune-H-target-warehouse-swap@0.5-1": {
+   "layout": "data/layouts/suite/warehouse_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "13x2x2@rear,6x3x2@rear,26x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 133092,
+   "tag": "tune-H-target-warehouse-swap@0.5-1",
+   "setting": "H",
+   "agents": 45,
+   "map_type": "warehouse",
+   "map_seed": 1,
+   "structure": "swap@0.5"
+  },
+  "tune-H-target-warehouse-deep-swap@0.5-1": {
+   "layout": "data/layouts/suite/warehouse-deep_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "11x2x2@rear,6x3x2@rear,23x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 118679,
+   "tag": "tune-H-target-warehouse-deep-swap@0.5-1",
+   "setting": "H",
+   "agents": 40,
+   "map_type": "warehouse-deep",
+   "map_seed": 1,
+   "structure": "swap@0.5"
+  },
+  "tune-H-target-warehouse-tight-swap@0.5-1": {
+   "layout": "data/layouts/suite/warehouse-tight_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "10x2x2@rear,5x3x2@rear,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 135188,
+   "tag": "tune-H-target-warehouse-tight-swap@0.5-1",
+   "setting": "H",
+   "agents": 36,
+   "map_type": "warehouse-tight",
+   "map_seed": 1,
+   "structure": "swap@0.5"
+  },
+  "tune-H-target-warehouse-wide-swap@0.5-1": {
+   "layout": "data/layouts/suite/warehouse-wide_1.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "14x2x2@rear,7x3x2@rear,29x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 121445,
+   "tag": "tune-H-target-warehouse-wide-swap@0.5-1",
+   "setting": "H",
+   "agents": 50,
+   "map_type": "warehouse-wide",
+   "map_seed": 1,
+   "structure": "swap@0.5"
+  },
+  "tune-H-target-blocks-random-2": {
+   "layout": "data/layouts/suite/blocks_2.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "13x2x2@rear,6x3x2@rear,26x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 133336,
+   "tag": "tune-H-target-blocks-random-2",
+   "setting": "H",
+   "agents": 45,
+   "map_type": "blocks",
+   "map_seed": 2
+  },
+  "tune-H-target-empty-random-2": {
+   "layout": "data/layouts/suite/empty_2.json",
+   "motion": "forward_backward_rotate",
+   "fleet": "20x2x2@rear,10x3x2@rear,40x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 122616,
+   "tag": "tune-H-target-empty-random-2",
+   "setting": "H",
+   "agents": 70,
+   "map_type": "empty",
+   "map_seed": 2
+  }
+ },
+ "candidates": {
+  "tune-S1-target|default": {
+   "family": "lns2",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "tune-S1-target",
+    "role": "config"
+   }
+  },
+  "tune-S1-target|destroy=adaptive;max_expansions=300000;neighborhood_size=8": {
+   "family": "lns2",
+   "sources": {},
+   "params": {
+    "destroy": "adaptive",
+    "max_expansions": 300000,
+    "neighborhood_size": 8
+   },
+   "meta": {
+    "setting": "tune-S1-target",
+    "role": "config"
+   }
+  },
+  "tune-S1-target|destroy=adaptive;max_expansions=2000000;neighborhood_size=4": {
+   "family": "lns2",
+   "sources": {},
+   "params": {
+    "destroy": "adaptive",
+    "max_expansions": 2000000,
+    "neighborhood_size": 4
+   },
+   "meta": {
+    "setting": "tune-S1-target",
+    "role": "config"
+   }
+  },
+  "tune-S1-target|destroy=adaptive;max_expansions=2000000;neighborhood_size=16": {
+   "family": "lns2",
+   "sources": {},
+   "params": {
+    "destroy": "adaptive",
+    "max_expansions": 2000000,
+    "neighborhood_size": 16
+   },
+   "meta": {
+    "setting": "tune-S1-target",
+    "role": "config"
+   }
+  },
+  "tune-S1-target|destroy=collision;max_expansions=300000;neighborhood_size=8": {
+   "family": "lns2",
+   "sources": {},
+   "params": {
+    "destroy": "collision",
+    "max_expansions": 300000,
+    "neighborhood_size": 8
+   },
+   "meta": {
+    "setting": "tune-S1-target",
+    "role": "config"
+   }
+  },
+  "tune-S1-target|destroy=collision;max_expansions=2000000;neighborhood_size=4": {
+   "family": "lns2",
+   "sources": {},
+   "params": {
+    "destroy": "collision",
+    "max_expansions": 2000000,
+    "neighborhood_size": 4
+   },
+   "meta": {
+    "setting": "tune-S1-target",
+    "role": "config"
+   }
+  },
+  "tune-S1-target|destroy=collision;max_expansions=2000000;neighborhood_size=16": {
+   "family": "lns2",
+   "sources": {},
+   "params": {
+    "destroy": "collision",
+    "max_expansions": 2000000,
+    "neighborhood_size": 16
+   },
+   "meta": {
+    "setting": "tune-S1-target",
+    "role": "config"
+   }
+  },
+  "tune-S2-target|default": {
+   "family": "lns2",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "tune-S2-target",
+    "role": "config"
+   }
+  },
+  "tune-S2-target|destroy=adaptive;max_expansions=300000;neighborhood_size=8": {
+   "family": "lns2",
+   "sources": {},
+   "params": {
+    "destroy": "adaptive",
+    "max_expansions": 300000,
+    "neighborhood_size": 8
+   },
+   "meta": {
+    "setting": "tune-S2-target",
+    "role": "config"
+   }
+  },
+  "tune-S2-target|destroy=adaptive;max_expansions=2000000;neighborhood_size=4": {
+   "family": "lns2",
+   "sources": {},
+   "params": {
+    "destroy": "adaptive",
+    "max_expansions": 2000000,
+    "neighborhood_size": 4
+   },
+   "meta": {
+    "setting": "tune-S2-target",
+    "role": "config"
+   }
+  },
+  "tune-S2-target|destroy=adaptive;max_expansions=2000000;neighborhood_size=16": {
+   "family": "lns2",
+   "sources": {},
+   "params": {
+    "destroy": "adaptive",
+    "max_expansions": 2000000,
+    "neighborhood_size": 16
+   },
+   "meta": {
+    "setting": "tune-S2-target",
+    "role": "config"
+   }
+  },
+  "tune-S2-target|destroy=collision;max_expansions=300000;neighborhood_size=8": {
+   "family": "lns2",
+   "sources": {},
+   "params": {
+    "destroy": "collision",
+    "max_expansions": 300000,
+    "neighborhood_size": 8
+   },
+   "meta": {
+    "setting": "tune-S2-target",
+    "role": "config"
+   }
+  },
+  "tune-S2-target|destroy=collision;max_expansions=2000000;neighborhood_size=4": {
+   "family": "lns2",
+   "sources": {},
+   "params": {
+    "destroy": "collision",
+    "max_expansions": 2000000,
+    "neighborhood_size": 4
+   },
+   "meta": {
+    "setting": "tune-S2-target",
+    "role": "config"
+   }
+  },
+  "tune-S2-target|destroy=collision;max_expansions=2000000;neighborhood_size=16": {
+   "family": "lns2",
+   "sources": {},
+   "params": {
+    "destroy": "collision",
+    "max_expansions": 2000000,
+    "neighborhood_size": 16
+   },
+   "meta": {
+    "setting": "tune-S2-target",
+    "role": "config"
+   }
+  },
+  "tune-S3-target|default": {
+   "family": "lns2",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "tune-S3-target",
+    "role": "config"
+   }
+  },
+  "tune-S3-target|destroy=adaptive;max_expansions=300000;neighborhood_size=8": {
+   "family": "lns2",
+   "sources": {},
+   "params": {
+    "destroy": "adaptive",
+    "max_expansions": 300000,
+    "neighborhood_size": 8
+   },
+   "meta": {
+    "setting": "tune-S3-target",
+    "role": "config"
+   }
+  },
+  "tune-S3-target|destroy=adaptive;max_expansions=2000000;neighborhood_size=4": {
+   "family": "lns2",
+   "sources": {},
+   "params": {
+    "destroy": "adaptive",
+    "max_expansions": 2000000,
+    "neighborhood_size": 4
+   },
+   "meta": {
+    "setting": "tune-S3-target",
+    "role": "config"
+   }
+  },
+  "tune-S3-target|destroy=adaptive;max_expansions=2000000;neighborhood_size=16": {
+   "family": "lns2",
+   "sources": {},
+   "params": {
+    "destroy": "adaptive",
+    "max_expansions": 2000000,
+    "neighborhood_size": 16
+   },
+   "meta": {
+    "setting": "tune-S3-target",
+    "role": "config"
+   }
+  },
+  "tune-S3-target|destroy=collision;max_expansions=300000;neighborhood_size=8": {
+   "family": "lns2",
+   "sources": {},
+   "params": {
+    "destroy": "collision",
+    "max_expansions": 300000,
+    "neighborhood_size": 8
+   },
+   "meta": {
+    "setting": "tune-S3-target",
+    "role": "config"
+   }
+  },
+  "tune-S3-target|destroy=collision;max_expansions=2000000;neighborhood_size=4": {
+   "family": "lns2",
+   "sources": {},
+   "params": {
+    "destroy": "collision",
+    "max_expansions": 2000000,
+    "neighborhood_size": 4
+   },
+   "meta": {
+    "setting": "tune-S3-target",
+    "role": "config"
+   }
+  },
+  "tune-S3-target|destroy=collision;max_expansions=2000000;neighborhood_size=16": {
+   "family": "lns2",
+   "sources": {},
+   "params": {
+    "destroy": "collision",
+    "max_expansions": 2000000,
+    "neighborhood_size": 16
+   },
+   "meta": {
+    "setting": "tune-S3-target",
+    "role": "config"
+   }
+  },
+  "tune-R-target|default": {
+   "family": "lns2",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "tune-R-target",
+    "role": "config"
+   }
+  },
+  "tune-R-target|destroy=adaptive;max_expansions=300000;neighborhood_size=8": {
+   "family": "lns2",
+   "sources": {},
+   "params": {
+    "destroy": "adaptive",
+    "max_expansions": 300000,
+    "neighborhood_size": 8
+   },
+   "meta": {
+    "setting": "tune-R-target",
+    "role": "config"
+   }
+  },
+  "tune-R-target|destroy=adaptive;max_expansions=2000000;neighborhood_size=4": {
+   "family": "lns2",
+   "sources": {},
+   "params": {
+    "destroy": "adaptive",
+    "max_expansions": 2000000,
+    "neighborhood_size": 4
+   },
+   "meta": {
+    "setting": "tune-R-target",
+    "role": "config"
+   }
+  },
+  "tune-R-target|destroy=adaptive;max_expansions=2000000;neighborhood_size=16": {
+   "family": "lns2",
+   "sources": {},
+   "params": {
+    "destroy": "adaptive",
+    "max_expansions": 2000000,
+    "neighborhood_size": 16
+   },
+   "meta": {
+    "setting": "tune-R-target",
+    "role": "config"
+   }
+  },
+  "tune-R-target|destroy=collision;max_expansions=300000;neighborhood_size=8": {
+   "family": "lns2",
+   "sources": {},
+   "params": {
+    "destroy": "collision",
+    "max_expansions": 300000,
+    "neighborhood_size": 8
+   },
+   "meta": {
+    "setting": "tune-R-target",
+    "role": "config"
+   }
+  },
+  "tune-R-target|destroy=collision;max_expansions=2000000;neighborhood_size=4": {
+   "family": "lns2",
+   "sources": {},
+   "params": {
+    "destroy": "collision",
+    "max_expansions": 2000000,
+    "neighborhood_size": 4
+   },
+   "meta": {
+    "setting": "tune-R-target",
+    "role": "config"
+   }
+  },
+  "tune-R-target|destroy=collision;max_expansions=2000000;neighborhood_size=16": {
+   "family": "lns2",
+   "sources": {},
+   "params": {
+    "destroy": "collision",
+    "max_expansions": 2000000,
+    "neighborhood_size": 16
+   },
+   "meta": {
+    "setting": "tune-R-target",
+    "role": "config"
+   }
+  },
+  "tune-H-target|default": {
+   "family": "lns2",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "setting": "tune-H-target",
+    "role": "config"
+   }
+  },
+  "tune-H-target|destroy=adaptive;max_expansions=300000;neighborhood_size=8": {
+   "family": "lns2",
+   "sources": {},
+   "params": {
+    "destroy": "adaptive",
+    "max_expansions": 300000,
+    "neighborhood_size": 8
+   },
+   "meta": {
+    "setting": "tune-H-target",
+    "role": "config"
+   }
+  },
+  "tune-H-target|destroy=adaptive;max_expansions=2000000;neighborhood_size=4": {
+   "family": "lns2",
+   "sources": {},
+   "params": {
+    "destroy": "adaptive",
+    "max_expansions": 2000000,
+    "neighborhood_size": 4
+   },
+   "meta": {
+    "setting": "tune-H-target",
+    "role": "config"
+   }
+  },
+  "tune-H-target|destroy=adaptive;max_expansions=2000000;neighborhood_size=16": {
+   "family": "lns2",
+   "sources": {},
+   "params": {
+    "destroy": "adaptive",
+    "max_expansions": 2000000,
+    "neighborhood_size": 16
+   },
+   "meta": {
+    "setting": "tune-H-target",
+    "role": "config"
+   }
+  },
+  "tune-H-target|destroy=collision;max_expansions=300000;neighborhood_size=8": {
+   "family": "lns2",
+   "sources": {},
+   "params": {
+    "destroy": "collision",
+    "max_expansions": 300000,
+    "neighborhood_size": 8
+   },
+   "meta": {
+    "setting": "tune-H-target",
+    "role": "config"
+   }
+  },
+  "tune-H-target|destroy=collision;max_expansions=2000000;neighborhood_size=4": {
+   "family": "lns2",
+   "sources": {},
+   "params": {
+    "destroy": "collision",
+    "max_expansions": 2000000,
+    "neighborhood_size": 4
+   },
+   "meta": {
+    "setting": "tune-H-target",
+    "role": "config"
+   }
+  },
+  "tune-H-target|destroy=collision;max_expansions=2000000;neighborhood_size=16": {
+   "family": "lns2",
+   "sources": {},
+   "params": {
+    "destroy": "collision",
+    "max_expansions": 2000000,
+    "neighborhood_size": 16
+   },
+   "meta": {
+    "setting": "tune-H-target",
+    "role": "config"
+   }
+  }
+ },
+ "groups": [
+  {
+   "sets": [
+    "tune-S1-target-blocks-random-1",
+    "tune-S1-target-empty-random-1",
+    "tune-S1-target-maze-random-1",
+    "tune-S1-target-rooms-random-1",
+    "tune-S1-target-warehouse-random-1",
+    "tune-S1-target-warehouse-deep-random-1",
+    "tune-S1-target-warehouse-wide-random-1",
+    "tune-S1-target-blocks-flow@0.5-1",
+    "tune-S1-target-empty-flow@0.5-1",
+    "tune-S1-target-maze-flow@0.5-1",
+    "tune-S1-target-rooms-flow@0.5-1",
+    "tune-S1-target-warehouse-flow@0.5-1",
+    "tune-S1-target-warehouse-deep-flow@0.5-1",
+    "tune-S1-target-warehouse-wide-flow@0.5-1",
+    "tune-S1-target-blocks-swap@0.5-1",
+    "tune-S1-target-empty-swap@0.5-1",
+    "tune-S1-target-maze-swap@0.5-1",
+    "tune-S1-target-rooms-swap@0.5-1",
+    "tune-S1-target-warehouse-swap@0.5-1",
+    "tune-S1-target-warehouse-deep-swap@0.5-1"
+   ],
+   "candidates": [
+    "tune-S1-target|default",
+    "tune-S1-target|destroy=adaptive;max_expansions=300000;neighborhood_size=8",
+    "tune-S1-target|destroy=adaptive;max_expansions=2000000;neighborhood_size=4",
+    "tune-S1-target|destroy=adaptive;max_expansions=2000000;neighborhood_size=16",
+    "tune-S1-target|destroy=collision;max_expansions=300000;neighborhood_size=8",
+    "tune-S1-target|destroy=collision;max_expansions=2000000;neighborhood_size=4",
+    "tune-S1-target|destroy=collision;max_expansions=2000000;neighborhood_size=16"
+   ],
+   "time_limit": 120.0,
+   "metric": "success",
+   "setting": "tune-S1-target"
+  },
+  {
+   "sets": [
+    "tune-S2-target-blocks-random-1",
+    "tune-S2-target-empty-random-1",
+    "tune-S2-target-maze-random-1",
+    "tune-S2-target-warehouse-random-1",
+    "tune-S2-target-warehouse-deep-random-1",
+    "tune-S2-target-warehouse-tight-random-1",
+    "tune-S2-target-warehouse-wide-random-1",
+    "tune-S2-target-blocks-flow@0.5-1",
+    "tune-S2-target-empty-flow@0.5-1",
+    "tune-S2-target-maze-flow@0.5-1",
+    "tune-S2-target-warehouse-flow@0.5-1",
+    "tune-S2-target-warehouse-deep-flow@0.5-1",
+    "tune-S2-target-warehouse-tight-flow@0.5-1",
+    "tune-S2-target-warehouse-wide-flow@0.5-1",
+    "tune-S2-target-blocks-swap@0.5-1",
+    "tune-S2-target-empty-swap@0.5-1",
+    "tune-S2-target-maze-swap@0.5-1",
+    "tune-S2-target-warehouse-swap@0.5-1",
+    "tune-S2-target-warehouse-deep-swap@0.5-1",
+    "tune-S2-target-warehouse-tight-swap@0.5-1"
+   ],
+   "candidates": [
+    "tune-S2-target|default",
+    "tune-S2-target|destroy=adaptive;max_expansions=300000;neighborhood_size=8",
+    "tune-S2-target|destroy=adaptive;max_expansions=2000000;neighborhood_size=4",
+    "tune-S2-target|destroy=adaptive;max_expansions=2000000;neighborhood_size=16",
+    "tune-S2-target|destroy=collision;max_expansions=300000;neighborhood_size=8",
+    "tune-S2-target|destroy=collision;max_expansions=2000000;neighborhood_size=4",
+    "tune-S2-target|destroy=collision;max_expansions=2000000;neighborhood_size=16"
+   ],
+   "time_limit": 120.0,
+   "metric": "success",
+   "setting": "tune-S2-target"
+  },
+  {
+   "sets": [
+    "tune-S3-target-blocks-random-1",
+    "tune-S3-target-empty-random-1",
+    "tune-S3-target-maze-random-1",
+    "tune-S3-target-warehouse-random-1",
+    "tune-S3-target-warehouse-deep-random-1",
+    "tune-S3-target-warehouse-tight-random-1",
+    "tune-S3-target-warehouse-wide-random-1",
+    "tune-S3-target-blocks-flow@0.5-1",
+    "tune-S3-target-empty-flow@0.5-1",
+    "tune-S3-target-maze-flow@0.5-1",
+    "tune-S3-target-warehouse-flow@0.5-1",
+    "tune-S3-target-warehouse-deep-flow@0.5-1",
+    "tune-S3-target-warehouse-tight-flow@0.5-1",
+    "tune-S3-target-warehouse-wide-flow@0.5-1",
+    "tune-S3-target-blocks-swap@0.5-1",
+    "tune-S3-target-empty-swap@0.5-1",
+    "tune-S3-target-maze-swap@0.5-1",
+    "tune-S3-target-warehouse-swap@0.5-1",
+    "tune-S3-target-warehouse-deep-swap@0.5-1",
+    "tune-S3-target-warehouse-tight-swap@0.5-1"
+   ],
+   "candidates": [
+    "tune-S3-target|default",
+    "tune-S3-target|destroy=adaptive;max_expansions=300000;neighborhood_size=8",
+    "tune-S3-target|destroy=adaptive;max_expansions=2000000;neighborhood_size=4",
+    "tune-S3-target|destroy=adaptive;max_expansions=2000000;neighborhood_size=16",
+    "tune-S3-target|destroy=collision;max_expansions=300000;neighborhood_size=8",
+    "tune-S3-target|destroy=collision;max_expansions=2000000;neighborhood_size=4",
+    "tune-S3-target|destroy=collision;max_expansions=2000000;neighborhood_size=16"
+   ],
+   "time_limit": 120.0,
+   "metric": "success",
+   "setting": "tune-S3-target"
+  },
+  {
+   "sets": [
+    "tune-R-target-blocks-random-1",
+    "tune-R-target-empty-random-1",
+    "tune-R-target-maze-random-1",
+    "tune-R-target-rooms-random-1",
+    "tune-R-target-warehouse-random-1",
+    "tune-R-target-warehouse-deep-random-1",
+    "tune-R-target-warehouse-wide-random-1",
+    "tune-R-target-blocks-flow@0.5-1",
+    "tune-R-target-empty-flow@0.5-1",
+    "tune-R-target-maze-flow@0.5-1",
+    "tune-R-target-rooms-flow@0.5-1",
+    "tune-R-target-warehouse-flow@0.5-1",
+    "tune-R-target-warehouse-deep-flow@0.5-1",
+    "tune-R-target-warehouse-wide-flow@0.5-1",
+    "tune-R-target-blocks-swap@0.5-1",
+    "tune-R-target-empty-swap@0.5-1",
+    "tune-R-target-maze-swap@0.5-1",
+    "tune-R-target-rooms-swap@0.5-1",
+    "tune-R-target-warehouse-swap@0.5-1",
+    "tune-R-target-warehouse-deep-swap@0.5-1"
+   ],
+   "candidates": [
+    "tune-R-target|default",
+    "tune-R-target|destroy=adaptive;max_expansions=300000;neighborhood_size=8",
+    "tune-R-target|destroy=adaptive;max_expansions=2000000;neighborhood_size=4",
+    "tune-R-target|destroy=adaptive;max_expansions=2000000;neighborhood_size=16",
+    "tune-R-target|destroy=collision;max_expansions=300000;neighborhood_size=8",
+    "tune-R-target|destroy=collision;max_expansions=2000000;neighborhood_size=4",
+    "tune-R-target|destroy=collision;max_expansions=2000000;neighborhood_size=16"
+   ],
+   "time_limit": 120.0,
+   "metric": "success",
+   "setting": "tune-R-target"
+  },
+  {
+   "sets": [
+    "tune-H-target-blocks-random-1",
+    "tune-H-target-empty-random-1",
+    "tune-H-target-warehouse-random-1",
+    "tune-H-target-warehouse-deep-random-1",
+    "tune-H-target-warehouse-tight-random-1",
+    "tune-H-target-warehouse-wide-random-1",
+    "tune-H-target-blocks-flow@0.5-1",
+    "tune-H-target-empty-flow@0.5-1",
+    "tune-H-target-warehouse-flow@0.5-1",
+    "tune-H-target-warehouse-deep-flow@0.5-1",
+    "tune-H-target-warehouse-tight-flow@0.5-1",
+    "tune-H-target-warehouse-wide-flow@0.5-1",
+    "tune-H-target-blocks-swap@0.5-1",
+    "tune-H-target-empty-swap@0.5-1",
+    "tune-H-target-warehouse-swap@0.5-1",
+    "tune-H-target-warehouse-deep-swap@0.5-1",
+    "tune-H-target-warehouse-tight-swap@0.5-1",
+    "tune-H-target-warehouse-wide-swap@0.5-1",
+    "tune-H-target-blocks-random-2",
+    "tune-H-target-empty-random-2"
+   ],
+   "candidates": [
+    "tune-H-target|default",
+    "tune-H-target|destroy=adaptive;max_expansions=300000;neighborhood_size=8",
+    "tune-H-target|destroy=adaptive;max_expansions=2000000;neighborhood_size=4",
+    "tune-H-target|destroy=adaptive;max_expansions=2000000;neighborhood_size=16",
+    "tune-H-target|destroy=collision;max_expansions=300000;neighborhood_size=8",
+    "tune-H-target|destroy=collision;max_expansions=2000000;neighborhood_size=4",
+    "tune-H-target|destroy=collision;max_expansions=2000000;neighborhood_size=16"
+   ],
+   "time_limit": 120.0,
+   "metric": "success",
+   "setting": "tune-H-target"
+  }
+ ],
+ "note": "re-run of tune-lns2-v1-p1 after the soft-search horizon fix; same sets and configurations"
+}

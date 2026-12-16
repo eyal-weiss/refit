@@ -1,0 +1,1155 @@
+{
+ "name": "sel-v1-S3-pp_pibt-r2",
+ "code_hash": "dc0c464518",
+ "kind": "selection",
+ "recipe": "v1",
+ "sets": {
+  "val-v1-S3-pp_pibt-r2-blocks-random-101": {
+   "layout": "data/layouts/suite/blocks_101.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 41250,
+   "tag": "val-v1-S3-pp_pibt-r2-blocks-random-101",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks",
+   "map_seed": 101
+  },
+  "val-v1-S3-pp_pibt-r2-empty-random-101": {
+   "layout": "data/layouts/suite/empty_101.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 32048,
+   "tag": "val-v1-S3-pp_pibt-r2-empty-random-101",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "empty",
+   "map_seed": 101
+  },
+  "val-v1-S3-pp_pibt-r2-maze-random-101": {
+   "layout": "data/layouts/suite/maze_101.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 49685,
+   "tag": "val-v1-S3-pp_pibt-r2-maze-random-101",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze",
+   "map_seed": 101
+  },
+  "val-v1-S3-pp_pibt-r2-warehouse-random-101": {
+   "layout": "data/layouts/suite/warehouse_101.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 41051,
+   "tag": "val-v1-S3-pp_pibt-r2-warehouse-random-101",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse",
+   "map_seed": 101
+  },
+  "val-v1-S3-pp_pibt-r2-warehouse-deep-random-101": {
+   "layout": "data/layouts/suite/warehouse-deep_101.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 46841,
+   "tag": "val-v1-S3-pp_pibt-r2-warehouse-deep-random-101",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-deep",
+   "map_seed": 101
+  },
+  "val-v1-S3-pp_pibt-r2-warehouse-tight-random-101": {
+   "layout": "data/layouts/suite/warehouse-tight_101.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 32759,
+   "tag": "val-v1-S3-pp_pibt-r2-warehouse-tight-random-101",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-tight",
+   "map_seed": 101
+  },
+  "val-v1-S3-pp_pibt-r2-warehouse-wide-random-101": {
+   "layout": "data/layouts/suite/warehouse-wide_101.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 47243,
+   "tag": "val-v1-S3-pp_pibt-r2-warehouse-wide-random-101",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide",
+   "map_seed": 101
+  },
+  "val-v1-S3-pp_pibt-r2-blocks-flow@0.5-101": {
+   "layout": "data/layouts/suite/blocks_101.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 2,
+   "rng_seed": 47711,
+   "tag": "val-v1-S3-pp_pibt-r2-blocks-flow@0.5-101",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S3-pp_pibt-r2-empty-flow@0.5-101": {
+   "layout": "data/layouts/suite/empty_101.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 31599,
+   "tag": "val-v1-S3-pp_pibt-r2-empty-flow@0.5-101",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "empty",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S3-pp_pibt-r2-maze-flow@0.5-101": {
+   "layout": "data/layouts/suite/maze_101.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 36041,
+   "tag": "val-v1-S3-pp_pibt-r2-maze-flow@0.5-101",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S3-pp_pibt-r2-warehouse-flow@0.5-101": {
+   "layout": "data/layouts/suite/warehouse_101.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 37299,
+   "tag": "val-v1-S3-pp_pibt-r2-warehouse-flow@0.5-101",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S3-pp_pibt-r2-warehouse-deep-flow@0.5-101": {
+   "layout": "data/layouts/suite/warehouse-deep_101.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 47619,
+   "tag": "val-v1-S3-pp_pibt-r2-warehouse-deep-flow@0.5-101",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-deep",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S3-pp_pibt-r2-warehouse-tight-flow@0.5-101": {
+   "layout": "data/layouts/suite/warehouse-tight_101.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 37386,
+   "tag": "val-v1-S3-pp_pibt-r2-warehouse-tight-flow@0.5-101",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-tight",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S3-pp_pibt-r2-warehouse-wide-flow@0.5-101": {
+   "layout": "data/layouts/suite/warehouse-wide_101.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 37083,
+   "tag": "val-v1-S3-pp_pibt-r2-warehouse-wide-flow@0.5-101",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S3-pp_pibt-r2-blocks-swap@0.5-101": {
+   "layout": "data/layouts/suite/blocks_101.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 38694,
+   "tag": "val-v1-S3-pp_pibt-r2-blocks-swap@0.5-101",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks",
+   "map_seed": 101,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S3-pp_pibt-r2-empty-swap@0.5-101": {
+   "layout": "data/layouts/suite/empty_101.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 39222,
+   "tag": "val-v1-S3-pp_pibt-r2-empty-swap@0.5-101",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "empty",
+   "map_seed": 101,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S3-pp_pibt-r2-maze-swap@0.5-101": {
+   "layout": "data/layouts/suite/maze_101.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 32944,
+   "tag": "val-v1-S3-pp_pibt-r2-maze-swap@0.5-101",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze",
+   "map_seed": 101,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S3-pp_pibt-r2-warehouse-swap@0.5-101": {
+   "layout": "data/layouts/suite/warehouse_101.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 44010,
+   "tag": "val-v1-S3-pp_pibt-r2-warehouse-swap@0.5-101",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse",
+   "map_seed": 101,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S3-pp_pibt-r2-warehouse-deep-swap@0.5-101": {
+   "layout": "data/layouts/suite/warehouse-deep_101.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 42618,
+   "tag": "val-v1-S3-pp_pibt-r2-warehouse-deep-swap@0.5-101",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-deep",
+   "map_seed": 101,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S3-pp_pibt-r2-warehouse-tight-swap@0.5-101": {
+   "layout": "data/layouts/suite/warehouse-tight_101.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 42899,
+   "tag": "val-v1-S3-pp_pibt-r2-warehouse-tight-swap@0.5-101",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-tight",
+   "map_seed": 101,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S3-pp_pibt-r2-warehouse-wide-swap@0.5-101": {
+   "layout": "data/layouts/suite/warehouse-wide_101.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 39458,
+   "tag": "val-v1-S3-pp_pibt-r2-warehouse-wide-swap@0.5-101",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide",
+   "map_seed": 101,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S3-pp_pibt-r2-blocks-random-102": {
+   "layout": "data/layouts/suite/blocks_102.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 33848,
+   "tag": "val-v1-S3-pp_pibt-r2-blocks-random-102",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks",
+   "map_seed": 102
+  },
+  "val-v1-S3-pp_pibt-r2-empty-random-102": {
+   "layout": "data/layouts/suite/empty_102.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 48650,
+   "tag": "val-v1-S3-pp_pibt-r2-empty-random-102",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "empty",
+   "map_seed": 102
+  },
+  "val-v1-S3-pp_pibt-r2-maze-random-102": {
+   "layout": "data/layouts/suite/maze_102.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 47279,
+   "tag": "val-v1-S3-pp_pibt-r2-maze-random-102",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze",
+   "map_seed": 102
+  },
+  "val-v1-S3-pp_pibt-r2-warehouse-random-102": {
+   "layout": "data/layouts/suite/warehouse_102.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 34881,
+   "tag": "val-v1-S3-pp_pibt-r2-warehouse-random-102",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse",
+   "map_seed": 102
+  },
+  "val-v1-S3-pp_pibt-r2-warehouse-deep-random-102": {
+   "layout": "data/layouts/suite/warehouse-deep_102.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 30755,
+   "tag": "val-v1-S3-pp_pibt-r2-warehouse-deep-random-102",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-deep",
+   "map_seed": 102
+  },
+  "val-v1-S3-pp_pibt-r2-warehouse-tight-random-102": {
+   "layout": "data/layouts/suite/warehouse-tight_102.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 37421,
+   "tag": "val-v1-S3-pp_pibt-r2-warehouse-tight-random-102",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-tight",
+   "map_seed": 102
+  },
+  "val-v1-S3-pp_pibt-r2-warehouse-wide-random-102": {
+   "layout": "data/layouts/suite/warehouse-wide_102.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 30385,
+   "tag": "val-v1-S3-pp_pibt-r2-warehouse-wide-random-102",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide",
+   "map_seed": 102
+  },
+  "val-v1-S3-pp_pibt-r2-blocks-flow@0.5-102": {
+   "layout": "data/layouts/suite/blocks_102.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 47877,
+   "tag": "val-v1-S3-pp_pibt-r2-blocks-flow@0.5-102",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks",
+   "map_seed": 102,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S3-pp_pibt-r2-empty-flow@0.5-102": {
+   "layout": "data/layouts/suite/empty_102.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 31413,
+   "tag": "val-v1-S3-pp_pibt-r2-empty-flow@0.5-102",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "empty",
+   "map_seed": 102,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S3-pp_pibt-r2-maze-flow@0.5-102": {
+   "layout": "data/layouts/suite/maze_102.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 35315,
+   "tag": "val-v1-S3-pp_pibt-r2-maze-flow@0.5-102",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze",
+   "map_seed": 102,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S3-pp_pibt-r2-warehouse-flow@0.5-102": {
+   "layout": "data/layouts/suite/warehouse_102.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 39177,
+   "tag": "val-v1-S3-pp_pibt-r2-warehouse-flow@0.5-102",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse",
+   "map_seed": 102,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S3-pp_pibt-r2-warehouse-deep-flow@0.5-102": {
+   "layout": "data/layouts/suite/warehouse-deep_102.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 37113,
+   "tag": "val-v1-S3-pp_pibt-r2-warehouse-deep-flow@0.5-102",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-deep",
+   "map_seed": 102,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S3-pp_pibt-r2-warehouse-tight-flow@0.5-102": {
+   "layout": "data/layouts/suite/warehouse-tight_102.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 35088,
+   "tag": "val-v1-S3-pp_pibt-r2-warehouse-tight-flow@0.5-102",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-tight",
+   "map_seed": 102,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S3-pp_pibt-r2-warehouse-wide-flow@0.5-102": {
+   "layout": "data/layouts/suite/warehouse-wide_102.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 46657,
+   "tag": "val-v1-S3-pp_pibt-r2-warehouse-wide-flow@0.5-102",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide",
+   "map_seed": 102,
+   "structure": "flow@0.5"
+  },
+  "val-v1-S3-pp_pibt-r2-blocks-swap@0.5-102": {
+   "layout": "data/layouts/suite/blocks_102.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 44412,
+   "tag": "val-v1-S3-pp_pibt-r2-blocks-swap@0.5-102",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks",
+   "map_seed": 102,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S3-pp_pibt-r2-empty-swap@0.5-102": {
+   "layout": "data/layouts/suite/empty_102.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 44652,
+   "tag": "val-v1-S3-pp_pibt-r2-empty-swap@0.5-102",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "empty",
+   "map_seed": 102,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S3-pp_pibt-r2-maze-swap@0.5-102": {
+   "layout": "data/layouts/suite/maze_102.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 46698,
+   "tag": "val-v1-S3-pp_pibt-r2-maze-swap@0.5-102",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze",
+   "map_seed": 102,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S3-pp_pibt-r2-warehouse-swap@0.5-102": {
+   "layout": "data/layouts/suite/warehouse_102.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 31408,
+   "tag": "val-v1-S3-pp_pibt-r2-warehouse-swap@0.5-102",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse",
+   "map_seed": 102,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S3-pp_pibt-r2-warehouse-deep-swap@0.5-102": {
+   "layout": "data/layouts/suite/warehouse-deep_102.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 37696,
+   "tag": "val-v1-S3-pp_pibt-r2-warehouse-deep-swap@0.5-102",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-deep",
+   "map_seed": 102,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S3-pp_pibt-r2-warehouse-tight-swap@0.5-102": {
+   "layout": "data/layouts/suite/warehouse-tight_102.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 46217,
+   "tag": "val-v1-S3-pp_pibt-r2-warehouse-tight-swap@0.5-102",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-tight",
+   "map_seed": 102,
+   "structure": "swap@0.5"
+  },
+  "val-v1-S3-pp_pibt-r2-warehouse-wide-swap@0.5-102": {
+   "layout": "data/layouts/suite/warehouse-wide_102.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 34584,
+   "tag": "val-v1-S3-pp_pibt-r2-warehouse-wide-swap@0.5-102",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide",
+   "map_seed": 102,
+   "structure": "swap@0.5"
+  },
+  "sanity-v1-S3-pp_pibt-r2-blocks-random-101": {
+   "layout": "data/layouts/suite/blocks_101.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 44100,
+   "tag": "sanity-v1-S3-pp_pibt-r2-blocks-random-101",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks",
+   "map_seed": 101
+  },
+  "sanity-v1-S3-pp_pibt-r2-empty-random-101": {
+   "layout": "data/layouts/suite/empty_101.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 45494,
+   "tag": "sanity-v1-S3-pp_pibt-r2-empty-random-101",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "empty",
+   "map_seed": 101
+  },
+  "sanity-v1-S3-pp_pibt-r2-maze-random-101": {
+   "layout": "data/layouts/suite/maze_101.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 49545,
+   "tag": "sanity-v1-S3-pp_pibt-r2-maze-random-101",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze",
+   "map_seed": 101
+  },
+  "sanity-v1-S3-pp_pibt-r2-warehouse-random-101": {
+   "layout": "data/layouts/suite/warehouse_101.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 55693,
+   "tag": "sanity-v1-S3-pp_pibt-r2-warehouse-random-101",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse",
+   "map_seed": 101
+  },
+  "sanity-v1-S3-pp_pibt-r2-warehouse-deep-random-101": {
+   "layout": "data/layouts/suite/warehouse-deep_101.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 47470,
+   "tag": "sanity-v1-S3-pp_pibt-r2-warehouse-deep-random-101",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-deep",
+   "map_seed": 101
+  },
+  "sanity-v1-S3-pp_pibt-r2-warehouse-tight-random-101": {
+   "layout": "data/layouts/suite/warehouse-tight_101.json",
+   "motion": "forward_rotate",
+   "fleet": "7x2x2,3x3x2,13x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 40208,
+   "tag": "sanity-v1-S3-pp_pibt-r2-warehouse-tight-random-101",
+   "setting": "S3",
+   "agents": 23,
+   "map_type": "warehouse-tight",
+   "map_seed": 101
+  },
+  "sanity-v1-S3-pp_pibt-r2-warehouse-wide-random-101": {
+   "layout": "data/layouts/suite/warehouse-wide_101.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 56028,
+   "tag": "sanity-v1-S3-pp_pibt-r2-warehouse-wide-random-101",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "warehouse-wide",
+   "map_seed": 101
+  },
+  "sanity-v1-S3-pp_pibt-r2-blocks-flow@0.5-101": {
+   "layout": "data/layouts/suite/blocks_101.json",
+   "motion": "forward_rotate",
+   "fleet": "9x2x2,4x3x2,17x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 52448,
+   "tag": "sanity-v1-S3-pp_pibt-r2-blocks-flow@0.5-101",
+   "setting": "S3",
+   "agents": 30,
+   "map_type": "blocks",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  },
+  "sanity-v1-S3-pp_pibt-r2-empty-flow@0.5-101": {
+   "layout": "data/layouts/suite/empty_101.json",
+   "motion": "forward_rotate",
+   "fleet": "10x2x2,5x3x2,21x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 53607,
+   "tag": "sanity-v1-S3-pp_pibt-r2-empty-flow@0.5-101",
+   "setting": "S3",
+   "agents": 36,
+   "map_type": "empty",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  },
+  "sanity-v1-S3-pp_pibt-r2-maze-flow@0.5-101": {
+   "layout": "data/layouts/suite/maze_101.json",
+   "motion": "forward_rotate",
+   "fleet": "1x2x2,1x3x2,2x1x1",
+   "following": true,
+   "rotation_sweep": true,
+   "well_formed": true,
+   "n": 1,
+   "rng_seed": 41663,
+   "tag": "sanity-v1-S3-pp_pibt-r2-maze-flow@0.5-101",
+   "setting": "S3",
+   "agents": 4,
+   "map_type": "maze",
+   "map_seed": 101,
+   "structure": "flow@0.5"
+  }
+ },
+ "candidates": {
+  "v1-S3-pp_pibt-r2:597dbe3e": {
+   "family": "pp_pibt",
+   "sources": {
+    "pp_pibt.replan": "def replan(view, state):\n    # Plan everyone at the start, whenever a planned agent is off its plan, and every `retry` steps while some\n    # agents have no plan; keep the current order (planned agents first).\n    t = state[\"time\"]\n    if t == 0 or state[\"off_plan\"] or (state[\"unplanned\"] and t - state[\"last_plan\"] >= state[\"retry\"]):\n        return {\"order\": list(state[\"order\"]), \"keep\": False}\n    return None\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-S3-pp_pibt-r2",
+    "key": "597dbe3ec4dfae90",
+    "role": "seed",
+    "final": false
+   }
+  },
+  "v1-S3-pp_pibt-r2:fec49d81": {
+   "family": "pp_pibt",
+   "sources": {
+    "pp_pibt.replan": "import random\n\n_mem = {}\n\n\ndef replan(view, state):\n    t = state[\"time\"]\n    n = view.n_agents\n    if t == 0 or _mem.get(\"last_t\", -1) > t or _mem.get(\"n\") != n:\n        _mem.clear()\n        _mem[\"n\"] = n\n        _mem[\"abest\"] = [None] * n\n        _mem[\"aprog\"] = [0] * n\n        _mem[\"best\"] = None\n        _mem[\"last_improve\"] = 0\n        _mem[\"last_shake\"] = 0\n        _mem[\"shakes\"] = 0\n    _mem[\"last_t\"] = t\n\n    poses = state[\"poses\"]\n    at_goal = state[\"at_goal\"]\n    INF = view.INF\n    big = 10 * (view.width + view.height)\n\n    dists = []\n    for i in range(n):\n        d = view.dist(i, tuple(poses[i]))\n        dists.append(d if d < INF else big)\n\n    abest = _mem[\"abest\"]\n    aprog = _mem[\"aprog\"]\n    for i in range(n):\n        d = dists[i]\n        if at_goal[i] or abest[i] is None or d < abest[i]:\n            abest[i] = d\n            aprog[i] = t\n    stuck = [0 if at_goal[i] else t - aprog[i] for i in range(n)]\n\n    total = sum(dists[i] for i in range(n) if not at_goal[i])\n    if _mem[\"best\"] is None or total < _mem[\"best\"]:\n        _mem[\"best\"] = total\n        _mem[\"last_improve\"] = t\n\n    retry = max(1, state[\"retry\"])\n    tu = state[\"time_used\"]\n    off = list(state[\"off_plan\"])\n    unpl = list(state[\"unplanned\"])\n    cur = list(state[\"order\"])\n    pos_in = {a: k for k, a in enumerate(cur)}\n\n    stuck_thr = max(15, 2 * retry)\n\n    def aged_order():\n        hot = [i for i in range(n) if stuck[i] >= stuck_thr]\n        hot.sort(key=lambda i: (-min(stuck[i] // 10, 10), -view.agents[i][\"area\"], pos_in.get(i, i)))\n        hs = set(hot)\n        rest = [i for i in cur if i not in hs]\n        # agents already at goal go after the others that still need to move\n        moving = [i for i in rest if not at_goal[i]]\n        done = [i for i in rest if at_goal[i]]\n        return hot + moving + done\n\n    def shaken_order():\n        _mem[\"shakes\"] += 1\n        sh = _mem[\"shakes\"]\n        rng = random.Random(t * 7919 + 31 * sh + n * 101)\n        noise = 0.3 + 0.3 * min(sh, 5)\n        scored = []\n        for i in range(n):\n            if at_goal[i]:\n                scored.append((1, rng.random(), i))\n                continue\n            a = view.agents[i]\n            base = 1 + dists[i] + 3 * a[\"area\"] + 4 * min(stuck[i], 100)\n            scored.append((0, -base * (1.0 + noise * rng.random()), i))\n        scored.sort()\n        return [s[2] for s in scored]\n\n    if t == 0:\n        return {\"order\": cur, \"keep\": False}\n\n    # Late in the budget: cheap repairs only.\n    if tu > 0.8:\n        need = set(off)\n        if unpl and t - state[\"last_plan\"] >= retry:\n            need.update(unpl)\n        if need:\n            order = [i for i in aged_order() if i in need]\n            return {\"order\": order, \"keep\": True}\n        return None\n\n    # Global stagnation: shuffled full replan to break deadlocks.\n    window = max(20, 3 * retry) + 10 * min(_mem[\"shakes\"], 6)\n    if (not all(at_goal) and t - _mem[\"last_improve\"] >= window\n            and t - _mem[\"last_shake\"] >= window and tu < 0.65):\n        _mem[\"last_shake\"] = t\n        _mem[\"last_improve\"] = t\n        _mem[\"best\"] = total\n        return {\"order\": shaken_order(), \"keep\": False}\n\n    if off or (unpl and t - state[\"last_plan\"] >= retry):\n        return {\"order\": aged_order(), \"keep\": False}\n    return None\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-S3-pp_pibt-r2",
+    "key": "fec49d81a025fe88",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-S3-pp_pibt-r2:da6782a4": {
+   "family": "pp_pibt",
+   "sources": {
+    "pp_pibt.replan": "import random\n\nmem = {}\n\n\ndef replan(view, state):\n    t = state[\"time\"]\n    n = view.n_agents\n    if t == 0 or mem.get(\"t\", -1) >= t or \"best\" not in mem:\n        mem.clear()\n        mem[\"best\"] = None\n        mem[\"last_imp\"] = t\n        mem[\"last_shuffle\"] = t\n        mem[\"shuffles\"] = 0\n    mem[\"t\"] = t\n\n    poses = state[\"poses\"]\n    at_goal = state[\"at_goal\"]\n    if all(at_goal):\n        return None\n\n    big = 10 ** 6\n    dists = []\n    total = 0\n    for i in range(n):\n        if at_goal[i]:\n            dists.append(0)\n            continue\n        d = view.dist(i, tuple(poses[i]))\n        if d >= view.INF:\n            d = big\n        dists.append(d)\n        total += d\n    if mem[\"best\"] is None or total < mem[\"best\"]:\n        mem[\"best\"] = total\n        mem[\"last_imp\"] = t\n\n    off_plan = list(state[\"off_plan\"])\n    unplanned = list(state[\"unplanned\"])\n    unplanned_set = set(unplanned)\n\n    first_step = t == 0\n    drifted = bool(off_plan)\n    retry_due = bool(unplanned) and t - state[\"last_plan\"] >= state[\"retry\"]\n\n    late = state[\"time_used\"] > 0.85\n    window = 10\n    stuck = (not late and t - mem[\"last_imp\"] >= window\n             and t - mem[\"last_shuffle\"] >= window)\n\n    if not (first_step or drifted or retry_due or stuck):\n        return None\n\n    if late:\n        return {\"order\": list(state[\"order\"]), \"keep\": False}\n\n    if first_step:\n        order = sorted(range(n), key=lambda i: (\n            at_goal[i], -view.agents[i][\"area\"], -dists[i], i))\n        return {\"order\": order, \"keep\": False}\n\n    if stuck:\n        mem[\"shuffles\"] += 1\n        mem[\"last_shuffle\"] = t\n        rng = random.Random(t * 7919 + mem[\"shuffles\"] * 104729 + n * 31)\n        active = [i for i in range(n) if not at_goal[i]]\n        done = [i for i in range(n) if at_goal[i]]\n        rng.shuffle(active)\n        rng.shuffle(done)\n        # occasionally let a parked agent go first so it can be routed aside explicitly\n        order = active + done\n        return {\"order\": order, \"keep\": False}\n\n    cur = list(state[\"order\"])\n    front = [i for i in cur if i in unplanned_set and not at_goal[i]]\n    mid = [i for i in cur if i not in unplanned_set and not at_goal[i]]\n    back = [i for i in cur if at_goal[i]]\n    order = front + mid + back\n\n    if n > 30 and not retry_due:\n        off_set = set(off_plan)\n        listed = [i for i in order if i in off_set or i in unplanned_set]\n        if listed:\n            return {\"order\": listed, \"keep\": True}\n    return {\"order\": order, \"keep\": False}\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-S3-pp_pibt-r2",
+    "key": "da6782a4626ceb1d",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-S3-pp_pibt-r2:c0bb43a4": {
+   "family": "pp_pibt",
+   "sources": {
+    "pp_pibt.replan": "def replan(view, state):\n    t = state[\"time\"]\n    first_step = t == 0\n    drifted = bool(state[\"off_plan\"])\n    retry_due = bool(state[\"unplanned\"]) and t - state[\"last_plan\"] >= state[\"retry\"]\n    if first_step or drifted or retry_due:\n        return {\"order\": list(state[\"order\"]), \"keep\": False}\n    return None\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-S3-pp_pibt-r2",
+    "key": "c0bb43a4c2dcb129",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-S3-pp_pibt-r2:facb4dbc": {
+   "family": "pp_pibt",
+   "sources": {
+    "pp_pibt.replan": "import random\n\n_mem = {}\n\n\ndef replan(view, state):\n    t = state[\"time\"]\n    n = view.n_agents\n    if t == 0 or _mem.get(\"last_t\", -1) > t or _mem.get(\"n\") != n:\n        _mem.clear()\n        _mem[\"n\"] = n\n        _mem[\"abest\"] = [None] * n\n        _mem[\"aprog\"] = [0] * n\n        _mem[\"best\"] = None\n        _mem[\"last_improve\"] = 0\n        _mem[\"last_shake\"] = 0\n        _mem[\"shakes\"] = 0\n        _mem[\"route\"] = {}\n    _mem[\"last_t\"] = t\n\n    poses = state[\"poses\"]\n    at_goal = state[\"at_goal\"]\n    INF = view.INF\n    big = 10 * (view.width + view.height)\n\n    dists = []\n    for i in range(n):\n        d = view.dist(i, tuple(poses[i]))\n        dists.append(d if d < INF else big)\n\n    abest = _mem[\"abest\"]\n    aprog = _mem[\"aprog\"]\n    for i in range(n):\n        d = dists[i]\n        if at_goal[i] or abest[i] is None or d < abest[i]:\n            abest[i] = d\n            aprog[i] = t\n    stuck = [0 if at_goal[i] else t - aprog[i] for i in range(n)]\n\n    total = sum(dists[i] for i in range(n) if not at_goal[i])\n    if _mem[\"best\"] is None or total < _mem[\"best\"]:\n        _mem[\"best\"] = total\n        _mem[\"last_improve\"] = t\n\n    retry = max(1, state[\"retry\"])\n    tu = state[\"time_used\"]\n    off = list(state[\"off_plan\"])\n    unpl = list(state[\"unplanned\"])\n    cur = list(state[\"order\"])\n    pos_in = {a: k for k, a in enumerate(cur)}\n    stuck_thr = max(15, 2 * retry)\n\n    def key(i):\n        a = view.agents[i]\n        return (1 if at_goal[i] else 0, -a[\"area\"], -dists[i], i)\n\n    def route_blockers(agents):\n        occ = {}\n        for j in range(n):\n            for c in view.cells(j, tuple(poses[j])):\n                occ[c] = j\n        rcache = _mem[\"route\"]\n        if len(rcache) > 4000:\n            rcache.clear()\n        res = []\n        seen = set(agents)\n        for i in agents:\n            p = tuple(poses[i])\n            rk = (i, p)\n            cells = rcache.get(rk)\n            if cells is None:\n                cells = []\n                cs = set()\n                d = view.dist(i, p)\n                steps = 0\n                if d < INF:\n                    while d > 0 and steps < 200:\n                        bq = None\n                        bd = d\n                        for q in view.neighbours(i, p):\n                            dq = view.dist(i, q)\n                            if dq < bd:\n                                bd = dq\n                                bq = q\n                        if bq is None:\n                            break\n                        p = bq\n                        d = bd\n                        steps += 1\n                        for c in view.cells(i, p):\n                            if c not in cs:\n                                cs.add(c)\n                                cells.append(c)\n                rcache[rk] = cells\n            for c in cells:\n                j = occ.get(c)\n                if j is not None and j not in seen:\n                    seen.add(j)\n                    res.append(j)\n        return res\n\n    def evaluate_orders(cands, budget):\n        tb = view.toolbox\n        cap = 20000 if n <= 12 else 8000\n        hold_k = 2 * retry + 10\n        used = 0\n        best_o, best_s = cands[0], None\n        for order in cands:\n            if used + n > budget and best_s is not None:\n                break\n            table = tb.new_table()\n            fails = 0\n            cost = 0\n            for i in order:\n                used += 1\n                p = tuple(poses[i])\n                path = table.path(i, p, cap=cap)\n                if path is None:\n                    fails += 1\n                    table.hold(i, p, hold_k)\n                    cost += 3 * dists[i] + hold_k\n                else:\n                    table.add_path(i, path)\n                    cost += len(path) - 1\n            sc = (fails, cost)\n            if best_s is None or sc < best_s:\n                best_s = sc\n                best_o = list(order)\n            if fails == 0 and len(cands) > 1 and used > 2 * n and best_s[0] == 0 and order is not cands[0]:\n                pass\n        return best_o\n\n    def noisy(rng, noise, stuck_w):\n        scored = []\n        for i in range(n):\n            if at_goal[i]:\n                scored.append((1, rng.random(), i))\n                continue\n            a = view.agents[i]\n            base = 1 + dists[i] + 3 * a[\"area\"] + stuck_w * min(stuck[i], 100)\n            scored.append((0, -base * (1.0 + noise * rng.random()), i))\n        scored.sort()\n        return [s[2] for s in scored]\n\n    def aged_order():\n        hot = [i for i in range(n) if stuck[i] >= stuck_thr]\n        hot.sort(key=lambda i: (-min(stuck[i] // 10, 10), -view.agents[i][\"area\"], pos_in.get(i, i)))\n        front = list(hot)\n        hs = set(hot)\n        if hot and tu < 0.6:\n            for j in route_blockers(hot[:6]):\n                if j not in hs:\n                    hs.add(j)\n                    front.append(j)\n        rest = [i for i in cur if i not in hs]\n        moving = [i for i in rest if not at_goal[i]]\n        done = [i for i in rest if at_goal[i]]\n        return front + moving + done\n\n    if t == 0:\n        try:\n            cands = [cur, sorted(range(n), key=key)]\n            rng = random.Random(1234 + n)\n            for k in range(6):\n                cands.append(noisy(rng, 0.3 + 0.2 * k, 0))\n            budget = max(3 * n, min(500, 12 * n)) if n > 4 else 60\n            return {\"order\": evaluate_orders(cands, budget), \"keep\": False}\n        except Exception:\n            return {\"order\": cur, \"keep\": False}\n\n    if tu > 0.8:\n        need = set(off)\n        if unpl and t - state[\"last_plan\"] >= retry:\n            need.update(unpl)\n        if need:\n            order = [i for i in aged_order() if i in need]\n            return {\"order\": order, \"keep\": True}\n        return None\n\n    window = max(20, 3 * retry) + 10 * min(_mem[\"shakes\"], 6)\n    if (not all(at_goal) and t - _mem[\"last_improve\"] >= window\n            and t - _mem[\"last_shake\"] >= window and tu < 0.65):\n        _mem[\"last_shake\"] = t\n        _mem[\"last_improve\"] = t\n        _mem[\"best\"] = total\n        _mem[\"shakes\"] += 1\n        sh = _mem[\"shakes\"]\n        rng = random.Random(t * 7919 + 31 * sh + n * 101)\n        noise = 0.3 + 0.3 * min(sh, 5)\n        first = noisy(rng, noise, 4)\n        if tu < 0.45:\n            try:\n                cands = [first]\n                for k in range(4):\n                    cands.append(noisy(rng, noise + 0.2 * k, 4))\n                budget = max(2 * n, min(300, 6 * n))\n                if tu > 0.3:\n                    budget = 2 * n\n                return {\"order\": evaluate_orders(cands, budget), \"keep\": False}\n            except Exception:\n                return {\"order\": first, \"keep\": False}\n        return {\"order\": first, \"keep\": False}\n\n    if off or (unpl and t - state[\"last_plan\"] >= retry):\n        return {\"order\": aged_order(), \"keep\": False}\n    return None\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-S3-pp_pibt-r2",
+    "key": "facb4dbc14105518",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-S3-pp_pibt-r2:9a755678": {
+   "family": "pp_pibt",
+   "sources": {
+    "pp_pibt.replan": "import random\nimport itertools\n\n_mem = {}\n\n\ndef replan(view, state):\n    t = state[\"time\"]\n    n = view.n_agents\n    if t == 0 or _mem.get(\"last_t\", -1) > t or _mem.get(\"n\") != n:\n        _mem.clear()\n        _mem[\"n\"] = n\n        _mem[\"best\"] = None\n        _mem[\"last_improve\"] = 0\n        _mem[\"last_full\"] = -10 ** 9\n        _mem[\"last_base\"] = -10 ** 9\n        _mem[\"shakes\"] = 0\n        _mem[\"unpl_since\"] = {}\n        _mem[\"route\"] = {}\n        _mem[\"repairs\"] = 0\n    _mem[\"last_t\"] = t\n\n    poses = state[\"poses\"]\n    at_goal = state[\"at_goal\"]\n    INF = view.INF\n    big = 10 * (view.width + view.height)\n    dcache = {}\n\n    def dist(i):\n        if i in dcache:\n            return dcache[i]\n        d = view.dist(i, tuple(poses[i]))\n        d = d if d < INF else big\n        dcache[i] = d\n        return d\n\n    def key(i):\n        a = view.agents[i]\n        return (1 if at_goal[i] else 0, -a[\"area\"], -dist(i), i)\n\n    retry = max(1, state[\"retry\"])\n    tu = state[\"time_used\"]\n    window = max(10, 2 * retry) + 5 * min(_mem[\"shakes\"], 6)\n\n    off = list(state[\"off_plan\"])\n    unpl = list(state[\"unplanned\"])\n    us = _mem[\"unpl_since\"]\n    unpl_set = set(unpl)\n    for i in list(us.keys()):\n        if i not in unpl_set:\n            del us[i]\n    for i in unpl:\n        if i not in us:\n            us[i] = t\n\n    def age(i):\n        return t - us.get(i, t)\n\n    rng = random.Random(t * 7919 + 31 * _mem[\"shakes\"] + n)\n\n    def noisy_order(first, shakes):\n        noise = 0.5 + 0.5 * min(shakes, 4)\n        fs = set(first)\n        scored = []\n        for i in range(n):\n            if i in fs:\n                continue\n            if at_goal[i]:\n                scored.append((1, 0.0, i))\n            else:\n                a = view.agents[i]\n                s = -(dist(i) + 3 * a[\"area\"]) * (1.0 + noise * rng.random())\n                scored.append((0, s, i))\n        scored.sort()\n        return list(first) + [s[2] for s in scored]\n\n    def search(first, budget):\n        tb = view.toolbox\n        cap = 20000 if n <= 12 else 8000\n        hold_k = 2 * retry + 10\n        used = [0]\n        fs0 = set(first)\n        base = list(first) + [i for i in sorted(range(n), key=key) if i not in fs0]\n        best = [base, None]\n\n        def evaluate(order):\n            table = tb.new_table()\n            fails = []\n            cost = 0\n            for i in order:\n                used[0] += 1\n                p = tuple(poses[i])\n                path = table.path(i, p, cap=cap)\n                if path is None:\n                    fails.append(i)\n                    table.hold(i, p, hold_k)\n                    cost += 3 * dist(i) + hold_k\n                else:\n                    table.add_path(i, path)\n                    cost += len(path) - 1\n            sc = (len(fails), cost)\n            if best[1] is None or sc < best[1]:\n                best[1] = sc\n                best[0] = list(order)\n            return sc, fails\n\n        try:\n            if n <= 4:\n                cands = [base]\n                for p in itertools.permutations(range(n)):\n                    lp = list(p)\n                    if lp != base:\n                        cands.append(lp)\n                for o in cands:\n                    if used[0] + n > budget:\n                        break\n                    sc, _ = evaluate(o)\n                    if sc[0] == 0 and o is base:\n                        pass\n            else:\n                cur = base\n                seen = set()\n                k = 0\n                while used[0] + n <= budget:\n                    tc = tuple(cur)\n                    if tc in seen:\n                        cur = noisy_order(first, _mem[\"shakes\"] + k)\n                        k += 1\n                        tc = tuple(cur)\n                        if tc in seen:\n                            break\n                    seen.add(tc)\n                    sc, fails = evaluate(cur)\n                    if sc[0] == 0:\n                        break\n                    fset = set(fails)\n                    if rng.random() < 0.3:\n                        cur = noisy_order([i for i in cur if i in fset], _mem[\"shakes\"] + k)\n                        k += 1\n                    else:\n                        cur = [i for i in cur if i in fset] + [i for i in cur if i not in fset]\n        except Exception:\n            return base\n        return best[0]\n\n    def budget_for(scale):\n        b = max(3 * n, min(400, 10 * n)) if n > 4 else 120\n        b = int(b * scale)\n        if tu > 0.4:\n            b //= 2\n        if tu > 0.6:\n            b = min(b, 2 * n)\n        return max(n, b)\n\n    if t == 0:\n        _mem[\"last_full\"] = 0\n        _mem[\"last_base\"] = 0\n        return {\"order\": search([], budget_for(1.0)), \"keep\": False}\n\n    total = 0\n    for i in range(n):\n        if not at_goal[i]:\n            total += dist(i)\n    if _mem[\"best\"] is None or total < _mem[\"best\"]:\n        _mem[\"best\"] = total\n        _mem[\"last_improve\"] = t\n\n    if tu > 0.85:\n        if off:\n            return {\"order\": sorted(set(off), key=key), \"keep\": True}\n        return None\n\n    needy_ng = [i for i in unpl if not at_goal[i]]\n    stuck_age = max([age(i) for i in needy_ng] or [0])\n    trouble = bool(off) or bool(needy_ng)\n    if not trouble:\n        _mem[\"repairs\"] = 0\n    cool = (retry * (1 + min(_mem[\"shakes\"], 8))) if n <= 8 else window\n\n    # Escalation 1: stagnation -> searched full replan.\n    if (trouble and tu < 0.7 and t - _mem[\"last_full\"] >= cool and\n            (t - _mem[\"last_improve\"] >= window or stuck_age >= 2 * retry + 4)):\n        _mem[\"shakes\"] += 1\n        _mem[\"last_full\"] = t\n        _mem[\"last_base\"] = t\n        _mem[\"last_improve\"] = t\n        _mem[\"best\"] = total\n        _mem[\"repairs\"] = 0\n        first = sorted(needy_ng, key=lambda i: (-age(i), key(i)))\n        return {\"order\": search(first, budget_for(1.0)), \"keep\": False}\n\n    # Escalation 2: many off-plan -> quick searched full replan.\n    if off and len(off) > max(3, n // 3) and tu < 0.7 and t - _mem[\"last_full\"] >= retry:\n        _mem[\"last_full\"] = t\n        _mem[\"last_base\"] = t\n        _mem[\"repairs\"] = 0\n        return {\"order\": search([], budget_for(0.4)), \"keep\": False}\n\n    # Escalation 3 (baseline behaviour): local repairs keep failing -> full replan\n    # in current order with the host's restarts.\n    if (trouble and tu < 0.75 and _mem[\"repairs\"] >= 3 and\n            t - _mem[\"last_base\"] >= max(retry, 3)):\n        _mem[\"last_base\"] = t\n        _mem[\"repairs\"] = 0\n        first = sorted(needy_ng, key=lambda i: (-age(i), key(i)))\n        fs = set(first)\n        order = first + [i for i in state[\"order\"] if i not in fs]\n        return {\"order\": order, \"keep\": False}\n\n    # Local repair.\n    listed = []\n    seen = set()\n\n    def push(i):\n        if i not in seen:\n            seen.add(i)\n            listed.append(i)\n\n    retry_now = bool(unpl) and (bool(off) or t - state[\"last_plan\"] >= retry)\n    prim = list(off)\n    if retry_now:\n        prim += needy_ng\n    for i in sorted(set(prim), key=lambda i: (-age(i), key(i))):\n        push(i)\n\n    if retry_now and needy_ng:\n        occ = {}\n        for j in range(n):\n            for c in view.cells(j, tuple(poses[j])):\n                occ[c] = j\n        rcache = _mem[\"route\"]\n        if len(rcache) > 4000:\n            rcache.clear()\n        blockers = set()\n        for i in needy_ng:\n            p = tuple(poses[i])\n            rk = (i, p)\n            cells = rcache.get(rk)\n            if cells is None:\n                cells = set(view.cells(i, p))\n                d = view.dist(i, p)\n                steps = 0\n                if d < INF:\n                    while d > 0 and steps < 300:\n                        bq = None\n                        bd = d\n                        for q in view.neighbours(i, p):\n                            dq = view.dist(i, q)\n                            if dq < bd:\n                                bd = dq\n                                bq = q\n                        if bq is None:\n                            break\n                        p = bq\n                        d = bd\n                        steps += 1\n                        cells.update(view.cells(i, p))\n                rcache[rk] = cells\n            for c in cells:\n                j = occ.get(c)\n                if j is not None and j != i:\n                    blockers.add(j)\n        for j in sorted(blockers, key=key):\n            push(j)\n        for i in unpl:\n            push(i)\n\n    if listed:\n        _mem[\"repairs\"] += 1\n        return {\"order\": listed, \"keep\": True}\n    return None\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-S3-pp_pibt-r2",
+    "key": "9a75567872462755",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-S3-pp_pibt-r2:f0a0a4ef": {
+   "family": "pp_pibt",
+   "sources": {
+    "pp_pibt.replan": "import random\n\nmem = {}\n\n\ndef replan(view, state):\n    t = state[\"time\"]\n    n = view.n_agents\n    big = 10 ** 6\n    if t == 0 or mem.get(\"t\", -1) >= t or \"best\" not in mem:\n        mem.clear()\n        mem[\"best\"] = None\n        mem[\"last_imp\"] = t\n        mem[\"last_shuffle\"] = t\n        mem[\"shuffles\"] = 0\n        mem[\"abest\"] = [big + 1] * n\n        mem[\"aimp\"] = [t] * n\n    mem[\"t\"] = t\n\n    poses = state[\"poses\"]\n    at_goal = state[\"at_goal\"]\n    if all(at_goal):\n        return None\n\n    abest = mem[\"abest\"]\n    aimp = mem[\"aimp\"]\n    dists = []\n    total = 0\n    for i in range(n):\n        if at_goal[i]:\n            d = 0\n        else:\n            d = view.dist(i, tuple(poses[i]))\n            if d >= view.INF:\n                d = big\n        dists.append(d)\n        total += d\n        if d < abest[i]:\n            abest[i] = d\n            aimp[i] = t\n    if mem[\"best\"] is None or total < mem[\"best\"]:\n        mem[\"best\"] = total\n        mem[\"last_imp\"] = t\n\n    off_plan = list(state[\"off_plan\"])\n    unplanned = list(state[\"unplanned\"])\n    unplanned_set = set(unplanned)\n\n    first_step = t == 0\n    drifted = bool(off_plan)\n    retry_due = bool(unplanned) and t - state[\"last_plan\"] >= state[\"retry\"]\n\n    late = state[\"time_used\"] > 0.85\n    window = 10 + 2 * min(mem[\"shuffles\"], 10)\n    stuck = (not late and t - mem[\"last_imp\"] >= window\n             and t - mem[\"last_shuffle\"] >= window)\n\n    if not (first_step or drifted or retry_due or stuck):\n        return None\n\n    if late:\n        return {\"order\": list(state[\"order\"]), \"keep\": False}\n\n    if first_step:\n        order = sorted(range(n), key=lambda i: (\n            at_goal[i], -view.agents[i][\"area\"], -dists[i], i))\n        return {\"order\": order, \"keep\": False}\n\n    if stuck:\n        mem[\"shuffles\"] += 1\n        mem[\"last_shuffle\"] = t\n        rng = random.Random(t * 7919 + mem[\"shuffles\"] * 104729 + n * 31)\n        active = [i for i in range(n) if not at_goal[i]]\n        done = [i for i in range(n) if at_goal[i]]\n        rng.shuffle(done)\n        if mem[\"shuffles\"] % 2 == 1:\n            stalled = [i for i in active if t - aimp[i] >= window]\n            rest = [i for i in active if t - aimp[i] < window]\n            rng.shuffle(stalled)\n            rng.shuffle(rest)\n            order = stalled + rest + done\n        else:\n            rng.shuffle(active)\n            order = active + done\n        return {\"order\": order, \"keep\": False}\n\n    cur = list(state[\"order\"])\n    front = [i for i in cur if i in unplanned_set and not at_goal[i]]\n    mid = [i for i in cur if i not in unplanned_set and not at_goal[i]]\n    back = [i for i in cur if at_goal[i]]\n    order = front + mid + back\n\n    if n > 30 and not retry_due:\n        off_set = set(off_plan)\n        listed = [i for i in order if i in off_set or i in unplanned_set]\n        if listed:\n            return {\"order\": listed, \"keep\": True}\n    return {\"order\": order, \"keep\": False}\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-S3-pp_pibt-r2",
+    "key": "f0a0a4ef824fe318",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-S3-pp_pibt-r2:02acd297": {
+   "family": "pp_pibt",
+   "sources": {
+    "pp_pibt.replan": "import heapq\nimport random\nimport itertools\n\n_mem = {}\n\n\ndef replan(view, state):\n    t = state[\"time\"]\n    n = view.n_agents\n    m = _mem\n    if t == 0 or m.get(\"last_t\", -1) > t or m.get(\"n\") != n:\n        m.clear()\n        m.update(n=n, route={}, gowner=None, rank=None, best=None, last_improve=0,\n                 last_full=0, last_base=0, fulls=0, shakes=0, repairs=0,\n                 unpl_since={}, abest=[None] * n, aprog=[0] * n)\n    m[\"last_t\"] = t\n\n    poses = state[\"poses\"]\n    at_goal = state[\"at_goal\"]\n    agents = view.agents\n    INF = view.INF\n    big = 10 * (view.width + view.height)\n    retry = max(1, state[\"retry\"])\n    tu = state[\"time_used\"]\n    pos_in = {a: k for k, a in enumerate(state[\"order\"])}\n\n    dists = []\n    for i in range(n):\n        d = view.dist(i, tuple(poses[i]))\n        dists.append(d if d < INF else big)\n    abest, aprog = m[\"abest\"], m[\"aprog\"]\n    for i in range(n):\n        if at_goal[i] or abest[i] is None or dists[i] < abest[i]:\n            abest[i] = dists[i]\n            aprog[i] = t\n    stuck = [0 if at_goal[i] else t - aprog[i] for i in range(n)]\n    total = sum(dists[i] for i in range(n) if not at_goal[i])\n    if m[\"best\"] is None or total < m[\"best\"]:\n        m[\"best\"] = total\n        m[\"last_improve\"] = t\n\n    unpl = list(state[\"unplanned\"])\n    off = list(state[\"off_plan\"])\n    us = m[\"unpl_since\"]\n    uset = set(unpl)\n    for i in list(us.keys()):\n        if i not in uset:\n            del us[i]\n    for i in unpl:\n        if i not in us:\n            us[i] = t\n\n    def age(i):\n        return t - us.get(i, t)\n\n    if m[\"gowner\"] is None:\n        gowner = {}\n        for j in range(n):\n            g = agents[j][\"goal\"]\n            if g[2] is None:\n                cs = set()\n                for h in range(4):\n                    if view.fits(j, (g[0], g[1], h)):\n                        cs.update(view.cells(j, (g[0], g[1], h)))\n            else:\n                cs = set(view.cells(j, tuple(g)))\n            for c in cs:\n                gowner.setdefault(c, []).append(j)\n        m[\"gowner\"] = gowner\n    gowner = m[\"gowner\"]\n\n    def route(i, p):\n        cache = m[\"route\"]\n        if len(cache) > 6000:\n            cache.clear()\n        k0 = (i, p)\n        if k0 in cache:\n            return cache[k0]\n        cells = set(view.cells(i, p))\n        d = view.dist(i, p)\n        steps = 0\n        while d < INF and d > 0 and steps < 300:\n            bq, bd = None, d\n            for q in view.neighbours(i, p):\n                dq = view.dist(i, q)\n                if dq < bd:\n                    bq, bd = q, dq\n            if bq is None:\n                break\n            p, d = bq, bd\n            steps += 1\n            cells.update(view.cells(i, p))\n        cache[k0] = cells\n        return cells\n\n    def skey(i):\n        return (1 if at_goal[i] else 0, -agents[i][\"area\"], -dists[i], i)\n\n    def dep_order(pref):\n        pref = set(pref)\n        succ = [set() for _ in range(n)]\n        indeg = [0] * n\n        for i in range(n):\n            if at_goal[i]:\n                continue\n            for c in route(i, tuple(poses[i])):\n                for j in gowner.get(c, ()):\n                    if j != i and j not in succ[i]:\n                        succ[i].add(j)\n                        indeg[j] += 1\n\n        def key(i, *mid):\n            return (0 if i in pref else 1, 1 if at_goal[i] else 0, -min(stuck[i] // 10, 8),\n                    *mid, -agents[i][\"area\"], -dists[i], i)\n\n        done = [False] * n\n        heap = [(key(i), i) for i in range(n) if indeg[i] == 0]\n        heapq.heapify(heap)\n        order = []\n        while len(order) < n:\n            if heap:\n                _, i = heapq.heappop(heap)\n                if done[i]:\n                    continue\n            else:\n                i = min((x for x in range(n) if not done[x]), key=lambda x: key(x, indeg[x]))\n            done[i] = True\n            order.append(i)\n            for j in succ[i]:\n                if not done[j]:\n                    indeg[j] -= 1\n                    if indeg[j] == 0:\n                        heapq.heappush(heap, (key(j), j))\n        return order\n\n    rng = random.Random(t * 7919 + 31 * m[\"shakes\"] + n)\n\n    def noisy_order(first, shakes):\n        noise = 0.5 + 0.5 * min(shakes, 4)\n        fs = set(first)\n        scored = []\n        for i in range(n):\n            if i in fs:\n                continue\n            if at_goal[i]:\n                scored.append((1, 0.0, i))\n            else:\n                s = -(dists[i] + 3 * agents[i][\"area\"]) * (1.0 + noise * rng.random())\n                scored.append((0, s, i))\n        scored.sort()\n        return list(first) + [s[2] for s in scored]\n\n    def search(seeds, first, budget):\n        tb = view.toolbox\n        cap = 20000 if n <= 12 else 8000\n        hold_k = 2 * retry + 10\n        used = [0]\n        best = [None, None]\n\n        def evaluate(order):\n            table = tb.new_table()\n            fails = []\n            cost = 0\n            for i in order:\n                used[0] += 1\n                p = tuple(poses[i])\n                path = table.path(i, p, cap=cap)\n                if path is None:\n                    fails.append(i)\n                    table.hold(i, p, hold_k)\n                    cost += 3 * dists[i] + hold_k\n                else:\n                    table.add_path(i, path)\n                    cost += len(path) - 1\n            sc = (len(fails), cost)\n            if best[1] is None or sc < best[1]:\n                best[1] = sc\n                best[0] = list(order)\n            return sc, fails\n\n        seen = set()\n        try:\n            last_fails = []\n            for o in seeds:\n                to = tuple(o)\n                if to in seen:\n                    continue\n                if best[1] is not None and used[0] + n > budget:\n                    break\n                seen.add(to)\n                sc, fl = evaluate(o)\n                if best[0] == list(o):\n                    last_fails = fl\n            if best[1] is not None and best[1][0] > 0 and n > 4:\n                fset = set(last_fails)\n                cur = [i for i in best[0] if i in fset] + [i for i in best[0] if i not in fset]\n                k = 0\n                while used[0] + n <= budget:\n                    tc = tuple(cur)\n                    if tc in seen:\n                        cur = noisy_order(first, m[\"shakes\"] + k)\n                        k += 1\n                        tc = tuple(cur)\n                        if tc in seen:\n                            break\n                    seen.add(tc)\n                    sc, fails = evaluate(cur)\n                    if sc[0] == 0:\n                        break\n                    fset = set(fails)\n                    if rng.random() < 0.3:\n                        cur = noisy_order([i for i in cur if i in fset], m[\"shakes\"] + k)\n                        k += 1\n                    else:\n                        cur = [i for i in cur if i in fset] + [i for i in cur if i not in fset]\n        except Exception:\n            pass\n        res = best[0] if best[0] is not None else list(seeds[0])\n        m[\"rank\"] = {a: r for r, a in enumerate(res)}\n        return res\n\n    def budget_for(scale):\n        b = max(3 * n, min(400, 10 * n)) if n > 4 else 120\n        b = int(b * scale)\n        if tu > 0.4:\n            b //= 2\n        if tu > 0.6:\n            b = min(b, 2 * n)\n        return max(n, b)\n\n    def full_search(pref, scale):\n        m[\"last_full\"] = t\n        m[\"last_base\"] = t\n        m[\"fulls\"] += 1\n        m[\"repairs\"] = 0\n        first = sorted(pref, key=lambda i: (-age(i), -stuck[i], skey(i)))\n        fs = set(first)\n        seeds = [dep_order(pref),\n                 first + [i for i in sorted(range(n), key=skey) if i not in fs],\n                 first + [i for i in state[\"order\"] if i not in fs]]\n        return {\"order\": search(seeds, first, budget_for(scale)), \"keep\": False}\n\n    if t == 0:\n        seeds = [dep_order(()), sorted(range(n), key=skey)]\n        if n <= 4:\n            for p in itertools.permutations(range(n)):\n                seeds.append(list(p))\n        m[\"last_full\"] = 0\n        m[\"last_base\"] = 0\n        return {\"order\": search(seeds, [], budget_for(1.0)), \"keep\": False}\n\n    rank = m[\"rank\"] or {}\n\n    def rk(i):\n        return (rank.get(i, n + pos_in.get(i, i)), i)\n\n    if tu > 0.85:\n        return {\"order\": sorted(set(off), key=rk), \"keep\": True} if off else None\n\n    early = tu < 0.7\n    needy = [i for i in unpl if not at_goal[i]]\n    stuck_age = max([age(i) for i in needy] or [0])\n    trouble_any = bool(off) or bool(needy)\n    if not trouble_any:\n        m[\"repairs\"] = 0\n\n    # Escalation 1: agents unplanned too long.\n    if (early and needy and stuck_age >= 2 * retry + 2\n            and t - m[\"last_full\"] >= 3 * retry):\n        m[\"shakes\"] += 1\n        m[\"last_improve\"] = t\n        m[\"best\"] = total\n        return full_search(needy, 1.0)\n\n    # Escalation 2: global stagnation.\n    window = max(20, 3 * retry) + 10 * min(m[\"fulls\"], 5)\n    if (early and not all(at_goal) and t - m[\"last_improve\"] >= window\n            and t - m[\"last_full\"] >= window):\n        m[\"shakes\"] += 1\n        m[\"last_improve\"] = t\n        m[\"best\"] = total\n        return full_search([i for i in range(n) if stuck[i] >= window // 2 or i in uset], 1.0)\n\n    # Escalation 3: many off-plan -> quick searched full replan.\n    if off and len(off) > max(3, n // 3) and early and t - m[\"last_full\"] >= retry:\n        return full_search(needy, 0.4)\n\n    # Escalation 4: repeated failing local repairs -> baseline full replan, current order.\n    if (trouble_any and tu < 0.75 and m[\"repairs\"] >= 3 and\n            t - m[\"last_base\"] >= max(retry, 3)):\n        m[\"last_base\"] = t\n        m[\"repairs\"] = 0\n        first = sorted(needy, key=lambda i: (-age(i), rk(i)))\n        fs = set(first)\n        return {\"order\": first + [i for i in state[\"order\"] if i not in fs], \"keep\": False}\n\n    trouble = set(off)\n    if unpl and (off or t - state[\"last_plan\"] >= retry):\n        trouble.update(unpl)\n    if not trouble:\n        return None\n\n    occ = None\n    if tu < 0.6:\n        occ = {}\n        for j in range(n):\n            for c in view.cells(j, tuple(poses[j])):\n                occ[c] = j\n    extra = set()\n    for i in trouble:\n        if at_goal[i]:\n            continue\n        for c in route(i, tuple(poses[i])):\n            for j in gowner.get(c, ()):\n                if j != i and j not in trouble and at_goal[j]:\n                    extra.add(j)\n            if occ is not None:\n                j = occ.get(c)\n                if j is not None and j != i and j not in trouble:\n                    extra.add(j)\n    ex = sorted(extra, key=rk)[:max(8, n // 3)]\n    if early and len(trouble) + len(ex) > (2 * n) // 3 and t - m[\"last_full\"] >= retry:\n        return full_search([i for i in trouble if not at_goal[i]], 0.4)\n    m[\"repairs\"] += 1\n    prim = sorted(trouble, key=lambda i: (-age(i), rk(i)))\n    return {\"order\": prim + ex, \"keep\": True}\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-S3-pp_pibt-r2",
+    "key": "02acd297187b7dd9",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-S3-pp_pibt-r2:eed1ef26": {
+   "family": "pp_pibt",
+   "sources": {
+    "pp_pibt.replan": "import heapq\nimport random\nimport itertools\n\n_mem = {}\n\n\ndef replan(view, state):\n    t = state[\"time\"]\n    n = view.n_agents\n    m = _mem\n    if t == 0 or m.get(\"last_t\", -1) > t or m.get(\"n\") != n:\n        m.clear()\n        m.update(n=n, route={}, gowner=None, rank=None, best=None, last_improve=0,\n                 last_full=0, last_base=0, fulls=0, shakes=0, repairs=0,\n                 unpl_since={}, abest=[None] * n, aprog=[0] * n)\n    m[\"last_t\"] = t\n\n    poses = state[\"poses\"]\n    at_goal = state[\"at_goal\"]\n    agents = view.agents\n    INF = view.INF\n    big = 10 * (view.width + view.height)\n    retry = max(1, state[\"retry\"])\n    tu = state[\"time_used\"]\n    pos_in = {a: k for k, a in enumerate(state[\"order\"])}\n\n    if all(at_goal) and not state[\"off_plan\"]:\n        return None\n\n    dists = []\n    for i in range(n):\n        d = view.dist(i, tuple(poses[i]))\n        dists.append(d if d < INF else big)\n    abest, aprog = m[\"abest\"], m[\"aprog\"]\n    for i in range(n):\n        if at_goal[i] or abest[i] is None or dists[i] < abest[i]:\n            abest[i] = dists[i]\n            aprog[i] = t\n    stuck = [0 if at_goal[i] else t - aprog[i] for i in range(n)]\n    total = sum(dists[i] for i in range(n) if not at_goal[i])\n    if m[\"best\"] is None or total < m[\"best\"]:\n        m[\"best\"] = total\n        m[\"last_improve\"] = t\n\n    unpl = list(state[\"unplanned\"])\n    off = list(state[\"off_plan\"])\n    us = m[\"unpl_since\"]\n    uset = set(unpl)\n    for i in list(us.keys()):\n        if i not in uset:\n            del us[i]\n    for i in unpl:\n        if i not in us:\n            us[i] = t\n\n    def age(i):\n        return t - us.get(i, t)\n\n    if m[\"gowner\"] is None:\n        gowner = {}\n        for j in range(n):\n            g = agents[j][\"goal\"]\n            if g[2] is None:\n                cs = set()\n                for h in range(4):\n                    if view.fits(j, (g[0], g[1], h)):\n                        cs.update(view.cells(j, (g[0], g[1], h)))\n            else:\n                cs = set(view.cells(j, tuple(g)))\n            for c in cs:\n                gowner.setdefault(c, []).append(j)\n        m[\"gowner\"] = gowner\n    gowner = m[\"gowner\"]\n\n    def route(i, p):\n        cache = m[\"route\"]\n        if len(cache) > 6000:\n            cache.clear()\n        k0 = (i, p)\n        if k0 in cache:\n            return cache[k0]\n        cells = set(view.cells(i, p))\n        d = view.dist(i, p)\n        steps = 0\n        while d < INF and d > 0 and steps < 300:\n            bq, bd = None, d\n            for q in view.neighbours(i, p):\n                dq = view.dist(i, q)\n                if dq < bd:\n                    bq, bd = q, dq\n            if bq is None:\n                break\n            p, d = bq, bd\n            steps += 1\n            cells.update(view.cells(i, p))\n        cache[k0] = cells\n        return cells\n\n    def skey(i):\n        return (1 if at_goal[i] else 0, -agents[i][\"area\"], -dists[i], i)\n\n    def dep_order(pref):\n        pref = set(pref)\n        succ = [set() for _ in range(n)]\n        indeg = [0] * n\n        for i in range(n):\n            if at_goal[i]:\n                continue\n            for c in route(i, tuple(poses[i])):\n                for j in gowner.get(c, ()):\n                    if j != i and j not in succ[i]:\n                        succ[i].add(j)\n                        indeg[j] += 1\n\n        def key(i, *mid):\n            return (0 if i in pref else 1, 1 if at_goal[i] else 0, -min(stuck[i] // 10, 8),\n                    *mid, -agents[i][\"area\"], -dists[i], i)\n\n        done = [False] * n\n        heap = [(key(i), i) for i in range(n) if indeg[i] == 0]\n        heapq.heapify(heap)\n        order = []\n        while len(order) < n:\n            if heap:\n                _, i = heapq.heappop(heap)\n                if done[i]:\n                    continue\n            else:\n                i = min((x for x in range(n) if not done[x]), key=lambda x: key(x, indeg[x]))\n            done[i] = True\n            order.append(i)\n            for j in succ[i]:\n                if not done[j]:\n                    indeg[j] -= 1\n                    if indeg[j] == 0:\n                        heapq.heappush(heap, (key(j), j))\n        return order\n\n    rng = random.Random(t * 7919 + 31 * m[\"shakes\"] + n * 104729 + 17)\n\n    def noisy_order(first, shakes):\n        noise = 0.5 + 0.5 * min(shakes, 4)\n        fs = set(first)\n        scored = []\n        for i in range(n):\n            if i in fs:\n                continue\n            if at_goal[i]:\n                scored.append((1, rng.random(), i))\n            else:\n                s = -(dists[i] + 3 * agents[i][\"area\"]) * (1.0 + noise * rng.random())\n                scored.append((0, s, i))\n        scored.sort()\n        return list(first) + [s[2] for s in scored]\n\n    def shake_order(window, kind):\n        # Parent 1's perturbation: stalled-first or fully random among unfinished.\n        active = [i for i in range(n) if not at_goal[i]]\n        done = [i for i in range(n) if at_goal[i]]\n        rng.shuffle(done)\n        if kind % 2 == 1:\n            stalled = [i for i in active if stuck[i] >= window or i in uset]\n            ss = set(stalled)\n            rest = [i for i in active if i not in ss]\n            rng.shuffle(stalled)\n            rng.shuffle(rest)\n            return stalled + rest + done\n        rng.shuffle(active)\n        return active + done\n\n    def search(seeds, first, budget):\n        tb = view.toolbox\n        cap = 20000 if n <= 12 else 8000\n        hold_k = 2 * retry + 10\n        used = [0]\n        best = [None, None]\n\n        def evaluate(order):\n            table = tb.new_table()\n            fails = []\n            cost = 0\n            for i in order:\n                used[0] += 1\n                p = tuple(poses[i])\n                path = table.path(i, p, cap=cap)\n                if path is None:\n                    fails.append(i)\n                    table.hold(i, p, hold_k)\n                    cost += 3 * dists[i] + hold_k\n                else:\n                    table.add_path(i, path)\n                    cost += len(path) - 1\n            sc = (len(fails), cost)\n            if best[1] is None or sc < best[1]:\n                best[1] = sc\n                best[0] = list(order)\n            return sc, fails\n\n        seen = set()\n        try:\n            last_fails = []\n            for o in seeds:\n                to = tuple(o)\n                if to in seen:\n                    continue\n                if best[1] is not None and used[0] + n > budget:\n                    break\n                seen.add(to)\n                sc, fl = evaluate(o)\n                if best[0] == list(o):\n                    last_fails = fl\n            if best[1] is not None and best[1][0] > 0 and n > 4:\n                fset = set(last_fails)\n                cur = [i for i in best[0] if i in fset] + [i for i in best[0] if i not in fset]\n                k = 0\n                while used[0] + n <= budget:\n                    tc = tuple(cur)\n                    if tc in seen:\n                        cur = noisy_order(first, m[\"shakes\"] + k)\n                        k += 1\n                        tc = tuple(cur)\n                        if tc in seen:\n                            break\n                    seen.add(tc)\n                    sc, fails = evaluate(cur)\n                    if sc[0] == 0:\n                        break\n                    fset = set(fails)\n                    if rng.random() < 0.3:\n                        cur = noisy_order([i for i in cur if i in fset], m[\"shakes\"] + k)\n                        k += 1\n                    else:\n                        cur = [i for i in cur if i in fset] + [i for i in cur if i not in fset]\n        except Exception:\n            pass\n        res = best[0] if best[0] is not None else list(seeds[0])\n        m[\"rank\"] = {a: r for r, a in enumerate(res)}\n        return res\n\n    def budget_for(scale):\n        b = max(3 * n, min(400, 10 * n)) if n > 4 else 120\n        b = int(b * scale)\n        if tu > 0.4:\n            b //= 2\n        if tu > 0.6:\n            b = min(b, 2 * n)\n        return max(n, b)\n\n    def full_search(pref, scale, shake_window=None):\n        m[\"last_full\"] = t\n        m[\"last_base\"] = t\n        m[\"fulls\"] += 1\n        m[\"repairs\"] = 0\n        first = sorted(pref, key=lambda i: (-age(i), -stuck[i], skey(i)))\n        fs = set(first)\n        base = [dep_order(pref),\n                first + [i for i in sorted(range(n), key=skey) if i not in fs],\n                first + [i for i in state[\"order\"] if i not in fs]]\n        if shake_window is not None:\n            k = m[\"shakes\"]\n            seeds = [shake_order(shake_window, k), base[0],\n                     shake_order(shake_window, k + 1)] + base[1:]\n        else:\n            seeds = base\n        return {\"order\": search(seeds, first, budget_for(scale)), \"keep\": False}\n\n    if t == 0:\n        seeds = [dep_order(()), sorted(range(n), key=skey)]\n        if n <= 4:\n            for p in itertools.permutations(range(n)):\n                seeds.append(list(p))\n        m[\"last_full\"] = 0\n        m[\"last_base\"] = 0\n        return {\"order\": search(seeds, [], budget_for(1.0)), \"keep\": False}\n\n    rank = m[\"rank\"] or {}\n\n    def rk(i):\n        return (rank.get(i, n + pos_in.get(i, i)), i)\n\n    if tu > 0.85:\n        return {\"order\": sorted(set(off), key=rk), \"keep\": True} if off else None\n\n    early = tu < 0.7\n    needy = [i for i in unpl if not at_goal[i]]\n    stuck_age = max([age(i) for i in needy] or [0])\n    trouble_any = bool(off) or bool(needy)\n    if not trouble_any:\n        m[\"repairs\"] = 0\n\n    # Escalation 1: agents unplanned too long.\n    if (early and needy and stuck_age >= 2 * retry + 2\n            and t - m[\"last_full\"] >= 3 * retry):\n        m[\"shakes\"] += 1\n        m[\"last_improve\"] = t\n        m[\"best\"] = total\n        return full_search(needy, 1.0)\n\n    # Escalation 2: global stagnation -> shaken searched replan.\n    window = max(12, 2 * retry) + 4 * min(m[\"fulls\"], 8)\n    if (early and not all(at_goal) and t - m[\"last_improve\"] >= window\n            and t - m[\"last_full\"] >= window):\n        m[\"shakes\"] += 1\n        m[\"last_improve\"] = t\n        m[\"best\"] = total\n        pref = [i for i in range(n) if (stuck[i] >= window // 2 or i in uset) and not at_goal[i]]\n        return full_search(pref, 1.0, shake_window=max(1, window // 2))\n\n    # Escalation 3: many off-plan -> quick searched full replan.\n    if off and len(off) > max(3, n // 3) and early and t - m[\"last_full\"] >= retry:\n        return full_search(needy, 0.4)\n\n    # Escalation 4: repeated failing local repairs -> baseline full replan, current order.\n    if (trouble_any and tu < 0.75 and m[\"repairs\"] >= 3 and\n            t - m[\"last_base\"] >= max(retry, 3)):\n        m[\"last_base\"] = t\n        m[\"repairs\"] = 0\n        first = sorted(needy, key=lambda i: (-age(i), rk(i)))\n        fs = set(first)\n        return {\"order\": first + [i for i in state[\"order\"] if i not in fs], \"keep\": False}\n\n    trouble = set(off)\n    if unpl and (off or t - state[\"last_plan\"] >= retry):\n        trouble.update(unpl)\n    if not trouble:\n        return None\n\n    occ = None\n    if tu < 0.6:\n        occ = {}\n        for j in range(n):\n            for c in view.cells(j, tuple(poses[j])):\n                occ[c] = j\n    extra = set()\n    for i in trouble:\n        if at_goal[i]:\n            continue\n        for c in route(i, tuple(poses[i])):\n            for j in gowner.get(c, ()):\n                if j != i and j not in trouble and at_goal[j]:\n                    extra.add(j)\n            if occ is not None:\n                j = occ.get(c)\n                if j is not None and j != i and j not in trouble:\n                    extra.add(j)\n    ex = sorted(extra, key=rk)[:max(8, n // 3)]\n    if early and len(trouble) + len(ex) > (2 * n) // 3 and t - m[\"last_full\"] >= retry:\n        return full_search([i for i in trouble if not at_goal[i]], 0.4)\n    m[\"repairs\"] += 1\n    prim = sorted(trouble, key=lambda i: (-age(i), rk(i)))\n    return {\"order\": prim + ex, \"keep\": True}\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-S3-pp_pibt-r2",
+    "key": "eed1ef26508298ee",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-S3-pp_pibt-r2:e59b5cae": {
+   "family": "pp_pibt",
+   "sources": {
+    "pp_pibt.replan": "import heapq\n\n_mem = {}\n\n\ndef replan(view, state):\n    t = state[\"time\"]\n    n = view.n_agents\n    m = _mem\n    if t == 0 or m.get(\"last_t\", -1) > t or m.get(\"n\") != n:\n        m.clear()\n        m.update(n=n, route={}, gowner=None, rank=None, best=None, last_improve=0,\n                 last_full=0, fulls=0, unpl_since=None, abest=[None] * n, aprog=[0] * n)\n    m[\"last_t\"] = t\n\n    poses = state[\"poses\"]\n    at_goal = state[\"at_goal\"]\n    agents = view.agents\n    INF = view.INF\n    big = 10 * (view.width + view.height)\n    retry = max(1, state[\"retry\"])\n    tu = state[\"time_used\"]\n    pos_in = {a: k for k, a in enumerate(state[\"order\"])}\n\n    # Distances, per-agent progress and global progress.\n    dists = []\n    for i in range(n):\n        d = view.dist(i, tuple(poses[i]))\n        dists.append(d if d < INF else big)\n    abest, aprog = m[\"abest\"], m[\"aprog\"]\n    for i in range(n):\n        if at_goal[i] or abest[i] is None or dists[i] < abest[i]:\n            abest[i] = dists[i]\n            aprog[i] = t\n    stuck = [0 if at_goal[i] else t - aprog[i] for i in range(n)]\n    total = sum(dists[i] for i in range(n) if not at_goal[i])\n    if m[\"best\"] is None or total < m[\"best\"]:\n        m[\"best\"] = total\n        m[\"last_improve\"] = t\n\n    # Static map: goal cell -> agents whose goal covers it.\n    if m[\"gowner\"] is None:\n        gowner = {}\n        for j in range(n):\n            g = agents[j][\"goal\"]\n            if g[2] is None:\n                cs = set()\n                for h in range(4):\n                    if view.fits(j, (g[0], g[1], h)):\n                        cs.update(view.cells(j, (g[0], g[1], h)))\n            else:\n                cs = set(view.cells(j, tuple(g)))\n            for c in cs:\n                gowner.setdefault(c, []).append(j)\n        m[\"gowner\"] = gowner\n    gowner = m[\"gowner\"]\n\n    def route(i, p):\n        \"\"\"Cells swept by agent i following a greedy shortest route on the empty map.\"\"\"\n        cache = m[\"route\"]\n        if len(cache) > 6000:\n            cache.clear()\n        if (i, p) in cache:\n            return cache[(i, p)]\n        key0 = (i, p)\n        cells = set(view.cells(i, p))\n        d = view.dist(i, p)\n        steps = 0\n        while d < INF and d > 0 and steps < 300:\n            bq, bd = None, d\n            for q in view.neighbours(i, p):\n                dq = view.dist(i, q)\n                if dq < bd:\n                    bq, bd = q, dq\n            if bq is None:\n                break\n            p, d = bq, bd\n            steps += 1\n            cells.update(view.cells(i, p))\n        cache[key0] = cells\n        return cells\n\n    def dep_order(pref):\n        \"\"\"Topological order of the goal-on-route graph (i before j if j's goal is on i's route).\"\"\"\n        pref = set(pref)\n        succ = [set() for _ in range(n)]\n        indeg = [0] * n\n        for i in range(n):\n            if at_goal[i]:\n                continue\n            for c in route(i, tuple(poses[i])):\n                for j in gowner.get(c, ()):\n                    if j != i and j not in succ[i]:\n                        succ[i].add(j)\n                        indeg[j] += 1\n\n        def key(i, *mid):\n            return (0 if i in pref else 1, 1 if at_goal[i] else 0, -min(stuck[i] // 10, 8),\n                    *mid, -agents[i][\"area\"], -dists[i], i)\n\n        done = [False] * n\n        heap = [(key(i), i) for i in range(n) if indeg[i] == 0]\n        heapq.heapify(heap)\n        order = []\n        while len(order) < n:\n            if heap:\n                _, i = heapq.heappop(heap)\n                if done[i]:\n                    continue\n            else:  # cycle: break it\n                i = min((x for x in range(n) if not done[x]), key=lambda x: key(x, indeg[x]))\n            done[i] = True\n            order.append(i)\n            for j in succ[i]:\n                if not done[j]:\n                    indeg[j] -= 1\n                    if indeg[j] == 0:\n                        heapq.heappush(heap, (key(j), j))\n        m[\"rank\"] = {a: r for r, a in enumerate(order)}\n        return order\n\n    def evaluate(order):\n        table = view.toolbox.new_table()\n        cap = 20000 if n <= 12 else 8000\n        hold_k = 2 * retry + 10\n        fails = cost = 0\n        for i in order:\n            p = tuple(poses[i])\n            path = table.path(i, p, cap=cap)\n            if path is None:\n                fails += 1\n                table.hold(i, p, hold_k)\n                cost += 3 * dists[i] + hold_k\n            else:\n                table.add_path(i, path)\n                cost += len(path) - 1\n        return (fails, cost)\n\n    def full(pref):\n        m[\"last_full\"] = t\n        m[\"fulls\"] += 1\n        return {\"order\": dep_order(pref), \"keep\": False}\n\n    unpl = list(state[\"unplanned\"])\n    off = list(state[\"off_plan\"])\n    if not unpl:\n        m[\"unpl_since\"] = None\n    elif m[\"unpl_since\"] is None:\n        m[\"unpl_since\"] = t\n\n    # Initial plan: dependency order, or a size-first order if that does better.\n    if t == 0:\n        dep = dep_order(())\n        if n <= 80:\n            try:\n                s1 = evaluate(dep)\n                if s1[0] > 0:\n                    static = sorted(range(n), key=lambda i: (1 if at_goal[i] else 0,\n                                                             -agents[i][\"area\"], -dists[i], i))\n                    if evaluate(static) < s1:\n                        m[\"rank\"] = {a: r for r, a in enumerate(static)}\n                        return {\"order\": static, \"keep\": False}\n            except Exception:\n                pass\n        return {\"order\": dep, \"keep\": False}\n\n    rank = m[\"rank\"] or {}\n\n    def rk(i):\n        return (rank.get(i, n + pos_in.get(i, i)), i)\n\n    # Low on time: only repair agents that left their plans.\n    if tu > 0.85:\n        return {\"order\": sorted(set(off), key=rk), \"keep\": True} if off else None\n\n    early = tu < 0.7\n    trouble = set(off)\n    if unpl and (off or t - state[\"last_plan\"] >= retry):\n        trouble.update(unpl)\n\n    # Escalation 1: agents unplanned for too long.\n    needy = [i for i in unpl if not at_goal[i]]\n    us = m[\"unpl_since\"]\n    if (early and needy and us is not None and t - us >= 2 * retry + 2\n            and t - m[\"last_full\"] >= 3 * retry):\n        m[\"unpl_since\"] = t\n        return full(needy)\n\n    # Escalation 2: global stagnation.\n    window = max(20, 3 * retry) + 10 * min(m[\"fulls\"], 5)\n    if (early and not all(at_goal) and t - m[\"last_improve\"] >= window\n            and t - m[\"last_full\"] >= window):\n        m[\"last_improve\"] = t\n        m[\"best\"] = total\n        return full([i for i in range(n) if stuck[i] >= window // 2])\n\n    if not trouble:\n        return None\n\n    # Local repair: trouble agents, then agents parked/standing on their routes.\n    occ = None\n    if tu < 0.6:\n        occ = {}\n        for j in range(n):\n            for c in view.cells(j, tuple(poses[j])):\n                occ[c] = j\n    extra = set()\n    for i in trouble:\n        if at_goal[i]:\n            continue\n        for c in route(i, tuple(poses[i])):\n            for j in gowner.get(c, ()):\n                if j != i and j not in trouble and at_goal[j]:\n                    extra.add(j)\n            if occ is not None:\n                j = occ.get(c)\n                if j is not None and j != i and j not in trouble:\n                    extra.add(j)\n    ex = sorted(extra, key=rk)[:max(8, n // 3)]\n    if early and len(trouble) + len(ex) > (2 * n) // 3 and t - m[\"last_full\"] >= retry:\n        return full([i for i in trouble if not at_goal[i]])\n    return {\"order\": sorted(trouble, key=rk) + ex, \"keep\": True}\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-S3-pp_pibt-r2",
+    "key": "e59b5cae0b4a2bc3",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-S3-pp_pibt-r2:777cb499": {
+   "family": "pp_pibt",
+   "sources": {
+    "pp_pibt.replan": "import random\nimport itertools\n\n_mem = {}\n\n\ndef _route_cells(view, i, p):\n    cells = set(view.cells(i, p))\n    d = view.dist(i, p)\n    if d >= view.INF:\n        return cells\n    steps = 0\n    while d > 0 and steps < 300:\n        nxt, nd = None, d\n        for q in view.neighbours(i, p):\n            dq = view.dist(i, q)\n            if dq < nd:\n                nxt, nd = q, dq\n        if nxt is None:\n            break\n        p, d = nxt, nd\n        steps += 1\n        cells.update(view.cells(i, p))\n    return cells\n\n\ndef replan(view, state):\n    t = state[\"time\"]\n    n = view.n_agents\n    m = _mem\n    if t == 0 or m.get(\"last_t\", -1) > t or m.get(\"n\") != n:\n        m.clear()\n        m.update(n=n, champ=None, last_round=-10 ** 9, last_full=0, since={},\n                 route={}, rounds=0, miss=0, last_improve=0, best=None, shakes=0)\n    m[\"last_t\"] = t\n\n    poses = state[\"poses\"]\n    at_goal = state[\"at_goal\"]\n    off = list(state[\"off_plan\"])\n    offset = set(off)\n    unpl = list(state[\"unplanned\"])\n    uset = set(unpl)\n    planned = state[\"planned\"]\n    agents = view.agents\n    retry = max(1, state[\"retry\"])\n    tu = state[\"time_used\"]\n    big = 10 * (view.width + view.height)\n    hold_k = 2 * retry + 10\n    cap = 20000 if n <= 12 else 8000\n\n    if all(at_goal) and not off:\n        return None\n\n    d = []\n    for i in range(n):\n        x = view.dist(i, tuple(poses[i]))\n        d.append(x if x < view.INF else big)\n\n    total = sum(d[i] for i in range(n) if not at_goal[i])\n    if m[\"best\"] is None or total < m[\"best\"]:\n        m[\"best\"] = total\n        m[\"last_improve\"] = t\n\n    since = m[\"since\"]\n    for i in [k for k in since if k not in uset]:\n        del since[i]\n    for i in unpl:\n        since.setdefault(i, t)\n\n    def age(i):\n        return t - since.get(i, t)\n\n    rng = random.Random(t * 7919 + 131 * m[\"rounds\"] + n * 31 + 7 + 17 * m[\"shakes\"])\n\n    def skey(i):\n        return (1 if at_goal[i] else 0, -agents[i][\"area\"], -d[i], i)\n\n    def noisy_order(first, shakes):\n        noise = 0.5 + 0.5 * min(shakes, 4)\n        fs = set(first)\n        scored = []\n        for i in range(n):\n            if i in fs:\n                continue\n            if at_goal[i]:\n                scored.append((1, 0.0, i))\n            else:\n                s = -(d[i] + 3 * agents[i][\"area\"]) * (1.0 + noise * rng.random())\n                scored.append((0, s, i))\n        scored.sort()\n        return list(first) + [s[2] for s in scored]\n\n    def evaluate(order):\n        table = view.toolbox.new_table()\n        fails = []\n        delay = {}\n        cost = 0\n        for i in order:\n            p = tuple(poses[i])\n            path = table.path(i, p, cap=cap)\n            if path is None:\n                fails.append(i)\n                table.hold(i, p, hold_k)\n                cost += 3 * d[i] + hold_k\n                delay[i] = 2 * d[i] + hold_k\n            else:\n                table.add_path(i, path)\n                c = len(path) - 1\n                cost += c\n                delay[i] = max(0, c - d[i])\n        return (len(fails), cost), fails, delay\n\n    def mutate(order, fails, delay):\n        o = list(order)\n        if fails and rng.random() < 0.7:\n            fs = set(fails)\n            if rng.random() < 0.5:\n                return [i for i in o if i in fs] + [i for i in o if i not in fs]\n            for i in fails:\n                pos = o.index(i)\n                if pos > 0:\n                    o.pop(pos)\n                    o.insert(rng.randint(0, pos - 1), i)\n            return o\n        moves = 1 + (1 if rng.random() < 0.3 else 0)\n        for _ in range(moves):\n            cand = [(i, delay.get(i, 0)) for i in o if delay.get(i, 0) > 0]\n            if cand:\n                tot = sum(w for _, w in cand)\n                r = rng.random() * tot\n                pick = cand[-1][0]\n                for i, w in cand:\n                    r -= w\n                    if r <= 0:\n                        pick = i\n                        break\n            else:\n                act = [i for i in o if not at_goal[i]]\n                if not act:\n                    return o\n                pick = rng.choice(act)\n            pos = o.index(pick)\n            if pos > 0:\n                o.pop(pos)\n                o.insert(rng.randint(0, pos - 1), pick)\n            elif len(o) > 1:\n                j = rng.randint(1, len(o) - 1)\n                o[0], o[j] = o[j], o[0]\n        return o\n\n    def run_round(seeds, budget):\n        m[\"rounds\"] += 1\n        used = 0\n        best = None\n        seen = set()\n        try:\n            for s in seeds:\n                ts = tuple(s)\n                if ts in seen:\n                    continue\n                if best is not None and used + n > budget:\n                    break\n                seen.add(ts)\n                sc, fl, dl = evaluate(s)\n                used += n\n                if best is None or sc < best[0]:\n                    best = (sc, list(s), fl, dl)\n            if n > 1:\n                while best is not None and used + n <= budget:\n                    if best[0][0] == 0 and best[0][1] <= sum(\n                            d[i] for i in range(n) if not at_goal[i]):\n                        break\n                    cand = None\n                    for _ in range(4):\n                        c = mutate(best[1], best[2], best[3])\n                        if tuple(c) not in seen:\n                            cand = c\n                            break\n                    if cand is None:\n                        break\n                    seen.add(tuple(cand))\n                    sc, fl, dl = evaluate(cand)\n                    used += n\n                    if sc < best[0]:\n                        best = (sc, cand, fl, dl)\n        except Exception:\n            pass\n        return best\n\n    if t == 0:\n        seeds = [sorted(range(n), key=skey),\n                 sorted(range(n), key=lambda i: (-d[i], -agents[i][\"area\"], i)),\n                 sorted(range(n), key=lambda i: (d[i], -agents[i][\"area\"], i))]\n        if n <= 4:\n            seeds += [list(p) for p in itertools.permutations(range(n))]\n            budget = 30 * n\n        else:\n            budget = max(4 * n, min(500, 12 * n))\n        best = run_round(seeds, budget)\n        order = best[1] if best is not None else seeds[0]\n        m[\"champ\"] = list(order)\n        m[\"last_round\"] = 0\n        m[\"last_full\"] = 0\n        return {\"order\": list(order), \"keep\": False}\n\n    champ = m[\"champ\"] or list(state[\"order\"])\n    rank = {a: r for r, a in enumerate(champ)}\n\n    def rk(i):\n        return (rank.get(i, n + i), i)\n\n    if tu > 0.85:\n        return {\"order\": sorted(offset, key=rk), \"keep\": True} if off else None\n\n    needy = [i for i in unpl if not at_goal[i]]\n    stuck_age = max([age(i) for i in needy] or [0])\n    window = max(16, 3 * retry)\n    stagnant = t - m[\"last_improve\"] >= window\n    many_off = len(off) > max(3, n // 3)\n\n    curf, curc = 0, 0\n    for i in range(n):\n        if i in offset:\n            curc += d[i] + 2\n        elif i in planned:\n            curc += planned[i]\n        elif at_goal[i]:\n            pass\n        else:\n            curf += 1\n            curc += 3 * d[i] + hold_k\n    lb = sum(d[i] for i in range(n) if not at_goal[i])\n\n    period = max(2 * retry, 4) * (1 if tu < 0.25 else 2) * (1 + min(m[\"miss\"], 6))\n    since_round = t - m[\"last_round\"]\n    want = False\n    force = False\n    if tu < 0.65:\n        if many_off and t - m[\"last_full\"] >= retry:\n            want, force = True, True\n        elif needy and stuck_age >= retry + 1 and since_round >= retry:\n            want = True\n        elif stagnant and since_round >= retry:\n            want = True\n        elif since_round >= period and (curf > 0 or curc > lb + max(2, lb // 20)):\n            want = True\n\n    if want:\n        m[\"last_round\"] = t\n        first = sorted(needy, key=lambda i: (-age(i), rk(i)))\n        fs = set(first)\n        seeds = [list(champ),\n                 first + [i for i in champ if i not in fs],\n                 first + [i for i in state[\"order\"] if i not in fs]]\n        if stagnant:\n            m[\"shakes\"] += 1\n            seeds.append(noisy_order(first, m[\"shakes\"]))\n            seeds.append(noisy_order([], m[\"shakes\"] + 1))\n        budget = max(2 * n, min(240, 6 * n)) if n > 4 else 60\n        if tu > 0.35:\n            budget = max(n, budget // 2)\n        if force:\n            budget = max(n, budget // 2)\n        best = run_round(seeds, budget)\n        if best is not None:\n            (cf, cc), order = best[0], best[1]\n            better = cf < curf or (cf == curf and cc < curc - max(2, 0.03 * curc))\n            if better or force or (stagnant and cf <= curf):\n                m[\"champ\"] = list(order)\n                m[\"last_full\"] = t\n                m[\"miss\"] = 0\n                if stagnant:\n                    m[\"last_improve\"] = t\n                    m[\"best\"] = total\n                return {\"order\": list(order), \"keep\": False}\n            m[\"champ\"] = list(order) if cf <= curf else m[\"champ\"]\n            m[\"miss\"] += 1\n            champ = m[\"champ\"]\n            rank = {a: r for r, a in enumerate(champ)}\n\n    trouble = set(off)\n    retry_now = bool(unpl) and (bool(off) or t - state[\"last_plan\"] >= retry)\n    if retry_now:\n        trouble.update(unpl)\n    if not trouble:\n        return None\n\n    occ = {}\n    rc = m[\"route\"]\n    if len(rc) > 6000:\n        rc.clear()\n\n    def blockers_of(group, exclude):\n        if not occ:\n            for j in range(n):\n                for c in view.cells(j, tuple(poses[j])):\n                    occ[c] = j\n        res = set()\n        for i in group:\n            if at_goal[i]:\n                continue\n            p = tuple(poses[i])\n            cells = rc.get((i, p))\n            if cells is None:\n                cells = _route_cells(view, i, p)\n                rc[(i, p)] = cells\n            for c in cells:\n                j = occ.get(c)\n                if j is not None and j != i and j not in exclude:\n                    res.add(j)\n        return res\n\n    # Baseline-style robust full replan for starving agents while time is plentiful.\n    starving = [i for i in needy if age(i) >= retry]\n    if retry_now and starving and tu < 0.45 and t - m[\"last_full\"] >= retry:\n        front = sorted(starving, key=lambda i: (-age(i), rk(i)))\n        fs = set(front)\n        for j in sorted(blockers_of(front, fs), key=rk):\n            if j not in fs:\n                fs.add(j)\n                front.append(j)\n        order = front + [i for i in champ if i not in fs]\n        seen2 = set(order)\n        order += [i for i in range(n) if i not in seen2]\n        m[\"last_full\"] = t\n        return {\"order\": order, \"keep\": False}\n\n    blockers = blockers_of(trouble, trouble) if tu < 0.6 else set()\n    ex = sorted(blockers, key=rk)[:max(6, n // 4)]\n    prim = sorted(trouble, key=lambda i: (-age(i), rk(i)))\n    return {\"order\": prim + ex, \"keep\": True}\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-S3-pp_pibt-r2",
+    "key": "777cb499990712b0",
+    "role": "champion",
+    "final": false
+   }
+  },
+  "v1-S3-pp_pibt-r2:6be4bc3e": {
+   "family": "pp_pibt",
+   "sources": {
+    "pp_pibt.replan": "import itertools\nimport random\n\n_mem = {}\n\n\ndef replan(view, state):\n    t = state[\"time\"]\n    n = view.n_agents\n    if t == 0 or _mem.get(\"last_t\", -1) > t or _mem.get(\"n\") != n:\n        _mem.clear()\n        _mem[\"n\"] = n\n        _mem[\"abest\"] = [None] * n\n        _mem[\"aprog\"] = [0] * n\n        _mem[\"streak\"] = 0\n        _mem[\"prev_off\"] = set()\n        _mem[\"best\"] = None\n        _mem[\"last_improve\"] = 0\n        _mem[\"last_full\"] = 0\n        _mem[\"last_search\"] = -1000\n        _mem[\"searches\"] = 0\n    _mem[\"last_t\"] = t\n\n    poses = state[\"poses\"]\n    at_goal = state[\"at_goal\"]\n    INF = view.INF\n    big = 10 * (view.width + view.height)\n    agents = view.agents\n    tb = view.toolbox\n\n    pose_t = [tuple(int(v) for v in poses[i]) for i in range(n)]\n    dists = []\n    for i in range(n):\n        d = view.dist(i, pose_t[i])\n        dists.append(d if d < INF else big)\n\n    abest = _mem[\"abest\"]\n    aprog = _mem[\"aprog\"]\n    for i in range(n):\n        if at_goal[i] or abest[i] is None or dists[i] < abest[i]:\n            abest[i] = dists[i]\n            aprog[i] = t\n    stuck = [0 if at_goal[i] else t - aprog[i] for i in range(n)]\n    total = sum(dists[i] for i in range(n) if not at_goal[i])\n    if _mem[\"best\"] is None or total < _mem[\"best\"]:\n        _mem[\"best\"] = total\n        _mem[\"last_improve\"] = t\n\n    retry = max(1, state[\"retry\"])\n    tu = state[\"time_used\"]\n    cur = list(state[\"order\"])\n    pos_in = {a: k for k, a in enumerate(cur)}\n    off = set(state[\"off_plan\"])\n    unpl = set(state[\"unplanned\"])\n\n    def full_order():\n        def key(i):\n            a = agents[i]\n            return (1 if at_goal[i] else 0,\n                    -min(stuck[i] // 8, 12),\n                    -a[\"area\"],\n                    -dists[i],\n                    pos_in.get(i, i))\n        return sorted(range(n), key=key)\n\n    small = n <= 10\n\n    def search(budget):\n        rng = random.Random(1000003 * t + 7919 * n + _mem[\"searches\"])\n        _mem[\"searches\"] += 1\n        cands = []\n        seen = set()\n\n        def addc(o):\n            o = tuple(o)\n            if len(o) == n and o not in seen:\n                seen.add(o)\n                cands.append(o)\n\n        h1 = full_order()\n        addc(h1)\n        addc(cur)\n        addc(sorted(range(n), key=lambda i: (at_goal[i], -dists[i], i)))\n        addc(sorted(range(n), key=lambda i: (at_goal[i], dists[i], i)))\n        addc(sorted(range(n), key=lambda i: (at_goal[i], agents[i][\"area\"], i)))\n        # unplanned / failing agents first\n        addc(sorted(range(n), key=lambda i: (0 if i in unpl else 1, at_goal[i], -dists[i], i)))\n        moving = [i for i in range(n) if not at_goal[i]]\n        parked = [i for i in h1 if at_goal[i]]\n        perms = []\n        if n <= 5:\n            perms = [list(p) for p in itertools.permutations(range(n))]\n        elif len(moving) <= 6:\n            perms = [list(p) + parked for p in itertools.permutations(moving)]\n        rng.shuffle(perms)\n        # prefer perms with parked agents last\n        perms.sort(key=lambda o: sum(1 for k, a in enumerate(o) if at_goal[a] and k < n - len(parked)))\n        for p in perms:\n            addc(p)\n        for _ in range(40):\n            o = list(moving)\n            rng.shuffle(o)\n            addc(o + parked)\n\n        best = None\n        best_order = None\n        calls = 0\n        for order in cands:\n            if calls >= budget:\n                break\n            table = tb.new_table()\n            f = 0\n            c = 0\n            ok = True\n            for i in order:\n                calls += 1\n                try:\n                    p = table.path(i, pose_t[i])\n                except ValueError:\n                    p = None\n                if p is None:\n                    f += 1\n                else:\n                    c += len(p) - 1\n                    try:\n                        table.add_path(i, p)\n                    except ValueError:\n                        f += 1\n                if best is not None and (f > best[0] or (f == best[0] and c >= best[1])):\n                    ok = False\n                    break\n            if ok and (best is None or (f, c) < best):\n                best = (f, c)\n                best_order = list(order)\n        return best_order, best\n\n    def do_search(budget):\n        _mem[\"last_search\"] = t\n        _mem[\"last_full\"] = t\n        bo, _ = search(budget)\n        if bo is None:\n            bo = full_order()\n        return {\"order\": bo, \"keep\": False}\n\n    def budget_for(base):\n        if tu > 0.8:\n            return 0\n        scale = 1.0 if tu < 0.4 else (0.5 if tu < 0.6 else 0.25)\n        return int(base * scale)\n\n    if t == 0:\n        _mem[\"last_full\"] = 0\n        if small:\n            b = budget_for(400)\n            if b > 0:\n                return do_search(b)\n        return {\"order\": full_order(), \"keep\": False}\n\n    window = max(25, 3 * retry)\n    if small:\n        stagn = (not all(at_goal) and t - _mem[\"last_improve\"] >= window)\n        retry_due = bool(unpl) and t - state[\"last_plan\"] >= retry\n        if not off and not retry_due and not stagn:\n            _mem[\"streak\"] = 0\n            _mem[\"prev_off\"] = set()\n            return None\n        gap = t - _mem[\"last_search\"]\n        min_gap = max(2, retry // 2)\n        if stagn:\n            _mem[\"last_improve\"] = t\n            _mem[\"best\"] = total\n        if gap >= min_gap or stagn:\n            b = budget_for(200)\n            if b >= n:\n                return do_search(b)\n        if not off and not retry_due:\n            return None\n        seeds = set(off)\n        if retry_due:\n            seeds |= unpl\n\n        def key2(i):\n            return (1 if at_goal[i] else 0, -min(stuck[i] // 8, 12),\n                    -agents[i][\"area\"], pos_in.get(i, i))\n        return {\"order\": sorted(seeds, key=key2), \"keep\": True}\n\n    # ---- large n: parent's local repair with escalation ----\n    if (not all(at_goal) and t - _mem[\"last_improve\"] >= window\n            and t - _mem[\"last_full\"] >= window and tu < 0.7):\n        _mem[\"last_full\"] = t\n        _mem[\"last_improve\"] = t\n        _mem[\"best\"] = total\n        _mem[\"streak\"] = 0\n        return {\"order\": full_order(), \"keep\": False}\n\n    retry_due = bool(unpl) and t - state[\"last_plan\"] >= retry\n    if not off and not retry_due:\n        _mem[\"streak\"] = 0\n        _mem[\"prev_off\"] = set()\n        return None\n\n    if off and (off & _mem[\"prev_off\"]):\n        _mem[\"streak\"] += 1\n    else:\n        _mem[\"streak\"] = 0\n    _mem[\"prev_off\"] = set(off)\n    streak = _mem[\"streak\"]\n\n    if streak >= 4 and tu < 0.75:\n        _mem[\"streak\"] = 0\n        _mem[\"last_full\"] = t\n        return {\"order\": full_order(), \"keep\": False}\n\n    seeds = set(off)\n    if retry_due:\n        seeds |= unpl\n    if not seeds:\n        return None\n\n    radius = 2 + 2 * min(streak, 3)\n    if tu > 0.85:\n        radius = 0\n    R = set(seeds)\n    if radius > 0:\n        seed_list = list(seeds)\n        for j in range(n):\n            if j in R or (at_goal[j] and stuck[j] == 0 and radius < 4):\n                continue\n            xj, yj = poses[j][0], poses[j][1]\n            sj = max(agents[j][\"length\"], agents[j][\"width\"])\n            for s in seed_list:\n                xs, ys = poses[s][0], poses[s][1]\n                ss = max(agents[s][\"length\"], agents[s][\"width\"])\n                lim = radius + sj + ss\n                if abs(xs - xj) <= lim and abs(ys - yj) <= lim:\n                    R.add(j)\n                    break\n\n    if len(R) > 0.6 * n and tu < 0.75:\n        _mem[\"last_full\"] = t\n        return {\"order\": full_order(), \"keep\": False}\n\n    def key(i):\n        return (1 if at_goal[i] else 0,\n                -min(stuck[i] // 8, 12),\n                -agents[i][\"area\"],\n                pos_in.get(i, i))\n    order = sorted(R, key=key)\n    return {\"order\": order, \"keep\": True}\n"
+   },
+   "params": {
+    "toolbox": true
+   },
+   "meta": {
+    "run": "v1-S3-pp_pibt-r2",
+    "key": "6be4bc3ecf874f05",
+    "role": "champion",
+    "final": true
+   }
+  },
+  "ref-pp_pibt": {
+   "family": "pp_pibt",
+   "sources": {},
+   "params": {},
+   "meta": {
+    "role": "ref"
+   }
+  }
+ },
+ "groups": [
+  {
+   "sets": [
+    "val-v1-S3-pp_pibt-r2-blocks-random-101",
+    "val-v1-S3-pp_pibt-r2-empty-random-101",
+    "val-v1-S3-pp_pibt-r2-maze-random-101",
+    "val-v1-S3-pp_pibt-r2-warehouse-random-101",
+    "val-v1-S3-pp_pibt-r2-warehouse-deep-random-101",
+    "val-v1-S3-pp_pibt-r2-warehouse-tight-random-101",
+    "val-v1-S3-pp_pibt-r2-warehouse-wide-random-101",
+    "val-v1-S3-pp_pibt-r2-blocks-flow@0.5-101",
+    "val-v1-S3-pp_pibt-r2-empty-flow@0.5-101",
+    "val-v1-S3-pp_pibt-r2-maze-flow@0.5-101",
+    "val-v1-S3-pp_pibt-r2-warehouse-flow@0.5-101",
+    "val-v1-S3-pp_pibt-r2-warehouse-deep-flow@0.5-101",
+    "val-v1-S3-pp_pibt-r2-warehouse-tight-flow@0.5-101",
+    "val-v1-S3-pp_pibt-r2-warehouse-wide-flow@0.5-101",
+    "val-v1-S3-pp_pibt-r2-blocks-swap@0.5-101",
+    "val-v1-S3-pp_pibt-r2-empty-swap@0.5-101",
+    "val-v1-S3-pp_pibt-r2-maze-swap@0.5-101",
+    "val-v1-S3-pp_pibt-r2-warehouse-swap@0.5-101",
+    "val-v1-S3-pp_pibt-r2-warehouse-deep-swap@0.5-101",
+    "val-v1-S3-pp_pibt-r2-warehouse-tight-swap@0.5-101",
+    "val-v1-S3-pp_pibt-r2-warehouse-wide-swap@0.5-101",
+    "val-v1-S3-pp_pibt-r2-blocks-random-102",
+    "val-v1-S3-pp_pibt-r2-empty-random-102",
+    "val-v1-S3-pp_pibt-r2-maze-random-102",
+    "val-v1-S3-pp_pibt-r2-warehouse-random-102",
+    "val-v1-S3-pp_pibt-r2-warehouse-deep-random-102",
+    "val-v1-S3-pp_pibt-r2-warehouse-tight-random-102",
+    "val-v1-S3-pp_pibt-r2-warehouse-wide-random-102",
+    "val-v1-S3-pp_pibt-r2-blocks-flow@0.5-102",
+    "val-v1-S3-pp_pibt-r2-empty-flow@0.5-102",
+    "val-v1-S3-pp_pibt-r2-maze-flow@0.5-102",
+    "val-v1-S3-pp_pibt-r2-warehouse-flow@0.5-102",
+    "val-v1-S3-pp_pibt-r2-warehouse-deep-flow@0.5-102",
+    "val-v1-S3-pp_pibt-r2-warehouse-tight-flow@0.5-102",
+    "val-v1-S3-pp_pibt-r2-warehouse-wide-flow@0.5-102",
+    "val-v1-S3-pp_pibt-r2-blocks-swap@0.5-102",
+    "val-v1-S3-pp_pibt-r2-empty-swap@0.5-102",
+    "val-v1-S3-pp_pibt-r2-maze-swap@0.5-102",
+    "val-v1-S3-pp_pibt-r2-warehouse-swap@0.5-102",
+    "val-v1-S3-pp_pibt-r2-warehouse-deep-swap@0.5-102",
+    "val-v1-S3-pp_pibt-r2-warehouse-tight-swap@0.5-102",
+    "val-v1-S3-pp_pibt-r2-warehouse-wide-swap@0.5-102",
+    "sanity-v1-S3-pp_pibt-r2-blocks-random-101",
+    "sanity-v1-S3-pp_pibt-r2-empty-random-101",
+    "sanity-v1-S3-pp_pibt-r2-maze-random-101",
+    "sanity-v1-S3-pp_pibt-r2-warehouse-random-101",
+    "sanity-v1-S3-pp_pibt-r2-warehouse-deep-random-101",
+    "sanity-v1-S3-pp_pibt-r2-warehouse-tight-random-101",
+    "sanity-v1-S3-pp_pibt-r2-warehouse-wide-random-101",
+    "sanity-v1-S3-pp_pibt-r2-blocks-flow@0.5-101",
+    "sanity-v1-S3-pp_pibt-r2-empty-flow@0.5-101",
+    "sanity-v1-S3-pp_pibt-r2-maze-flow@0.5-101"
+   ],
+   "candidates": [
+    "v1-S3-pp_pibt-r2:597dbe3e",
+    "v1-S3-pp_pibt-r2:fec49d81",
+    "v1-S3-pp_pibt-r2:da6782a4",
+    "v1-S3-pp_pibt-r2:c0bb43a4",
+    "v1-S3-pp_pibt-r2:facb4dbc",
+    "v1-S3-pp_pibt-r2:9a755678",
+    "v1-S3-pp_pibt-r2:f0a0a4ef",
+    "v1-S3-pp_pibt-r2:02acd297",
+    "v1-S3-pp_pibt-r2:eed1ef26",
+    "v1-S3-pp_pibt-r2:e59b5cae",
+    "v1-S3-pp_pibt-r2:777cb499",
+    "v1-S3-pp_pibt-r2:6be4bc3e",
+    "ref-pp_pibt"
+   ],
+   "time_limit": 60.0,
+   "metric": "success",
+   "run": "v1-S3-pp_pibt-r2"
+  }
+ ],
+ "runs": {
+  "v1-S3-pp_pibt-r2": {
+   "family": "pp_pibt",
+   "slot": "pp_pibt.replan",
+   "params": {
+    "toolbox": true
+   },
+   "val_sets": [
+    "val-v1-S3-pp_pibt-r2-blocks-random-101",
+    "val-v1-S3-pp_pibt-r2-empty-random-101",
+    "val-v1-S3-pp_pibt-r2-maze-random-101",
+    "val-v1-S3-pp_pibt-r2-warehouse-random-101",
+    "val-v1-S3-pp_pibt-r2-warehouse-deep-random-101",
+    "val-v1-S3-pp_pibt-r2-warehouse-tight-random-101",
+    "val-v1-S3-pp_pibt-r2-warehouse-wide-random-101",
+    "val-v1-S3-pp_pibt-r2-blocks-flow@0.5-101",
+    "val-v1-S3-pp_pibt-r2-empty-flow@0.5-101",
+    "val-v1-S3-pp_pibt-r2-maze-flow@0.5-101",
+    "val-v1-S3-pp_pibt-r2-warehouse-flow@0.5-101",
+    "val-v1-S3-pp_pibt-r2-warehouse-deep-flow@0.5-101",
+    "val-v1-S3-pp_pibt-r2-warehouse-tight-flow@0.5-101",
+    "val-v1-S3-pp_pibt-r2-warehouse-wide-flow@0.5-101",
+    "val-v1-S3-pp_pibt-r2-blocks-swap@0.5-101",
+    "val-v1-S3-pp_pibt-r2-empty-swap@0.5-101",
+    "val-v1-S3-pp_pibt-r2-maze-swap@0.5-101",
+    "val-v1-S3-pp_pibt-r2-warehouse-swap@0.5-101",
+    "val-v1-S3-pp_pibt-r2-warehouse-deep-swap@0.5-101",
+    "val-v1-S3-pp_pibt-r2-warehouse-tight-swap@0.5-101",
+    "val-v1-S3-pp_pibt-r2-warehouse-wide-swap@0.5-101",
+    "val-v1-S3-pp_pibt-r2-blocks-random-102",
+    "val-v1-S3-pp_pibt-r2-empty-random-102",
+    "val-v1-S3-pp_pibt-r2-maze-random-102",
+    "val-v1-S3-pp_pibt-r2-warehouse-random-102",
+    "val-v1-S3-pp_pibt-r2-warehouse-deep-random-102",
+    "val-v1-S3-pp_pibt-r2-warehouse-tight-random-102",
+    "val-v1-S3-pp_pibt-r2-warehouse-wide-random-102",
+    "val-v1-S3-pp_pibt-r2-blocks-flow@0.5-102",
+    "val-v1-S3-pp_pibt-r2-empty-flow@0.5-102",
+    "val-v1-S3-pp_pibt-r2-maze-flow@0.5-102",
+    "val-v1-S3-pp_pibt-r2-warehouse-flow@0.5-102",
+    "val-v1-S3-pp_pibt-r2-warehouse-deep-flow@0.5-102",
+    "val-v1-S3-pp_pibt-r2-warehouse-tight-flow@0.5-102",
+    "val-v1-S3-pp_pibt-r2-warehouse-wide-flow@0.5-102",
+    "val-v1-S3-pp_pibt-r2-blocks-swap@0.5-102",
+    "val-v1-S3-pp_pibt-r2-empty-swap@0.5-102",
+    "val-v1-S3-pp_pibt-r2-maze-swap@0.5-102",
+    "val-v1-S3-pp_pibt-r2-warehouse-swap@0.5-102",
+    "val-v1-S3-pp_pibt-r2-warehouse-deep-swap@0.5-102",
+    "val-v1-S3-pp_pibt-r2-warehouse-tight-swap@0.5-102",
+    "val-v1-S3-pp_pibt-r2-warehouse-wide-swap@0.5-102"
+   ],
+   "test_sets": [
+    "sanity-v1-S3-pp_pibt-r2-blocks-random-101",
+    "sanity-v1-S3-pp_pibt-r2-empty-random-101",
+    "sanity-v1-S3-pp_pibt-r2-maze-random-101",
+    "sanity-v1-S3-pp_pibt-r2-warehouse-random-101",
+    "sanity-v1-S3-pp_pibt-r2-warehouse-deep-random-101",
+    "sanity-v1-S3-pp_pibt-r2-warehouse-tight-random-101",
+    "sanity-v1-S3-pp_pibt-r2-warehouse-wide-random-101",
+    "sanity-v1-S3-pp_pibt-r2-blocks-flow@0.5-101",
+    "sanity-v1-S3-pp_pibt-r2-empty-flow@0.5-101",
+    "sanity-v1-S3-pp_pibt-r2-maze-flow@0.5-101"
+   ],
+   "seed": "597dbe3ec4dfae90",
+   "final": "6be4bc3ecf874f05",
+   "refs": [
+    "ref-pp_pibt"
+   ]
+  }
+ }
+}
