@@ -25,10 +25,11 @@ res = json.load(gzip.open("data/v1/results/test-v1-S2-pibt.json.gz"))
 # res["sets"][set_name]: task-set ids; res["records"][candidate][set_name][id]: status, soc, lb, runtime, cpu_time, ...
 ```
 
-`docs/analysis_v1.md` is built from this folder alone by `framework/scripts/analysis/` (`v1_analysis.py`, then
+The tables and figures of the analysis (`docs/analysis_v1/tables.md`, `docs/figures/analysis_v1/`) are built from this
+folder alone by `framework/scripts/analysis/` (`v1_analysis.py`, then
 `v1_tables.py` and `v1_figures.py`; system Python 3 with numpy, scipy and matplotlib).
 
-The tables in `docs/metrics_reports/table_v1_<setting>.md` are built from these files by
+Per-setting tables are built from these files by
 `framework/scripts/table_report.py` (it reads `framework/runs/exp/`; to use this folder, decompress a file there
 first). A run is solved when its record's `status` is `"solved"` (`advevolve.eval.compare.solved`).
 
@@ -39,7 +40,7 @@ first). A run is solved when its record's `status` is `"solved"` (`advevolve.eva
   versions. Shares of *all* sets are computed directly from the records.
 - **Noise:** retested on the same sets (`noise-retest-v1`), the evolved PIBT and LaCAM programs give the same outcome on
   every set; pp_pibt (tuned and evolved), which runs close to the 120 s limit, changes on 10–11% of the sets and
-  solved 4 points more on a less loaded server (`docs/analysis_v1.md` §6). Small differences between rows need
+  solved 4 points more on a less loaded server (the paper reports this check). Small differences between rows need
   confidence intervals.
 - **Left out:** runs superseded by the worker-pool memory fix (LaCAM S2, first attempt), runs lost to a laptop
   suspend, and runs that failed for lack of Claude (usage limit).

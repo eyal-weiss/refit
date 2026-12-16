@@ -87,6 +87,47 @@ def test_a_failure_message_never_quotes_a_credential(monkeypatch):
     assert e.value.__cause__ is None and e.value.__suppress_context__
 
 
+@pytest.mark.parametrize("tail", [True, False])
+def test_an_error_excerpt_removes_credentials_before_it_is_cut(monkeypatch, tail):
+    key = "sk-test-" + "s3cr3t" * 6
+    monkeypatch.setenv("SOME_SERVICE_API_KEY", key)
+    monkeypatch.setattr(llm, "openrouter_key", lambda: None)
+    for filler in range(470, 500, 3):                       # the cut falls at different places inside the key
+        text = ("x" * 40 + key + "y" * filler) if tail else ("y" * filler + key + "x" * 40)
+        out = llm._excerpt(text, tail=tail)
+        assert "s3cr3t" not in out and len(out) <= 500
+
+
+def test_every_client_error_text_goes_through_the_excerpt_function():
+    src = (FW / "advevolve" / "designer" / "llm.py").read_text()
+    body = src.replace(src[src.index("def _excerpt("):src.index("# ---- credentials never reach")], "")
+    import re
+    assert not re.search(r"(decode\([^)]*\)|json\.dumps\([^)]*\))\[-?:?\d+:?\]", body)
+
+
+@pytest.mark.parametrize("bad", ['sk-test-abc"def-secret', "sk-test-abc\\def-secret", "'sk-test-secret-123'", "sk-test-secret-é"])
+def test_a_key_with_a_quote_or_another_unusual_character_is_refused(monkeypatch, bad):
+    fake = types.ModuleType("openai")
+    fake.OpenAI = lambda *a, **k: object()
+    monkeypatch.setitem(sys.modules, "openai", fake)
+    monkeypatch.setenv("OPENAI_API_KEY", bad)
+    with pytest.raises(RuntimeError) as e:
+        make_client("openai:some-model@http://127.0.0.1:9")
+    assert "secret" not in str(e.value)
+    with pytest.raises(RuntimeError) as e:
+        llm.check_credential(bad, "the OpenRouter key")
+    assert "secret" not in str(e.value)
+
+
+def test_an_accepted_key_is_found_in_serialized_error_text(monkeypatch):
+    key = "sk-or-v1-Abc.def_123~x+y/z=:-secret"
+    llm.check_credential(key, "key")                       # the whole accepted alphabet
+    monkeypatch.setenv("SOME_SERVICE_API_KEY", key)
+    monkeypatch.setattr(llm, "openrouter_key", lambda: None)
+    for text in (json.dumps({"message": f"Invalid key {key}"}), repr(ValueError(f"bad {key}")), f"b'Bearer {key}'"):
+        assert "secret" not in llm._excerpt(text, tail=False)
+
+
 def test_a_short_credential_is_removed_too(monkeypatch):
     monkeypatch.setenv("LOCAL_ENDPOINT_API_KEY", "k9x2z")
     monkeypatch.setattr(llm, "openrouter_key", lambda: None)

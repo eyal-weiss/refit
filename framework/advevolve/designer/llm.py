@@ -23,17 +23,29 @@ import time
 from dataclasses import dataclass, field
 from typing import Iterable, List, Optional
 
+def _excerpt(text: str, n: int = 500, tail: bool = True) -> str:
+    """The last (or first) n characters of a client's diagnostic text, for an error message. Credentials are removed
+    BEFORE the cut: a cut through a credential would leave a piece that no longer matches it. All clients call
+    this function when they turn diagnostics into an error message."""
+    text = redact(text)
+    return text[-n:] if tail else text[:n]
+
+
 # ---- credentials never reach an error message, a log or a run record -------------------------------------------
-# Two places enforce this for every client: a credential with white space or control characters is refused before
-# a client is built (the HTTP libraries quote such a value in their error), and the one function that turns a
-# client's failure into text (complete_with_retry) removes every credential of this process from it.
+# Two places enforce this for every client. A credential is accepted only if it consists of the characters that
+# keys and tokens are made of (letters, digits and . _ ~ + / = : -) and is refused otherwise, before a client is
+# built: white space or a control character would make the HTTP libraries quote it in their error, and a quote or a
+# backslash would change its form when an error is serialized (JSON, repr), so that it could no longer be found.
+# And the one function that turns a client's failure into text (complete_with_retry) removes every credential of
+# this process from it.
 _CREDENTIAL_ENV = re.compile(r"(API_KEY|AUTH_TOKEN|ACCESS_TOKEN|SECRET)$")
+_CREDENTIAL_OK = re.compile(r"[A-Za-z0-9._~+/=:-]+")
 
 
 def check_credential(value: Optional[str], where: str) -> None:
-    if value and any(c.isspace() or not c.isprintable() for c in value):
-        raise RuntimeError(f"{where} holds white space or control characters (a line break at the end?): "
-                           "fix it and start again (the value is not shown)")
+    if value and not _CREDENTIAL_OK.fullmatch(value):
+        raise RuntimeError(f"{where} holds a character that no key or token uses (white space, a line break at the "
+                           "end, a quote copied with it?): fix it and start again (the value is not shown)")
 
 
 def _credentials() -> List[str]:
@@ -43,9 +55,9 @@ def _credentials() -> List[str]:
 
 
 def redact(text: str, fallback: str = "(details withheld: they could not be checked for credentials)") -> str:
-    """`text` without the credentials of this process: every whole value, whatever its length, and its pieces
-    between white space from six characters on. If the credentials cannot be read or the text cannot be checked,
-    `fallback` is returned instead of the text (fail closed)."""
+    """Return `text` with this process's credentials taken out: each complete value of any length, plus any part of
+    a value that white space separates when the part has six characters or more. Fails closed: when reading the
+    credentials or scanning `text` raises, the result is `fallback`, never the unchecked text."""
     try:
         for v in sorted(_credentials(), key=len, reverse=True):
             for part in [v] + sorted((p for p in v.split() if len(p) >= 6 and p != v), key=len, reverse=True):
@@ -308,7 +320,7 @@ class CodexCLIClient(LLMClient):
             except OSError:
                 usage = {}
             if r.returncode != 0 or not text.strip():
-                tail = (r.stderr or b"").decode(errors="replace")[-500:]
+                tail = _excerpt((r.stderr or b"").decode(errors="replace"))
                 raise RuntimeError(f"codex exited with {r.returncode}; stderr tail: {tail}")
         usage["effort"] = self.effort
         return Completion(text, self.model, time.time() - t0, usage)
@@ -340,7 +352,7 @@ class ClaudeCLIClient(LLMClient):
             out = {}
         text = out.get("result") or ""
         if r.returncode != 0 or out.get("is_error") or not text.strip():
-            tail = (r.stderr or b"").decode(errors="replace")[-500:] or r.stdout.decode(errors="replace")[-500:]
+            tail = _excerpt((r.stderr or b"").decode(errors="replace")) or _excerpt(r.stdout.decode(errors="replace"))
             raise RuntimeError(f"claude exited with {r.returncode}; tail: {tail}")
         u = out.get("usage") or {}
         usage = {"input": u.get("input_tokens", 0), "output": u.get("output_tokens", 0),
@@ -421,7 +433,7 @@ class AntigravityCLIClient(LLMClient):
             out = {}
         text = out.get("response") or ""
         if r.returncode != 0 or out.get("status") != "SUCCESS" or not text.strip():
-            tail = (r.stderr or b"").decode(errors="replace")[-500:] or r.stdout.decode(errors="replace")[-500:]
+            tail = _excerpt((r.stderr or b"").decode(errors="replace")) or _excerpt(r.stdout.decode(errors="replace"))
             raise RuntimeError(f"agy exited with {r.returncode}, status {out.get('status')!r}; tail: {tail}")
         u = out.get("usage") or {}
         usage = {"input": u.get("input_tokens", 0), "output": u.get("output_tokens", 0),
@@ -510,9 +522,9 @@ class OpenRouterClient(LLMClient):
             with self._urlopen(req, timeout=self.timeout) as r:
                 out = json.loads(r.read().decode(errors="replace"))
         except urllib.error.HTTPError as e:
-            raise RuntimeError(f"openrouter HTTP {e.code}: {e.read().decode(errors='replace')[:500]}") from None
+            raise RuntimeError(f"openrouter HTTP {e.code}: {_excerpt(e.read().decode(errors='replace'), tail=False)}") from None
         if "error" in out:
-            raise RuntimeError(f"openrouter error: {json.dumps(out['error'])[:500]}")
+            raise RuntimeError(f"openrouter error: {_excerpt(json.dumps(out['error']), tail=False)}")
         ch = (out.get("choices") or [{}])[0]
         msg = ch.get("message") or {}
         text = msg.get("content") or ""

@@ -90,7 +90,8 @@ def _hint(host: RemoteHost, stderr: str) -> str:
     if "could not resolve" in s or "timed out" in s or "no route" in s:
         tips.append("the host is unreachable from this network")
     if "no such file" in s and "python" in s:
-        tips.append("the server environment is missing: run `scripts/deploy.sh " + host.name + "` once")
+        tips.append("the server environment is missing on " + host.name + ": install Python and the dependencies there "
+                    "(README.md, 'Running Refit')")
     return ("; ".join(tips) or "see the SSH error above") + "."
 
 
