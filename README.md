@@ -4,7 +4,8 @@ Code and data of the paper
 
 > **Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models**<br>
 > Eyal Weiss, Yulun Zhang, Philip Huang, He Jiang and Jiaoyang Li, Carnegie Mellon University<br>
-> arXiv preprint, 2026
+> arXiv preprint, 2026<br>
+> Accepted to the 8th International Workshop on Multi-Agent Path Finding (WoMAPF) at AAAI 2027
 
 Multi-agent path finding (MAPF) algorithms assume agents that occupy one cell, whereas warehouse robots differ in
 size, occupy several cells and sweep cells as they turn. Refit adapts a MAPF algorithm to such agents automatically:
