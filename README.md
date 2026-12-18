@@ -4,7 +4,7 @@ Code and data of the paper
 
 > **Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models**<br>
 > Eyal Weiss, Yulun Zhang, Philip Huang, He Jiang and Jiaoyang Li, Carnegie Mellon University<br>
-> arXiv preprint, 2026<br>
+> [arXiv:2612.27557](https://arxiv.org/abs/2612.27557)<br>
 > Accepted to the 8th International Workshop on Multi-Agent Path Finding (WoMAPF) at AAAI 2027
 
 Multi-agent path finding (MAPF) algorithms assume agents that occupy one cell, whereas warehouse robots differ in
@@ -204,7 +204,8 @@ experiments that are not part of this repository; the paper and this file replac
   title  = {Refit: {LLM}-Driven Adaptation of {MAPF} Algorithms to New Agent Models},
   author = {Weiss, Eyal and Zhang, Yulun and Huang, Philip and Jiang, He and Li, Jiaoyang},
   year   = {2026},
-  note   = {arXiv preprint},
+  eprint = {2612.27557},
+  archivePrefix = {arXiv},
 }
 ```
 
